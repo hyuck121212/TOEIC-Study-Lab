@@ -12,7 +12,7 @@
 | Open English WordNet 2024 | 유의어, 반의어, 파생어 | CC BY 4.0 (Princeton WordNet 기반) | 공식 사이트와 LICENSE.md 확인 |
 | Tatoeba 영어-한국어 문장 쌍 | 추가 예문 1,333개 | CC BY 2.0 FR | 내려받기 페이지 확인. 예문마다 문장 번호와 기여자를 표시 |
 | Wiktionary (kaikki.org, Wiktextract) | 한국어 뜻 교차 확인, CMUdict에 없는 단어 8개의 발음기호 | CC BY-SA (Wiktionary 본문 조건) | kaikki.org에는 데이터 라이선스 문구가 없어 원저작물인 Wiktionary 조건을 따름 |
-| Wikimedia Commons 사진 20장 | LC Part 1 | CC0 1.0 | 사진마다 라이선스 필드 확인. 목록은 [photo_credits.json](content/photo_credits.json) |
+| Wikimedia Commons 사진 30장 | LC Part 1 | CC0 1.0 | 사진마다 라이선스 필드 확인. 목록은 [photo_credits.json](content/photo_credits.json) |
 | Kokoro-82M 음성 모델 | 단어·LC 음성 합성 | Apache-2.0 | 모델 카드 확인. 모델 파일은 배포하지 않음 |
 | Pretendard, Literata 글꼴 | 화면, PDF | SIL OFL 1.1 | 전문은 [licenses/OFL.txt](public/licenses/OFL.txt) |
 
