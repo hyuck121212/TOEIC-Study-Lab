@@ -6,7 +6,7 @@ const p = await c.newPage(), errs = []; p.on('console', m => m.type() === 'error
 let n = 0; const shot = async t => { await p.waitForTimeout(350); const ov = await p.evaluate(() => document.documentElement.scrollWidth - innerWidth); if (ov > 1) errs.push(`가로 넘침 ${t} ${ov}`); await p.screenshot({ path: `${out}/${kind}${String(n++).padStart(2, '0')}_${t}.png` }); };
 const step = async (t, f) => { try { await f(); await shot(t); console.log('ok', t); } catch (e) { errs.push(`실패 ${t}: ${e.message.split('\n')[0]} / ${e.message.split('\n')[2] ?? ''}`); await shot('FAIL_' + t); } };
 const go = r => p.goto(base + '#/' + r).then(() => p.waitForTimeout(500));
-await step('setup', async () => { await go(''); await p.getByLabel('시험 날짜').fill(new Date(Date.now() + 45 * 864e5).toISOString().slice(0, 10)); await p.getByRole('button', { name: '학습 시작하기' }).click(); await p.locator('.sheet').waitFor(); });
+await step('setup', async () => { await go(''); await p.getByLabel('시험 날짜').fill(new Date(Date.now() + 45 * 864e5).toISOString().slice(0, 10)); await p.getByRole('button', { name: '시작하기', exact: true }).click(); await p.locator('.sheet').waitFor(); });
 await step('card_front', async () => { await go('vocab/study?new=1'); await p.locator('.fcard h2').waitFor(); });
 await step('card_back', async () => { await p.locator('.fcard').click(); await p.locator('.grades .g-good').waitFor(); });
 await step('card_after', async () => { for (const g of ['.g-good', '.g-again', '.g-easy']) { if (!await p.locator('.grades .g-good').count()) await p.locator('.fcard').click(); await p.locator('.grades ' + g).click(); await p.waitForTimeout(250); } });

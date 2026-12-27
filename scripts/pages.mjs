@@ -1,0 +1,7 @@
+// 화면 훑어보기: node scripts/pages.mjs <출력폴더> <d|m> <light|dark> <시연 백업> 경로...
+import { chromium } from 'playwright'; import { mkdirSync } from 'node:fs';
+const [out, k, scheme, backup, ...routes] = process.argv.slice(2), base = process.env.BASE ?? 'http://localhost:5199/'; mkdirSync(out, { recursive: true });
+const b = await chromium.launch(), c = await b.newContext({ viewport: k === 'm' ? { width: 390, height: 844 } : { width: 1360, height: 860 }, isMobile: k === 'm', hasTouch: k === 'm', colorScheme: scheme, locale: 'ko-KR' }), p = await c.newPage(); p.setDefaultTimeout(8000); p.on('pageerror', e => console.log('ERR', e.message));
+await p.goto(base); await p.getByRole('button', { name: /^시작하기$|학습 시작하기/ }).waitFor(); await p.goto(base + '#/settings'); p.once('dialog', d => d.accept()); await p.locator('input[type=file]').setInputFiles(backup); await p.getByText('복원했습니다.').waitFor();
+let n = 0; for (const r of routes) { const [path, act] = r.split('@'); await p.goto(base + '#/' + path); await p.waitForTimeout(900); try { if (act === 'pick') await p.locator('.choices button').nth(1).click(); if (act === 'open') await p.locator('.g-open').click(); if (act?.startsWith('b=')) await p.getByRole('button', { name: act.slice(2) }).first().click(); } catch (e) { console.log(path, e.message.split('\n')[0]); } await p.waitForTimeout(500); await p.screenshot({ path: `${out}/${k}${String(++n).padStart(2, '0')}.png` }); }
+await b.close();

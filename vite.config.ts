@@ -14,7 +14,7 @@ export default defineConfig(({ mode }) => ({
       manifest: {
         name: 'TOEIC Study Lab', short_name: 'Study Lab', lang: 'ko', start_url: './', scope: './',
         description: '단어·문법·RC·LC를 한곳에서 공부하는 토익 학습 플랫폼', display: 'standalone',
-        background_color: '#F4F7F3', theme_color: '#1F5B4B',
+        background_color: '#ffffff', theme_color: '#1B4F42',
         icons: [
           { src: 'icons/icon-192.png', sizes: '192x192', type: 'image/png' },
           { src: 'icons/icon-512.png', sizes: '512x512', type: 'image/png' },

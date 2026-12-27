@@ -24,7 +24,7 @@ export function Explain({ q, part, pick, onGuess, guessed }: { q: Q; part: numbe
     <Words w={q.w} />
     <div className="row wrap links">{q.pt && <span className="tag">{q.pt}</span>}{q.g && <Link className="link" to={`/grammar/${q.g}`}>관련 문법 보기</Link>}{part === 5 && <Link className="link" to={`/p5/run?like=${q.id}`}>같은 개념 새 문제</Link>}<Report k={q.id} /></div>
     {q.v && <Variant v={q.v} />}<Note k={'q:' + q.id} />
-    {q.rv !== 'ok' && q.rv !== 'fixed' && <p className="muted sm">자동 검사만 통과한 문항입니다. 이상한 점이 있으면 신고해 주세요.</p>}
+    {q.rv !== 'ok' && q.rv !== 'fixed' && <p className="muted sm">아직 다시 풀어 보지 않은 문항입니다. 이상한 점이 있으면 신고해 주세요.</p>}
   </div>;
 }
 export function QuestionView({ q, n, part, pick, reveal, onPick, onGuess, guessed, hideText, translate }: { q: Q; n?: number; part: number; pick: number; reveal: boolean; onPick: (i: number) => void; onGuess?: () => void; guessed?: boolean; hideText?: boolean; translate?: boolean }) {

@@ -2,7 +2,7 @@
 import { chromium } from 'playwright'; import { writeFileSync } from 'node:fs';
 const [out, ...docs] = process.argv.slice(2), base = process.env.BASE ?? 'http://localhost:4173/';
 const b = await chromium.launch(), p = await (await b.newContext({ locale: 'ko-KR' })).newPage(); p.on('pageerror', e => console.log('PAGEERR', e.message));
-await p.goto(base); await p.getByRole('button', { name: '학습 시작하기' }).click(); await p.locator('.sheet').waitFor();
+await p.goto(base); await p.getByRole('button', { name: '시작하기', exact: true }).click(); await p.locator('.sheet').waitFor();
 if (docs.some(d => /wrong|summary|unmem/.test(d))) { for (const r of ['p5/run?n=5', 'lc/run?p=3&n=1']) { await p.goto(base + '#/' + r); for (let i = 0; i < 3; i++) { await p.locator('.choices').first().locator('button').nth(i).click({ timeout: 3000 }).catch(() => {}); await p.getByRole('button', { name: /다음|마치기/ }).last().click({ timeout: 2000 }).catch(() => {}); } }
   await p.goto(base + '#/vocab/study?new=1'); for (let i = 0; i < 6; i++) { await p.locator('.fcard').click(); await p.locator('.g-again').click(); } }
 for (const d of docs) { const [k, ...o] = d.split(':'); await p.goto(base + '#/print?doc=' + k); await p.reload(); await p.locator('.docpick').waitFor();

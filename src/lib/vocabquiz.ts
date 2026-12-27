@@ -2,7 +2,7 @@ import { shuffle, short } from './content';
 import { POS } from './labels';
 import type { Word } from './types';
 export type Mode = 'card' | 'en2ko' | 'ko2en' | 'spell' | 'blank' | 'listen' | 'pos' | 'syn' | 'colloc' | 'speak' | 'mix';
-export const MODES: [Mode, string, string][] = [['card', '플래시카드', '뜻을 떠올리고 기억 정도를 고릅니다'], ['en2ko', '뜻 맞히기', '영어를 보고 한국어 뜻 고르기'], ['ko2en', '영어 맞히기', '한국어를 보고 영어 고르기'], ['spell', '철자 쓰기', '뜻과 발음을 듣고 직접 입력'], ['blank', '예문 빈칸', '문장에 알맞은 단어 고르기'], ['listen', '듣고 맞히기', '발음만 듣고 뜻 고르기'], ['pos', '품사 구별', '어미와 뜻으로 품사 고르기'], ['syn', '유의어·반의어', '비슷하거나 반대인 말 고르기'], ['colloc', '숙어 완성', '연어의 빈칸 채우기'], ['speak', '따라 읽기', '듣고 따라 말하며 녹음'], ['mix', '랜덤 시험', '여러 유형을 섞어 풀기']];
+export const MODES: [Mode, string, string][] = [['card', '플래시카드', '카드를 넘기며 외우기'], ['en2ko', '뜻 맞히기', '영어를 보고 한국어 뜻 고르기'], ['ko2en', '영어 맞히기', '한국어를 보고 영어 고르기'], ['spell', '철자 쓰기', '뜻과 발음을 듣고 직접 입력'], ['blank', '예문 빈칸', '문장에 알맞은 단어 고르기'], ['listen', '듣고 맞히기', '발음만 듣고 뜻 고르기'], ['pos', '품사 구별', '어미와 뜻으로 품사 고르기'], ['syn', '유의어·반의어', '비슷하거나 반대인 말 고르기'], ['colloc', '숙어 완성', '연어의 빈칸 채우기'], ['speak', '따라 읽기', '듣고 따라 말하며 녹음'], ['mix', '랜덤 시험', '여러 유형을 섞어 풀기']];
 export interface VQ { mode: Exclude<Mode, 'mix' | 'card' | 'speak'>; w: Word; prompt: string; sub?: string; opts: string[]; a: number; answer: string; form?: string }
 const esc = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 export function findForm(w: Word, en: string) { for (const f of [w.w, ...w.f].sort((a, b) => b.length - a.length)) { const m = en.match(new RegExp(`(?<![A-Za-z])${esc(f)}(?![A-Za-z])`, 'i')); if (m) return m[0]; } }

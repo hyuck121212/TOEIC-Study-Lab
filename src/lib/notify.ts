@@ -2,7 +2,7 @@ import { Capacitor } from '@capacitor/core';
 let timer = 0;
 /** 매일 알림. Android는 로컬 알림, 웹은 페이지가 열려 있는 동안만 동작한다. */
 export async function scheduleReminder(t: string): Promise<string> {
-  const body = '오늘의 단어 복습과 문제 풀이가 기다리고 있습니다.', [hour, minute] = t.split(':').map(Number);
+  const body = '오늘 복습할 단어와 문제가 있습니다.', [hour, minute] = t.split(':').map(Number);
   if (Capacitor.isNativePlatform()) {
     const { LocalNotifications: L } = await import('@capacitor/local-notifications'); await L.cancel({ notifications: [{ id: 1 }] }).catch(() => {}); if (!t) return '알림을 껐습니다.';
     if ((await L.requestPermissions()).display !== 'granted') return '알림 권한이 없어 켜지 못했습니다.';

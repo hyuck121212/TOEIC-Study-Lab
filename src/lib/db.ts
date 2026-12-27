@@ -1,6 +1,6 @@
 import Dexie, { type Table } from 'dexie';
 import { createEmptyCard, fsrs, Rating, type Card, type Grade } from 'ts-fsrs';
-export interface CardRow { id: string; due: number; card: Card; n: number; ok: number; last: number; first?: number }
+export interface CardRow { id: string; due: number; card: Card; n: number; ok: number; last: number; first?: number; known?: 1 }
 export interface Attempt { id?: number; qid: string; part: number; type: string; g?: string; ok: 0 | 1; sure: 0 | 1; ms: number; at: number; mode: 'study' | 'exam' | 'review'; pick: number }
 export interface Wrong { qid: string; part: number; type: string; g?: string; n: number; pick: number; at: number; due: number; step: number; kind: 'wrong' | 'guess'; done: 0 | 1 }
 export interface TimeRow { key: string; day: string; area: string; sec: number }
@@ -27,6 +27,10 @@ export async function gradeCard(id: string, grade: Grade, retention = 0.9, now =
   const row = await db.cards.get(id); const card = schedule(row?.card, grade, now, retention);
   const next: CardRow = { id, card, due: +new Date(card.due), n: (row?.n ?? 0) + 1, ok: (row?.ok ?? 0) + (grade > 1 ? 1 : 0), last: +now, first: row?.first ?? +now };
   await db.cards.put(next); return next;
+}
+/** 이미 아는 단어로 확인된 카드: 한 달쯤 뒤에 한 번만 다시 묻는다. 그날 외운 새 단어로는 세지 않는다. */
+export async function markKnown(ids: string[], now = new Date()) {
+  await db.cards.bulkPut(ids.map((id, i) => { const c = schedule(undefined, GRADE.easy, now), days = 25 + (i * 7) % 20, due = new Date(+now + days * DAY); return { id, card: { ...c, stability: 30, scheduled_days: days, due }, due: +due, n: 1, ok: 1, last: +now, first: +now, known: 1 as const }; }));
 }
 export const isMastered = (c?: CardRow) => !!c && c.card.stability >= 21;
 export function until(due: number, now = Date.now()) { const m = Math.max(1, Math.round((due - now) / 60000)); return m < 60 ? `${m}분` : m < 1440 ? `${Math.round(m / 60)}시간` : `${Math.round(m / 1440)}일`; }

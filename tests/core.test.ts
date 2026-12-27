@@ -2,8 +2,8 @@ import { readFileSync, existsSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { Rating } from 'ts-fsrs';
 import { schedule, DEFAULTS, dayKey } from '../src/lib/db';
-import { calendar, daysLeft, pace, todayTasks } from '../src/lib/plan';
-import { pickAdaptive, skills } from '../src/lib/recommend';
+import { calendar, daysLeft, pace, todayTasks, wordTarget } from '../src/lib/plan';
+import { pickAdaptive, rankNew, skills } from '../src/lib/recommend';
 import { clash, distract, findForm, makeQ, MODES } from '../src/lib/vocabquiz';
 import { slug } from '../src/lib/content';
 const rd = (n: string) => JSON.parse(readFileSync(`public/data/${n}.json`, 'utf8')), V = rd('vocab'), T0 = new Date('2027-01-04T09:00:00');
@@ -15,6 +15,7 @@ describe('학습 계획', () => {
   const R = { words: 5000, units: 60, p5: 300, p6: 28, p7: 24, lc: 90, exams: 3, due: 0, wrong: 0 }, now = +T0;
   it('시험일까지 남은 날을 센다', () => { expect(daysLeft({ ...DEFAULTS, date: '2027-01-18' }, now)).toBe(14); });
   it('밀리면 하루 분량이 늘어난다', () => { const s = { ...DEFAULTS, period: 30, planStart: '2027-01-04' }; expect(pace(s, 60, 60, now + 15 * 864e5).perDay).toBeGreaterThan(pace(s, 60, 60, now).perDay); });
+  it('하루 분량으로 볼 수 있는 만큼만 단어 목표로 잡아 첫날부터 밀리지 않는다', () => { const s = { ...DEFAULTS, period: 30, daily: 30, planStart: '2027-01-04' }; expect(wordTarget(s, 5000, 0)).toBe(900); expect(wordTarget(s, 5000, 200)).toBe(1100); expect(wordTarget(s, 500, 0)).toBe(500); });
   it('공부 시간이 길수록 오늘 할 일이 많고, 복습할 단어가 있으면 넣는다', () => { const f = (m: number, due = 0) => todayTasks({ ...DEFAULTS, minutes: m, planStart: '2027-01-04' }, { ...R, due }, now), sum = (l: any[]) => l.reduce((n, t) => n + t.min, 0); expect(sum(f(120))).toBeGreaterThan(sum(f(30))); expect(f(60, 40).some(t => t.key === 'due')).toBe(true); });
   it.each([7, 14, 30, 60, 90, 45])('%i일 달력을 만든다', n => { expect(calendar({ ...DEFAULTS, period: n, planStart: '2027-01-04' }, now)).toHaveLength(n); });
 });
@@ -33,7 +34,8 @@ describe('콘텐츠 자료', () => {
   const all = [...p5, ...g.flatMap((u: any) => u.qs), ...[...p6, ...p7, ...lc.filter((x: any) => x.qs)].flatMap((s: any) => s.qs), ...lc.filter((x: any) => !x.qs)];
   it('모든 문항에 정답과 선택지별 해설이 있다', () => { for (const q of all) { expect(q.c[q.a], q.id).toBeTruthy(); expect(q.why, q.id).toBeTruthy(); q.c.forEach((_: any, i: number) => i !== q.a && expect(q.x[i], q.id + i).toBeTruthy()); } });
   it('문항 id가 겹치지 않는다', () => { expect(new Set(all.map(q => q.id)).size).toBe(all.length); });
-  it('모의고사 3회가 공식 문항 수와 같고 서로 겹치지 않는다', () => { const by = new Map([...p6, ...p7, ...lc].map((x: any) => [x.id, x])), n = (l: string[]) => l.reduce((s, i) => s + (by.get(i)?.qs?.length ?? 1), 0), seen: string[] = []; expect(ex).toHaveLength(3); for (const e of ex) { expect([1, 2, 3, 4, 5, 6, 7].map(k => n(e['p' + k]))).toEqual([6, 25, 39, 30, 30, 16, 54]); for (let k = 1; k < 8; k++) seen.push(...e['p' + k]); } expect(new Set(seen).size).toBe(seen.length); });
+  it('모의고사 4회가 공식 문항 수와 같고 서로 겹치지 않는다', () => { const by = new Map([...p6, ...p7, ...lc].map((x: any) => [x.id, x])), n = (l: string[]) => l.reduce((s, i) => s + (by.get(i)?.qs?.length ?? 1), 0), seen: string[] = []; expect(ex).toHaveLength(4); for (const e of ex) { expect([1, 2, 3, 4, 5, 6, 7].map(k => n(e['p' + k]))).toEqual([6, 25, 39, 30, 30, 16, 54]); for (let k = 1; k < 8; k++) seen.push(...e['p' + k]); } expect(new Set(seen).size).toBe(seen.length); });
+  it('업무와 거리가 먼 단어는 새 단어에서 맨 끝에 나온다', () => { const lv = [3, 2, 4, 1], r = [...V].sort((a: any, b: any) => rankNew(a, lv) - rankNew(b, lv)); expect(r.slice(0, 5000).some((w: any) => w.lo)).toBe(false); expect(r.slice(0, 300).every((w: any) => w.d)).toBe(true); });
   it('사진과 음성 파일이 있다', () => { for (const x of lc) if (x.img) expect(existsSync('public/' + x.img)).toBe(true); const miss = V.filter((w: any) => !existsSync(`public/audio/w/${slug(w.w)}.mp3`)); expect(miss.map((w: any) => w.w)).toEqual([]); });
   it('날짜 키는 지역 시간 기준이다', () => { expect(dayKey(new Date(2027, 0, 5, 0, 10))).toBe('2027-01-05'); });
 });

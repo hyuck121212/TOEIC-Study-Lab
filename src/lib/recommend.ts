@@ -1,5 +1,6 @@
 import type { Attempt } from './db';
 import { DAY } from './db';
+import type { Word } from './types';
 export interface Skill { part: number; type: string; n: number; ok: number; p: number; avg: number; weak: number; streak: number }
 /** 파트별 문항 비중(실제 시험 200문항 기준). 많이 나오는 파트의 약점을 먼저 다룬다. */
 export const SHARE: Record<number, number> = { 0: 0.12, 1: 0.03, 2: 0.125, 3: 0.195, 4: 0.15, 5: 0.15, 6: 0.08, 7: 0.27 };
@@ -35,3 +36,5 @@ export function pickAdaptive<T extends { t: string; id: string; lv?: number }>(p
 export function similar<T extends { t: string; id: string; g?: string; lv?: number }>(q: T, pool: T[], seen: Set<string>, n = 3): T[] {
   return pool.filter(x => x.id !== q.id && x.t === q.t).map(x => [(x.g && x.g === q.g ? 3 : 0) + (seen.has(x.id) ? -4 : 0) - Math.abs((x.lv ?? 2) - (q.lv ?? 2)) * 0.5, x] as const).sort((a, b) => b[0] - a[0]).slice(0, n).map(x => x[1]);
 }
+/** 새 단어 순서: 심화 해설이 있는 단어, 목표에 맞는 난이도, 업무 주제가 먼저. 업무 지문과 거리가 먼 단어는 맨 끝. */
+export const rankNew = (w: Pick<Word, 'lo' | 'lv' | 't' | 'd'>, lv: number[]) => (w.lo ? 40 : 0) + lv.indexOf(w.lv) * 2 + (w.t === 'general' ? 3 : 0) - (w.d ? 20 : 0);
