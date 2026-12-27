@@ -1,0 +1,1 @@
+{ "appId": "io.github.hyuck121212.toeicstudylab", "appName": "TOEIC Study Lab", "webDir": "dist-android", "android": { "allowMixedContent": false }, "plugins": { "LocalNotifications": { "iconColor": "#1F5B4B" } } }
