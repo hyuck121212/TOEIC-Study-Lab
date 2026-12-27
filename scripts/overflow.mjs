@@ -1,0 +1,5 @@
+// 모든 지문·LC 세트를 360px 폭에서 열어 가로 넘침을 찾는다
+import { chromium } from 'playwright'; import { readFileSync } from 'node:fs';
+const rd = n => JSON.parse(readFileSync(`public/data/${n}.json`, 'utf8')), ids = [...rd('p6'), ...rd('p7')].map(s => 'set/' + s.id).concat(rd('grammar').map(u => 'grammar/' + u.id)), base = process.env.BASE ?? 'http://localhost:5199/', b = await chromium.launch(); let bad = 0;
+await Promise.all([0, 1, 2, 3].map(async k => { const p = await (await b.newContext({ viewport: { width: 360, height: 740 }, isMobile: true, hasTouch: true })).newPage(); p.on('pageerror', e => console.log('ERR', e.message)); await p.goto(base); for (const r of ids.filter((_, i) => i % 4 === k)) { await p.goto(base + '#/' + r); await p.locator('.doc, .gsec').first().waitFor({ timeout: 8000 }).catch(() => { console.log('안 열림', r); bad++; }); const w = await p.evaluate(() => document.documentElement.scrollWidth - 360); if (w > 1) { console.log(r, w); bad++; } } }));
+console.log(`${ids.length}개 화면 중 문제 ${bad}개`); await b.close();

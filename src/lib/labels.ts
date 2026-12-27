@@ -1,0 +1,14 @@
+export const TOPICS: Record<string, string> = { office: '일반 사무실', hr: '인사·채용', meeting: '회의·일정', contract: '계약·협상', marketing: '광고·마케팅', sales: '판매·고객 관리', finance: '금융·회계', bank: '은행·보험', manufacturing: '생산·제조', logistics: '물류·배송', travel: '출장·여행', hotel: '호텔·숙박', transport: '공항·교통', reservation: '예약·취소', food: '식당·음식', facility: '시설·부동산', tech: '기술·연구', education: '교육·행사', notice: '공지사항', email: '업무 이메일', service: '서비스·환불', advanced: '고난도 형용사·부사', function: '전치사·접속사', general: '일반 어휘' };
+export const LEVELS = ['', '기초', '중급', '실전', '심화'];
+export const POS: Record<string, string> = { n: '명사', v: '동사', adj: '형용사', adv: '부사', prep: '전치사', conj: '접속사', pron: '대명사', det: '한정사', num: '수사', int: '감탄사', aux: '조동사' };
+export const P5T: Record<string, string> = { pos: '품사', noun: '명사', pron: '대명사', adjadv: '형용사와 부사', agree: '수일치', tense: '시제', voice: '능동태와 수동태', gerinf: '동명사와 부정사', part: '분사', prep: '전치사', conj: '접속사', rel: '관계사', comp: '비교 표현', vocab: '어휘 선택', colloc: '숙어와 연어', context: '문맥 판단', mixed: '복합 문법' };
+export const P6T: Record<string, string> = { grammar: '문법', vocab: '어휘', linker: '접속 표현', sentence: '문장 삽입' };
+export const P7T: Record<string, string> = { main: '주제', purpose: '목적', detail: '세부 정보', infer: '추론', not: 'NOT 문제', vocab: '어휘 의미', insert: '문장 삽입', intent: '발화 의도', who: '작성자·수신자', cross: '복수 지문 통합' };
+export const LCT: Record<string, string> = { photo: '사진 묘사', who: 'Who', when: 'When', where: 'Where', why: 'Why', how: 'How', what: 'What·Which', yesno: '일반 의문문', tag: '부가 의문문', choice: '선택 의문문', request: '요청·제안', statement: '평서문', indirect: '간접 응답', main: '주제·목적', place: '장소', detail: '세부 정보', reason: '이유·문제점', next: '다음에 할 일', intent: '발화 의도', graphic: '도표 연계', infer: '추론' };
+export const KIND: Record<string, string> = { email: '이메일', memo: '사내 메모', notice: '공지', ad: '광고', letter: '편지', article: '기사', report: '보고서', event: '행사 안내', service: '고객 안내', internal: '사내 문서', chat: '문자·채팅', web: '웹페이지', reservation: '예약 확인서', invoice: '청구서', schedule: '일정표', receipt: '영수증', product: '상품 설명', job: '채용 공고', form: '양식', review: '후기',
+  office: '사무실 대화', phone: '전화', meeting: '회의', travel: '출장·여행', shop: '매장', hr: '인사', chart: '도표 연계', three: '3인 대화', announce: '안내 방송', airport: '공항·교통', broadcast: '방송', talk: '연설·소개', tour: '견학', news: '뉴스' };
+export const PARTN: Record<number, string> = { 1: 'Part 1', 2: 'Part 2', 3: 'Part 3', 4: 'Part 4', 5: 'Part 5', 6: 'Part 6', 7: 'Part 7', 0: '문법' };
+export const typeLabel = (part: number, t: string) => (part === 5 || part === 0 ? P5T : part === 6 ? P6T : part === 7 ? P7T : LCT)[t] ?? t;
+export const DOW = ['일', '월', '화', '수', '목', '금', '토'];
+/** 받침에 맞춰 조사 선택: josa('계약', '을/를') */
+export function josa(w: string, p: string) { const [a, b] = p.split('/'); const c = w.charCodeAt(w.length - 1); return w + (c >= 0xac00 && c <= 0xd7a3 && (c - 0xac00) % 28 ? a : b); }

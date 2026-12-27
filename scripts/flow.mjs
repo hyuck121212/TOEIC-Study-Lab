@@ -1,0 +1,24 @@
+// 실제 사용 흐름 점검: node scripts/flow.mjs <출력폴더> <m|d>
+import { chromium } from 'playwright';
+const [out, kind] = process.argv.slice(2), base = process.env.BASE ?? 'http://localhost:5199/';
+const b = await chromium.launch(), c = await b.newContext({ viewport: kind === 'm' ? { width: 390, height: 844 } : { width: 1360, height: 860 }, isMobile: kind === 'm', hasTouch: kind === 'm', locale: 'ko-KR', permissions: [] });
+const p = await c.newPage(), errs = []; p.on('console', m => m.type() === 'error' && errs.push(m.text().slice(0, 300))); p.on('pageerror', e => errs.push('PAGEERR ' + e.message.slice(0, 400))); p.setDefaultTimeout(6000);
+let n = 0; const shot = async t => { await p.waitForTimeout(350); const ov = await p.evaluate(() => document.documentElement.scrollWidth - innerWidth); if (ov > 1) errs.push(`가로 넘침 ${t} ${ov}`); await p.screenshot({ path: `${out}/${kind}${String(n++).padStart(2, '0')}_${t}.png` }); };
+const step = async (t, f) => { try { await f(); await shot(t); console.log('ok', t); } catch (e) { errs.push(`실패 ${t}: ${e.message.split('\n')[0]} / ${e.message.split('\n')[2] ?? ''}`); await shot('FAIL_' + t); } };
+const go = r => p.goto(base + '#/' + r).then(() => p.waitForTimeout(500));
+await step('setup', async () => { await go(''); await p.getByLabel('시험 날짜').fill(new Date(Date.now() + 45 * 864e5).toISOString().slice(0, 10)); await p.getByRole('button', { name: '학습 시작하기' }).click(); await p.locator('.sheet').waitFor(); });
+await step('card_front', async () => { await go('vocab/study?new=1'); await p.locator('.fcard h2').waitFor(); });
+await step('card_back', async () => { await p.locator('.fcard').click(); await p.locator('.grades .g-good').waitFor(); });
+await step('card_after', async () => { for (const g of ['.g-good', '.g-again', '.g-easy']) { if (!await p.locator('.grades .g-good').count()) await p.locator('.fcard').click(); await p.locator('.grades ' + g).click(); await p.waitForTimeout(250); } });
+for (const m of ['en2ko', 'ko2en', 'spell', 'blank', 'listen', 'pos', 'syn', 'colloc', 'speak', 'mix', '없는모드']) await step('mode_' + m, async () => { await go('vocab/study?mode=' + m + '&deep=1'); await p.locator('.quiz, .cardrun, .fcard').first().waitFor(); });
+await step('grammar', async () => { await go('grammar/g01'); await p.locator('.gsec').first().waitFor(); });
+await step('p5_answer', async () => { await go('p5/run?n=5'); await p.locator('.choices button').first().click(); await p.locator('.explain').waitFor(); });
+await step('p6', async () => { await go('p6'); await p.locator('.setlist a').first().click(); await p.locator('.choices button').first().click(); await p.locator('.explain').first().waitFor(); });
+await step('p7', async () => { await go('p7'); await p.locator('.setlist a').nth(3).click(); await p.locator('.choices button').first().click(); await p.locator('.explain').first().waitFor(); });
+await step('wordpop', async () => { await p.locator('.tok').nth(12).click(); await p.locator('.wordpop').waitFor(); });
+await step('lc1', async () => { await go('lc/run?p=1'); await p.locator('.photo img').waitFor(); });
+await step('lc3', async () => { await go('lc/run?p=3'); await p.locator('.player').waitFor(); });
+await step('pp', async () => { await go('paraphrase'); await p.locator('.ppl').waitFor(); });
+await step('exam', async () => { await go('exam'); await p.locator('button', { hasText: '시작하기' }).first().click(); await p.getByRole('button', { name: '시험 시작' }).click(); await p.locator('.clock').waitFor(); });
+await step('wrong', async () => { await go('wrong'); }); await step('stats', async () => { await go('stats'); await p.locator('.chart').waitFor(); }); await step('home', async () => { await go(''); await p.locator('.sheet').waitFor(); }); await step('review', async () => { await go('review'); }); await step('search', async () => { await go('search?q=invoice'); await p.locator('.res').first().waitFor(); });
+console.log(errs.length ? [...new Set(errs)].join('\n') : 'no errors'); await b.close();
