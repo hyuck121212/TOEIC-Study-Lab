@@ -41,7 +41,7 @@ diversify|v.다각화하다|finance|diversify a portfolio=투자를 분산하다
 exploit|v.(최대한) 활용하다; 착취하다|general|exploit an opportunity=기회를 활용하다|Smaller firms can exploit gaps that large rivals ignore.|작은 기업은 대형 경쟁사가 외면하는 틈새를 활용할 수 있습니다.
 referendum|n.국민 투표, 주민 투표|general|hold a referendum=주민 투표를 실시하다|The town will hold a referendum on the new tax.|그 마을은 새 세금에 관해 주민 투표를 실시합니다.
 treaty|n.조약|general|sign a treaty=조약에 서명하다;trade treaty=통상 조약|The treaty removes most duties between the two countries.|그 조약으로 양국 간 대부분의 관세가 없어집니다.
-sophisticate|v.정교하게 하다; n.세련된 사람|advanced|sophisticated equipment=정교한 장비;sophisticated taste=세련된 취향|The lab is equipped with sophisticated testing instruments.|연구실에는 정교한 시험 기기가 갖춰져 있습니다.
+sophisticate|adj.(sophisticated) 정교한, 세련된; v.정교하게 하다; n.세련된 사람|advanced|sophisticated equipment=정교한 장비;sophisticated taste=세련된 취향|The lab is equipped with sophisticated testing instruments.|연구실에는 정교한 시험 기기가 갖춰져 있습니다.
 multi|adj.여러, 다수의(복합어에 쓰임)|general|multi-year contract=다년 계약;multi-purpose room=다목적실|The caterer signed a multi-year contract with the university.|그 출장 요리 업체는 대학과 다년 계약을 맺었습니다.
 taxation|n.과세, 조세|finance|double taxation=이중 과세|The seminar explains the taxation of overseas income.|세미나에서는 해외 소득 과세를 설명합니다.
 technological|adj.기술의, 과학 기술의|tech|technological advances=기술 발전|Technological advances have made remote inspections possible.|기술 발전으로 원격 점검이 가능해졌습니다.
@@ -467,7 +467,7 @@ supervision|n.감독, 관리|hr|under the supervision of=~의 감독하에;witho
 dictate|v.좌우하다, 지시하다; 받아쓰게 하다|advanced|dictate terms=조건을 정해 요구하다|Budget limits will dictate the size of the event.|예산 한도가 행사 규모를 좌우할 것입니다.
 purely|adv.순전히, 오로지|general|purely coincidental=순전히 우연인|The change was made purely for safety reasons.|그 변경은 순전히 안전상의 이유로 이루어졌습니다.
 substitution|n.대체, 교체|food|make a substitution=다른 것으로 바꾸다|The kitchen allows the substitution of salad for fries.|주방에서는 감자튀김을 샐러드로 바꿔 줍니다.
-pursuit|n.추구, 뒤쫓음|advanced|in pursuit of=~을 추구하여|She left banking in pursuit of a career in design.|그녀는 디자인 분야의 경력을 쫓아 은행업을 떠났습니다.
+pursuit|n.추구, 뒤쫓음|advanced|in pursuit of=~을 추구하여|She left banking in pursuit of a career in design.|그녀는 디자인 분야의 경력을 좇아 은행업을 떠났습니다.
 minimal|adj.최소의, 아주 적은|general|minimal cost=최소 비용|The repairs caused minimal disruption to our operations.|수리는 업무에 거의 지장을 주지 않았습니다.
 vector|n.벡터; (병원균) 매개체|tech|vector graphics=벡터 그래픽|Send the logo as a vector file so it prints clearly.|선명하게 인쇄되도록 로고를 벡터 파일로 보내 주세요.
 endowment|n.기부금, 기금|finance|endowment fund=기부 기금|The college's endowment pays for dozens of scholarships.|그 대학의 기금으로 수십 건의 장학금이 지급됩니다.
@@ -557,7 +557,7 @@ entail|v.수반하다, 필요로 하다|advanced|entail -ing=~하는 일을 수�
 attributable|adj.~에 기인하는|finance|attributable to=~에 기인하는|The increase in profit is largely attributable to lower costs.|이익 증가는 주로 비용 절감에 기인합니다.
 revolutionary|adj.혁명적인, 획기적인|tech|revolutionary design=획기적인 설계|The brochure describes the blender as a revolutionary product.|책자는 그 믹서를 획기적인 제품이라고 소개합니다.
 carmaker|n.자동차 제조사|manufacturing|Japanese carmaker=일본 자동차 회사|The carmaker announced a new battery plant in Ohio.|그 자동차 회사는 오하이오에 새 배터리 공장을 세운다고 발표했습니다.
-discretionary|adj.재량에 따른|finance|discretionary income=가처분 여유 소득;discretionary bonus=재량 상여금|Year-end bonuses are discretionary rather than guaranteed.|연말 상여금은 보장된 것이 아니라 회사 재량입니다.
+discretionary|adj.재량에 따른|finance|discretionary income=재량 소득;discretionary bonus=재량 상여금|Year-end bonuses are discretionary rather than guaranteed.|연말 상여금은 보장된 것이 아니라 회사 재량입니다.
 reconciliation|n.(계정) 대조, 조정; 화해|finance|bank reconciliation=은행 계정 조정|The monthly reconciliation turned up a missing payment.|월별 계정 대조에서 누락된 지급 건이 발견되었습니다.
 directive|n.지시, 지침|office|issue a directive=지침을 내리다|A directive from headquarters limits overtime this month.|본사 지침에 따라 이번 달 초과 근무가 제한됩니다.
 mutually|adv.서로, 상호 간에|contract|mutually agreeable=양측이 모두 동의하는;mutually exclusive=상호 배타적인|Let's choose a mutually convenient time to meet.|서로 편한 시간을 정해 만납시다.

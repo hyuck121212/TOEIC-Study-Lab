@@ -243,7 +243,7 @@ mainly|adv.주로|general||Our customers come mainly from the surrounding neighb
 mouth|n.입, 어귀|general|word of mouth=입소문|The salon gets most of its new clients through word of mouth.|그 미용실은 신규 고객 대부분을 입소문으로 얻습니다.
 noise|n.소음|facility|noise level=소음 수준|Tenants have complained about noise from the roof repairs.|세입자들이 지붕 수리 소음에 대해 불만을 제기했습니다.
 manner|n.방식, 태도; (pl.) 예절|general|in a professional manner=전문가다운 방식으로|Staff should answer the phone in a polite manner.|직원은 공손한 태도로 전화를 받아야 합니다.
-gun|n.총, 분사기|general|glue gun=접착제 총|Use a glue gun to attach the labels to the display.|접착제 총으로 전시물에 라벨을 붙이십시오.
+gun|n.총, 분사기|general|glue gun=글루건|Use a glue gun to attach the labels to the display.|글루건으로 전시물에 라벨을 붙이십시오.
 square|n.정사각형, 광장; adj.제곱의|general|square meter=제곱미터|The warehouse provides five thousand square feet of storage.|그 창고는 5천 제곱피트의 보관 공간을 제공합니다.
 occasion|n.경우, 행사|general|special occasion=특별한 날|The restaurant offers private rooms for special occasions.|그 식당은 특별한 행사를 위한 별실을 제공합니다.
 familiar|adj.친숙한, 잘 아는|office|be familiar with=~을 잘 알다|Applicants should be familiar with spreadsheet software.|지원자는 스프레드시트 프로그램을 잘 다룰 줄 알아야 합니다.
@@ -280,7 +280,7 @@ assessment|n.평가, 사정|office|risk assessment=위험 평가|A safety assess
 shoe|n.신발|general|a pair of shoes=신발 한 켤레|Closed-toe shoes are required in the workshop.|작업장에서는 앞이 막힌 신발을 신어야 합니다.
 ought|aux.~해야 한다|function|ought to=~해야 한다|You ought to back up your files every week.|파일은 매주 백업해야 합니다.
 ad|n.광고|marketing|classified ad=안내 광고|I saw your ad for a part-time cashier.|시간제 계산원 구인 광고를 보았습니다.
-fee|n.요금, 수수료|finance|membership fee=회비;late fee=연체료|There is a small fee for replacing a lost badge.|분실한 사원증을 재발급하려면 소액의 수수료가 있습니다.
+fee|n.요금, 수수료|finance|membership fee=회비;late fee=연체료|There is a small fee for replacing a lost badge.|분실한 사원증을 재발급하려면 소액의 수수료가 듭니다.
 hall|n.홀, 회관, 복도|facility|city hall=시청;down the hall=복도 저쪽에|The copy machine is down the hall on your right.|복사기는 복도 저쪽 오른편에 있습니다.
 regulation|n.규정, 규제|notice|safety regulations=안전 규정|New regulations require labels to list all ingredients.|새 규정에 따라 라벨에 모든 성분을 표시해야 합니다.
 escape|v.탈출하다, 벗어나다; n.탈출|facility|fire escape=비상 계단|Never block the path to the fire escape.|비상 계단으로 가는 통로를 절대 막지 마십시오.
@@ -571,7 +571,7 @@ settlement|n.합의, 해결, 정산, 정착지|contract|reach a settlement=합�
 gap|n.틈, 격차, 공백|general|skills gap=기술 격차|Training can narrow the gap between new and experienced staff.|교육은 신입과 경력 직원 간의 격차를 좁힐 수 있습니다.
 widely|adv.널리, 폭넓게|general|widely used=널리 사용되는|The software is widely used by accounting firms.|그 소프트웨어는 회계 법인에서 널리 사용됩니다.
 minimum|n.최소, 최저; adj.최소한의|general|a minimum of=최소 ~|A minimum purchase of thirty dollars is required.|최소 30달러 이상 구매해야 합니다.
-northern|adj.북쪽의|general|northern region=북부 지역|Snow has closed several roads in the northern part.|눈 때문에 북부의 도로 여러 곳이 통제되었습니다.
+northern|adj.북쪽의|general|northern region=북부 지역|Snow has closed several roads in the northern part of the county.|눈 때문에 카운티 북부의 도로 여러 곳이 통제되었습니다.
 estate|n.부동산, 재산, 사유지|finance|real estate=부동산|She works as a real estate agent in the suburbs.|그녀는 교외에서 부동산 중개인으로 일합니다.
 equally|adv.똑같이, 동등하게|general|equally important=똑같이 중요한|The tips are shared equally among all servers.|팁은 모든 종업원이 똑같이 나눠 가집니다.
 expose|v.노출시키다, 폭로하다|general|be exposed to=~에 노출되다|Do not expose the battery to extreme heat.|배터리를 고열에 노출하지 마십시오.

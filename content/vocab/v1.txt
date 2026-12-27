@@ -165,7 +165,7 @@ donate|v.기부하다, 기증하다|general|donate to charity=자선 단체에 �
 outstanding|adj.뛰어난; 미지불의, 미해결의|finance|outstanding balance=미납 잔액;outstanding performance=탁월한 성과|Our records show an outstanding balance of two hundred dollars.|저희 기록에는 200달러의 미납 잔액이 있습니다.
 skim|v.훑어보다|office|skim through=대충 훑어보다|I only had time to skim the proposal before the meeting.|회의 전에 제안서를 훑어볼 시간밖에 없었습니다.
 briefcase|n.서류 가방|office||Someone left a leather briefcase in the conference room.|누군가 회의실에 가죽 서류 가방을 두고 갔습니다.
-dessert|n.디저트, 후식|food|dessert menu=디저트 메뉴|The set dinner comes with soup and a choice of dessert.|저녁 정식에는 수프와 선택 디저트가 함께 나옵니다.
+dessert|n.디저트, 후식|food|dessert menu=디저트 메뉴|The set dinner comes with soup and a choice of dessert.|저녁 정식에는 수프와 원하는 디저트 하나가 함께 나옵니다.
 impact|n.영향, 충격; v.영향을 주다|marketing|have an impact on=~에 영향을 주다;environmental impact=환경 영향|The price increase had little impact on overall sales.|가격 인상은 전체 매출에 거의 영향을 주지 않았습니다.
 innovative|adj.혁신적인|advanced|innovative product=혁신적인 제품|The judges praised her innovative approach to reducing packaging waste.|심사위원들은 포장 폐기물을 줄이는 그 사람의 혁신적인 방식을 칭찬했습니다.
 inquire|v.문의하다|email|inquire about=~에 대해 문의하다|I am writing to inquire about your catering rates.|출장 음식 요금을 문의하고자 글을 씁니다.
@@ -267,7 +267,7 @@ painter|n.도장공, 화가|facility||The painter will finish the hallway walls 
 patron|n.고객, 단골; 후원자|service|library patron=도서관 이용자;regular patron=단골손님|Each library patron may borrow up to ten books at once.|도서관 이용자는 한 번에 최대 10권을 빌릴 수 있습니다.
 prescription|n.처방(전), 처방약|general|fill a prescription=처방전대로 약을 짓다|You can pick up your prescription after four this afternoon.|오늘 오후 4시 이후에 처방약을 찾아가실 수 있습니다.
 productive|adj.생산적인|office|productive meeting=생산적인 회의|Short, focused meetings tend to be far more productive.|짧고 집중된 회의가 훨씬 더 생산적인 경향이 있습니다.
-salad|n.샐러드|food|salad bar=샐러드 바|The lunch special comes with a small green salad.|점심 특선에는 작은 녹색 샐러드가 함께 나옵니다.
+salad|n.샐러드|food|salad bar=샐러드 바|The lunch special comes with a small green salad.|점심 특선에는 작은 그린 샐러드가 함께 나옵니다.
 stack|n.더미, 무더기; v.쌓다|office|a stack of=~ 한 무더기|A stack of unopened mail was waiting on my desk.|뜯지 않은 우편물 더미가 내 책상에 놓여 있었습니다.
 delegate|n.대표, 대의원; v.위임하다|meeting|delegate tasks=업무를 위임하다|Good managers delegate tasks according to each person's strengths.|좋은 관리자는 각자의 강점에 따라 업무를 위임합니다.
 salesperson|n.판매원, 영업 사원|sales||The salesperson explained the differences between the two models.|판매원이 두 모델의 차이를 설명해 주었습니다.
@@ -370,7 +370,7 @@ oven|n.오븐|food|microwave oven=전자레인지|Preheat the oven before puttin
 pant|n.바지(주로 pants)|general|a pair of pants=바지 한 벌|The store will shorten any pant leg free of charge.|그 매장은 어떤 바지 밑단이든 무료로 줄여 줍니다.
 profitable|adj.수익성이 있는|finance|profitable business=수익성 있는 사업|The overseas branch became profitable in its second year.|해외 지점은 2년째에 흑자를 냈습니다.
 refrigerator|n.냉장고|facility||Label any food you leave in the office refrigerator.|사무실 냉장고에 두는 음식에는 이름표를 붙이세요.
-reimburse|v.상환하다, 변제하다|finance|reimburse expenses=경비를 환급하다|The company will reimburse travel expenses within two weeks.|회사는 2주 안에 출장 경비를 환급해 줍니다.
+reimburse|v.(비용을) 환급하다, 변제하다|finance|reimburse expenses=경비를 환급하다|The company will reimburse travel expenses within two weeks.|회사는 2주 안에 출장 경비를 환급해 줍니다.
 showroom|n.전시실, 전시 판매장|sales|furniture showroom=가구 전시장|Visit our showroom to try the chairs before ordering.|주문 전에 의자를 직접 써 보시려면 전시장을 방문하세요.
 vegetarian|adj.채식의; n.채식주의자|food|vegetarian option=채식 메뉴|A vegetarian option is available on all flights over three hours.|3시간이 넘는 모든 항공편에는 채식 메뉴가 있습니다.
 administrator|n.관리자, 행정 담당자|office|system administrator=시스템 관리자|Ask the system administrator to restore your account access.|계정 접근 권한을 복구해 달라고 시스템 관리자에게 요청하세요.
@@ -436,9 +436,9 @@ boardroom|n.이사회실, 중역 회의실|meeting||The investors are waiting fo
 carpenter|n.목수|facility||A carpenter built custom shelves for the reading room.|목수가 열람실에 맞춤 선반을 만들었습니다.
 caterer|n.출장 음식 업체|food|hire a caterer=출장 음식 업체를 고용하다|The caterer needs a final head count by Monday.|출장 음식 업체는 월요일까지 최종 인원수가 필요합니다.
 classify|v.분류하다|office|classify A as B=A를 B로 분류하다;classified ad=항목별 광고|The library classifies each new book by subject.|도서관은 모든 신간을 주제별로 분류합니다.
-consultation|n.상담, 협의|service|free consultation=무료 상담;in consultation with=~와 협의하여|Schedule a free consultation with one of our planners.|당사 설계 담당자와의 무료 상담을 예약하세요.
+consultation|n.상담, 협의|service|free consultation=무료 상담;in consultation with=~와 협의하여|Schedule a free consultation with one of our planners.|당사 플래너와의 무료 상담을 예약하세요.
 durable|adj.내구성이 있는|manufacturing|durable material=내구성 있는 소재|These durable work boots are designed to last for years.|이 튼튼한 작업화는 여러 해 동안 신도록 설계되었습니다.
-glove|n.장갑|manufacturing|a pair of gloves=장갑 한 켤레|Put on a clean glove before handling any food.|식품을 만지기 전에 깨끗한 장갑을 끼세요.
+glove|n.장갑|manufacturing|a pair of gloves=장갑 한 켤레|Put on clean gloves before handling any food.|식품을 만지기 전에 깨끗한 장갑을 끼세요.
 hardware|n.하드웨어; 철물|tech|hardware store=철물점;computer hardware=컴퓨터 하드웨어|The technician suspects a hardware problem rather than a software error.|기사는 소프트웨어 오류보다는 하드웨어 문제로 의심합니다.
 malfunction|n.오작동; v.제대로 작동하지 않다|tech|equipment malfunction=장비 고장|A sensor malfunction stopped the production line for an hour.|센서 오작동으로 생산 라인이 한 시간 멈췄습니다.
 outdated|adj.구식의, 시대에 뒤진|tech|outdated equipment=노후 장비|Our outdated software cannot open the client's files.|우리의 구식 소프트웨어는 고객의 파일을 열지 못합니다.
@@ -447,7 +447,7 @@ postcard|n.우편엽서|marketing||Residents received a postcard announcing the 
 prospective|adj.장래의, 유망한, 예비의|sales|prospective client=잠재 고객;prospective employee=입사 지원 예정자|Sales staff met with a prospective buyer from Brazil.|영업 직원들이 브라질의 잠재 구매자를 만났습니다.
 revision|n.수정, 개정|office|make a revision=수정하다|The proposal needs one more revision before submission.|제안서는 제출 전에 한 번 더 수정해야 합니다.
 strictly|adv.엄격하게; 순전히|notice|strictly prohibited=엄격히 금지된;strictly confidential=극비의|Parking in the fire lane is strictly prohibited.|소방 차로 주차는 엄격히 금지됩니다.
-tomato|n.토마토|food|tomato sauce=토마토소스|The farm supplies each tomato used in our sauces.|그 농장은 우리 소스에 쓰는 모든 토마토를 공급합니다.
+tomato|n.토마토|food|tomato sauce=토마토소스|The farm supplies every tomato used in our sauces.|그 농장은 우리 소스에 쓰는 모든 토마토를 공급합니다.
 tray|n.쟁반; (서류) 정리함|food|paper tray=용지함;serving tray=서빙 쟁반|Add more sheets to the paper tray before printing.|인쇄하기 전에 용지함에 종이를 더 넣으세요.
 vendor|n.판매업체, 납품업체, 노점상|sales|approved vendor=승인된 공급업체;food vendor=음식 노점상|Every vendor at the fair must display a permit.|박람회의 모든 판매업체는 허가증을 게시해야 합니다.
 withdrawal|n.인출; 철회|bank|cash withdrawal=현금 인출;make a withdrawal=인출하다|A withdrawal of three hundred dollars appears on my statement.|내 거래 내역서에 300달러 인출이 찍혀 있습니다.
@@ -547,7 +547,7 @@ jam|n.(기계) 걸림; 교통 체증; 잼; v.걸리다|office|paper jam=용지 �
 nail|n.못; 손톱|facility|nail salon=네일 숍|A loose nail in the floorboard tore the carpet.|마룻바닥의 헐거운 못 때문에 카펫이 찢어졌습니다.
 optimistic|adj.낙관적인|finance|optimistic about=~에 대해 낙관적인;cautiously optimistic=조심스럽게 낙관하는|Executives are optimistic about sales in the coming year.|경영진은 내년 매출에 대해 낙관적입니다.
 pedestrian|n.보행자; adj.보행자용의|transport|pedestrian crossing=횡단보도|The new bridge is reserved for pedestrians and cyclists.|새 다리는 보행자와 자전거 이용자 전용입니다.
-projection|n.예측, 추정; 영사|finance|sales projection=매출 전망|The revised projection shows revenue rising by eight percent.|수정된 전망은 매출이 8퍼센트 늘 것으로 보여 줍니다.
+projection|n.예측, 추정; 영사|finance|sales projection=매출 전망|The revised projection shows revenue rising by eight percent.|수정된 전망에 따르면 매출은 8퍼센트 늘 것으로 보입니다.
 sleeve|n.소매; 덮개, 커버|general|long-sleeve shirt=긴소매 셔츠;laptop sleeve=노트북 파우치|The uniform shirts are available with a short or long sleeve.|유니폼 셔츠는 반소매나 긴소매로 제공됩니다.
 suburb|n.교외|general|in the suburbs=교외에|Many young families are moving to a suburb north of the city.|많은 젊은 가족이 도시 북쪽 교외로 이사하고 있습니다.
 takeover|n.인수, 기업 매수|finance|hostile takeover=적대적 인수;takeover bid=인수 제안|Workers worried about layoffs after news of the takeover.|인수 소식이 알려진 후 직원들은 해고를 걱정했습니다.

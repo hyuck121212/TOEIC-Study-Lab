@@ -600,5 +600,306 @@
    "be crowded with=~로 붐비다",
    "railing=난간"
   ]
+ },
+ {
+  "id": "p1-21",
+  "t": "photo",
+  "q": "",
+  "c": [
+   "A traveler is walking with a suitcase.",
+   "A traveler is boarding a train.",
+   "A traveler is looking at a schedule on the wall.",
+   "A traveler is sitting on a bench."
+  ],
+  "cko": [
+   "여행객이 여행 가방을 끌고 걷고 있다.",
+   "여행객이 열차에 타고 있다.",
+   "여행객이 벽에 붙은 시간표를 보고 있다.",
+   "여행객이 벤치에 앉아 있다."
+  ],
+  "why": "빨간 가방과 함께 걸어가는 모습입니다.",
+  "x": [
+   "열차는 보이지만 타는 동작이 아닙니다.",
+   "표지판은 있지만 쳐다보고 있지 않습니다.",
+   "벤치가 없고 걷는 중입니다."
+  ],
+  "img": "img/p1/p1-21.webp",
+  "alt": "지하철역처럼 보이는 승강장 앞에서 한 사람이 빨간 여행 가방을 끌고 걸어가고 있다",
+  "credit": "사진 Israel Sundseth kappuru, CC0 1.0 (Wikimedia Commons)",
+  "w": [
+   "suitcase=여행 가방",
+   "board=(탈것에) 타다"
+  ]
+ },
+ {
+  "id": "p1-22",
+  "t": "photo",
+  "q": "",
+  "c": [
+   "Someone is pouring a drink into a cup.",
+   "Someone is putting a lid on a cup.",
+   "Someone is wiping a counter.",
+   "Someone is stacking some paper cups."
+  ],
+  "cko": [
+   "누군가 컵에 음료를 붓고 있다.",
+   "누군가 컵에 뚜껑을 덮고 있다.",
+   "누군가 조리대를 닦고 있다.",
+   "누군가 종이컵을 쌓고 있다."
+  ],
+  "why": "금속 주전자를 기울여 컵에 붓는 동작입니다.",
+  "x": [
+   "컵에 뚜껑이 없고, 덮는 동작도 없습니다.",
+   "조리대를 닦는 동작이 없습니다.",
+   "컵은 하나이며 손에 들고 있습니다."
+  ],
+  "img": "img/p1/p1-22.webp",
+  "alt": "한 손으로 흰 종이컵을 들고 다른 손으로 금속 주전자에 든 우유를 커피에 붓고 있다",
+  "credit": "사진 Tim Wright timdwright, CC0 1.0 (Wikimedia Commons)",
+  "w": [
+   "pour=붓다",
+   "lid=뚜껑"
+  ]
+ },
+ {
+  "id": "p1-23",
+  "t": "photo",
+  "q": "",
+  "c": [
+   "Some plates have been stacked on a shelf.",
+   "Some diners are being seated.",
+   "A cook is carrying a tray outside.",
+   "Some lamps are being taken down."
+  ],
+  "cko": [
+   "접시들이 선반에 쌓여 있다.",
+   "손님들이 자리를 안내받고 있다.",
+   "요리사가 쟁반을 밖으로 나르고 있다.",
+   "조명들이 떼어지고 있다."
+  ],
+  "why": "조리대 위쪽 선반에 접시가 여러 더미로 쌓여 있습니다.",
+  "x": [
+   "손님은 보이지 않고 주방 안입니다.",
+   "쟁반을 든 사람이 없습니다.",
+   "조명은 달려 있을 뿐 떼는 사람이 없습니다."
+  ],
+  "img": "img/p1/p1-23.webp",
+  "alt": "식당 주방에서 흰 조리복을 입은 사람이 등을 보이고 서 있고 위에는 조명이 줄지어 달려 있으며 선반에 접시가 쌓여 있다",
+  "credit": "사진 Michael Browning michaelwb, CC0 1.0 (Wikimedia Commons)",
+  "w": [
+   "stack=쌓다",
+   "take down=떼어 내다"
+  ]
+ },
+ {
+  "id": "p1-24",
+  "t": "photo",
+  "q": "",
+  "c": [
+   "Some food is being cooked on a grill.",
+   "Some food is being served to customers.",
+   "Some baskets are being filled with bread.",
+   "Some vegetables are being washed."
+  ],
+  "cko": [
+   "음식이 철판에서 조리되고 있다.",
+   "음식이 손님들에게 나가고 있다.",
+   "바구니에 빵이 채워지고 있다.",
+   "채소가 씻기고 있다."
+  ],
+  "why": "철판 위에서 볶는 중이므로 진행 수동태 is being cooked로 나타냅니다.",
+  "x": [
+   "음식을 받는 손님이 없습니다.",
+   "바구니는 보이지만 빵을 담는 동작이 없습니다.",
+   "씻는 것이 아니라 볶고 있습니다."
+  ],
+  "img": "img/p1/p1-24.webp",
+  "alt": "흰 블라우스를 입은 사람이 큰 철판 위의 양파를 주걱으로 뒤집으며 볶고 있다",
+  "credit": "사진 Fancy Crave fancycraveofficial, CC0 1.0 (Wikimedia Commons)",
+  "w": [
+   "grill=철판, 석쇠",
+   "serve=(음식을) 내다"
+  ]
+ },
+ {
+  "id": "p1-25",
+  "t": "photo",
+  "q": "",
+  "c": [
+   "Two stools are placed next to a counter.",
+   "Two stools are being carried into a kitchen.",
+   "A refrigerator door has been left open.",
+   "Some dishes are piled up in a sink."
+  ],
+  "cko": [
+   "의자 두 개가 조리대 옆에 놓여 있다.",
+   "의자 두 개가 부엌으로 옮겨지고 있다.",
+   "냉장고 문이 열려 있다.",
+   "접시가 싱크대에 쌓여 있다."
+  ],
+  "why": "조리대 옆에 놓인 등받이 없는 의자를 stool이라고 합니다.",
+  "x": [
+   "의자를 옮기는 사람이 없습니다.",
+   "냉장고 문은 닫혀 있습니다.",
+   "싱크대에 쌓인 접시가 보이지 않습니다."
+  ],
+  "img": "img/p1/p1-25.webp",
+  "alt": "흰 수납장이 있는 부엌에 냉장고와 오븐이 있고 조리대 앞에 검은 등받이 없는 의자 두 개가 놓여 있다",
+  "credit": "사진 Naomi Hébert naomish, CC0 1.0 (Wikimedia Commons)",
+  "w": [
+   "stool=등받이 없는 의자",
+   "counter=조리대, 계산대"
+  ]
+ },
+ {
+  "id": "p1-26",
+  "t": "photo",
+  "q": "",
+  "c": [
+   "Some utensils are organized in a drawer.",
+   "Some utensils are being set on a table.",
+   "A drawer is being removed from a cabinet.",
+   "Some spoons are soaking in water."
+  ],
+  "cko": [
+   "식기가 서랍에 정리되어 있다.",
+   "식기가 식탁에 놓이고 있다.",
+   "서랍이 수납장에서 빠지고 있다.",
+   "숟가락들이 물에 담겨 있다."
+  ],
+  "why": "숟가락과 포크를 묶어 넓은 말 utensils(식기)로 표현했습니다.",
+  "x": [
+   "식탁이 아니라 서랍 안입니다.",
+   "서랍은 열려 있을 뿐 빼내는 사람이 없습니다.",
+   "물은 보이지 않습니다."
+  ],
+  "img": "img/p1/p1-26.webp",
+  "alt": "열린 서랍 안의 나무 칸마다 숟가락과 포크가 나뉘어 들어 있다",
+  "credit": "사진 Jarosław Ceborski jarson, CC0 1.0 (Wikimedia Commons)",
+  "w": [
+   "utensil=식기, 조리 도구",
+   "organize=정리하다"
+  ]
+ },
+ {
+  "id": "p1-27",
+  "t": "photo",
+  "q": "",
+  "c": [
+   "Some bicycles are parked outside a shop.",
+   "Some people are riding bicycles down a street.",
+   "A sign is being painted.",
+   "Some customers are entering a shop."
+  ],
+  "cko": [
+   "자전거들이 가게 밖에 세워져 있다.",
+   "사람들이 자전거를 타고 길을 내려가고 있다.",
+   "간판이 칠해지고 있다.",
+   "손님들이 가게에 들어가고 있다."
+  ],
+  "why": "가게 앞에 세워 둔 자전거의 상태입니다.",
+  "x": [
+   "자전거를 타는 사람이 없습니다.",
+   "간판은 여러 개 보이지만 칠하는 사람이 없습니다.",
+   "문 앞에 사람이 없습니다."
+  ],
+  "img": "img/p1/p1-27.webp",
+  "alt": "음식점 앞에 자전거들이 세워져 있고 입구 옆에 상자가 쌓여 있으며 문 위에 천이 걸려 있다",
+  "credit": "사진 Clay Banks claybanks1989, CC0 1.0 (Wikimedia Commons)",
+  "w": [
+   "park=세워 두다",
+   "enter=들어가다"
+  ]
+ },
+ {
+  "id": "p1-28",
+  "t": "photo",
+  "q": "",
+  "c": [
+   "He is chopping food on a cutting board.",
+   "He is tying an apron.",
+   "He is taking a pan out of an oven.",
+   "He is sweeping the kitchen floor."
+  ],
+  "cko": [
+   "그는 도마 위에서 음식을 썰고 있다.",
+   "그는 앞치마 끈을 묶고 있다.",
+   "그는 오븐에서 팬을 꺼내고 있다.",
+   "그는 주방 바닥을 쓸고 있다."
+  ],
+  "why": "도마 위에서 칼질하는 동작은 chop으로 나타냅니다.",
+  "x": [
+   "앞치마는 이미 두르고 있습니다.",
+   "오븐은 뒤에 있고 쓰고 있지 않습니다.",
+   "바닥은 보이지만 쓰는 동작이 없습니다."
+  ],
+  "img": "img/p1/p1-28.webp",
+  "alt": "줄무늬 앞치마를 두르고 모자를 쓴 요리사가 초록 도마 위에서 칼로 채소를 썰고 있다",
+  "credit": "사진 Toa Heftiba heftiba, CC0 1.0 (Wikimedia Commons)",
+  "w": [
+   "chop=썰다",
+   "cutting board=도마",
+   "apron=앞치마"
+  ]
+ },
+ {
+  "id": "p1-29",
+  "t": "photo",
+  "q": "",
+  "c": [
+   "A knife has been left on a cutting board.",
+   "Some carrots are being peeled.",
+   "Some baskets are being unloaded from a truck.",
+   "A pot is being placed on a stove."
+  ],
+  "cko": [
+   "칼이 도마 위에 놓여 있다.",
+   "당근 껍질이 벗겨지고 있다.",
+   "바구니들이 트럭에서 내려지고 있다.",
+   "냄비가 가스레인지에 올려지고 있다."
+  ],
+  "why": "사람이 없는 사진이므로 놓인 상태를 나타내는 has been left가 맞습니다.",
+  "x": [
+   "당근은 보이지만 껍질을 벗기는 사람이 없습니다.",
+   "트럭은 보이지 않습니다.",
+   "냄비는 뒤에 있지만 옮기는 사람이 없습니다."
+  ],
+  "img": "img/p1/p1-29.webp",
+  "alt": "둥근 나무 도마 위에 썬 풋고추와 칼이 있고 그 앞에 당근 여러 개가 놓여 있다",
+  "credit": "사진 Mike Petrucci mikepetrucci, CC0 1.0 (Wikimedia Commons)",
+  "w": [
+   "peel=껍질을 벗기다",
+   "unload=(짐을) 내리다"
+  ]
+ },
+ {
+  "id": "p1-30",
+  "t": "photo",
+  "q": "",
+  "c": [
+   "A vehicle is parked near the ocean.",
+   "A vehicle is being washed.",
+   "A driver is changing a tire.",
+   "Some surfboards are tied to the roof of a van."
+  ],
+  "cko": [
+   "차량이 바다 근처에 주차되어 있다.",
+   "차량이 세차되고 있다.",
+   "운전자가 타이어를 갈고 있다.",
+   "서핑 보드들이 승합차 지붕에 묶여 있다."
+  ],
+  "why": "승합차를 넓은 말 vehicle(차량)로 바꿔 표현했습니다.",
+  "x": [
+   "세차하는 사람이 없습니다.",
+   "운전자도, 타이어를 가는 동작도 없습니다.",
+   "지붕 위에는 아무것도 없습니다."
+  ],
+  "img": "img/p1/p1-30.webp",
+  "alt": "바닷가 옆 주차장에 노란색과 흰색의 승합차 한 대가 서 있다",
+  "credit": "사진 Nick Baker nickb, CC0 1.0 (Wikimedia Commons)",
+  "w": [
+   "vehicle=차량",
+   "ocean=바다"
+  ]
  }
 ]

@@ -1,0 +1,1102 @@
+[
+ {
+  "id": "p2-076",
+  "t": "who",
+  "q": "Who's ordering the flowers for the reception?",
+  "qko": "환영회에 쓸 꽃은 누가 주문하나요?",
+  "c": [
+   "Haruto offered to do it.",
+   "Red and yellow, I think.",
+   "Yes, in alphabetical order."
+  ],
+  "cko": [
+   "하루토가 하겠다고 했어요.",
+   "빨간색과 노란색일 거예요.",
+   "네, 알파벳순으로요."
+  ],
+  "why": "주문할 사람을 물었고, 하겠다고 나선 하루토의 이름을 댔습니다.",
+  "x": [
+   "꽃 색깔을 말합니다. What color로 물었을 때 할 대답입니다.",
+   "Who 질문에 Yes로 답했고, 여기서 order는 '순서'입니다."
+  ],
+  "trap": "order의 두 뜻(주문하다, 순서)을 섞었습니다."
+ },
+ {
+  "id": "p2-077",
+  "t": "indirect",
+  "q": "Where's the closest place to get a sandwich?",
+  "qko": "샌드위치를 살 수 있는 가장 가까운 곳이 어디예요?",
+  "c": [
+   "I brought enough lunch for two.",
+   "It's made with whole wheat bread.",
+   "No, please close the door."
+  ],
+  "cko": [
+   "제가 점심을 두 명 먹을 만큼 싸 왔어요.",
+   "통밀빵으로 만들었어요.",
+   "아니요, 문을 닫아 주세요."
+  ],
+  "why": "위치를 알려 주는 대신 나눠 먹자는 뜻을 전해, 사러 나갈 필요가 없다고 답한 셈입니다.",
+  "x": [
+   "샌드위치의 재료를 설명할 뿐 파는 곳은 말하지 않습니다.",
+   "장소를 묻는데 No로 답했고, 문 닫는 이야기는 상관이 없습니다."
+  ],
+  "trap": "closest와 close의 소리, sandwich에서 떠오르는 bread를 노렸습니다."
+ },
+ {
+  "id": "p2-078",
+  "t": "when",
+  "q": "When will the survey results be ready?",
+  "qko": "설문 결과는 언제 준비되나요?",
+  "c": [
+   "By the end of next week.",
+   "About four hundred customers.",
+   "Yes, I already read it."
+  ],
+  "cko": [
+   "다음 주 말까지요.",
+   "고객 400명 정도요.",
+   "네, 저는 벌써 읽었어요."
+  ],
+  "why": "By로 기한을 말해 When에 답했습니다.",
+  "x": [
+   "설문에 참여한 인원이므로 How many에 맞는 말입니다.",
+   "When 질문에 Yes가 나올 수 없고, 아직 나오지 않은 결과를 읽었다는 것도 맞지 않습니다."
+  ],
+  "trap": "ready와 already가 비슷하게 들립니다."
+ },
+ {
+  "id": "p2-079",
+  "t": "statement",
+  "q": "The heater in my office still isn't working.",
+  "qko": "제 사무실 히터가 아직도 안 돼요.",
+  "c": [
+   "I'll call maintenance again.",
+   "The theater is on Fifth Street.",
+   "She works in accounting."
+  ],
+  "cko": [
+   "시설 관리팀에 다시 전화할게요.",
+   "극장은 5번가에 있어요.",
+   "그녀는 회계팀에서 일해요."
+  ],
+  "why": "still을 써서 고장이 계속된다고 하자, again으로 받아 한 번 더 수리를 부르겠다고 했습니다.",
+  "x": [
+   "극장 위치는 히터 고장과 관계가 없습니다.",
+   "she가 가리킬 사람이 없고, work를 '근무하다'로 썼습니다."
+  ],
+  "trap": "heater와 theater의 소리, work의 두 뜻(작동하다, 근무하다)을 이용했습니다."
+ },
+ {
+  "id": "p2-080",
+  "t": "how",
+  "q": "How do I turn on the lights in the storeroom?",
+  "qko": "창고 불은 어떻게 켜나요?",
+  "c": [
+   "The switch is outside the door.",
+   "It's much lighter than the old one.",
+   "Turn left at the corner."
+  ],
+  "cko": [
+   "스위치가 문 바깥쪽에 있어요.",
+   "예전 것보다 훨씬 가벼워요.",
+   "모퉁이에서 왼쪽으로 도세요."
+  ],
+  "why": "스위치 위치를 알려 주면 불 켜는 방법을 답한 것이 됩니다.",
+  "x": [
+   "light를 '가벼운'으로 써서 무게를 비교합니다.",
+   "길을 알려 주는 말입니다. turn on이 아니라 turn left입니다."
+  ],
+  "trap": "turn과 light의 다른 뜻을 하나씩 섞었습니다."
+ },
+ {
+  "id": "p2-081",
+  "t": "why",
+  "q": "Why did you move your desk?",
+  "qko": "책상을 왜 옮겼어요?",
+  "c": [
+   "The sun was shining right on my screen.",
+   "Next to the copy machine.",
+   "Yes, it was a moving speech."
+  ],
+  "cko": [
+   "햇빛이 화면에 바로 비쳐서요.",
+   "복사기 옆으로요.",
+   "네, 감동적인 연설이었어요."
+  ],
+  "why": "Because 없이 이유가 되는 상황만 말했습니다. 화면이 안 보여서 옮긴 것입니다.",
+  "x": [
+   "옮긴 자리를 말합니다. Where에 맞는 대답입니다.",
+   "Why에 Yes로 답했고, moving은 '감동적인'이라는 뜻입니다."
+  ],
+  "trap": "move와 moving을 겹쳐 들리게 했습니다."
+ },
+ {
+  "id": "p2-082",
+  "t": "choice",
+  "q": "Should we send the invitations by mail or by e-mail?",
+  "qko": "초대장을 우편으로 보낼까요, 이메일로 보낼까요?",
+  "c": [
+   "E-mail would be faster.",
+   "About sixty guests.",
+   "No, the mailroom's on the first floor."
+  ],
+  "cko": [
+   "이메일이 더 빠를 거예요.",
+   "손님은 60명쯤이에요.",
+   "아니요, 우편실은 1층에 있어요."
+  ],
+  "why": "더 빠르다는 장점을 들어 이메일을 골랐습니다.",
+  "x": [
+   "초대할 인원만 말하고 둘 중 무엇으로 보낼지는 정해 주지 않습니다.",
+   "둘 중 하나를 고르는 질문에 No로 답했고, 우편실 위치는 묻지 않았습니다."
+  ],
+  "trap": "mail이 들어간 mailroom, 초대장에서 떠오르는 guests가 함정입니다."
+ },
+ {
+  "id": "p2-083",
+  "t": "indirect",
+  "q": "Has the contract with Ellison Foods been signed?",
+  "qko": "엘리슨 푸드와의 계약은 체결됐나요?",
+  "c": [
+   "The lawyers still have a few questions.",
+   "There's a sign near the entrance.",
+   "Yes, I love Italian food."
+  ],
+  "cko": [
+   "변호사들이 아직 몇 가지 확인할 게 있대요.",
+   "입구 근처에 표지판이 있어요.",
+   "네, 저는 이탈리아 음식을 아주 좋아해요."
+  ],
+  "why": "변호사 검토가 덜 끝났으니 아직 서명 전이라는 뜻입니다. No를 말하지 않고 사정만 알렸습니다.",
+  "x": [
+   "sign이 '표지판'으로 쓰였고 계약 이야기가 아닙니다.",
+   "Yes로 시작하지만 뒤에 이어지는 말이 음식 취향입니다."
+  ],
+  "trap": "signed와 sign, 회사 이름 속 Foods와 food를 겹쳤습니다."
+ },
+ {
+  "id": "p2-084",
+  "t": "tag",
+  "q": "You've met our new director, haven't you?",
+  "qko": "새로 온 이사님을 만나 보셨죠?",
+  "c": [
+   "Yes, at last month's luncheon.",
+   "No, the directions weren't clear.",
+   "It meets twice a week."
+  ],
+  "cko": [
+   "네, 지난달 오찬에서요.",
+   "아니요, 길 안내가 명확하지 않았어요.",
+   "일주일에 두 번 모여요."
+  ],
+  "why": "만났다고 확인하고 언제 만났는지까지 덧붙였습니다.",
+  "x": [
+   "directions는 길 안내나 지시 사항이며 사람을 만난 이야기가 아닙니다.",
+   "모임의 횟수를 말합니다. it은 이사를 가리킬 수 없습니다."
+  ],
+  "trap": "director와 directions, met과 meets의 소리가 비슷합니다."
+ },
+ {
+  "id": "p2-085",
+  "t": "request",
+  "q": "Can you proofread this article before noon?",
+  "qko": "정오 전에 이 기사를 교정봐 주실 수 있어요?",
+  "c": [
+   "I can start on it right away.",
+   "It was published in June.",
+   "The roof was repaired last week."
+  ],
+  "cko": [
+   "바로 시작할 수 있어요.",
+   "6월에 발행됐어요.",
+   "지붕은 지난주에 수리했어요."
+  ],
+  "why": "곧장 시작하겠다는 말로 부탁을 받아들였습니다.",
+  "x": [
+   "발행 시기를 말합니다. 교정은 발행 전에 하는 일이라 앞뒤도 맞지 않습니다.",
+   "지붕 수리는 부탁받은 일과 관계가 없습니다."
+  ],
+  "trap": "proofread의 proof가 roof처럼 들립니다."
+ },
+ {
+  "id": "p2-086",
+  "t": "indirect",
+  "q": "When are you going to repaint the front entrance?",
+  "qko": "정문은 언제 다시 칠하실 건가요?",
+  "c": [
+   "I'm waiting for the rain to stop.",
+   "A darker shade of green.",
+   "He's a wonderful painter."
+  ],
+  "cko": [
+   "비가 그치기를 기다리고 있어요.",
+   "더 진한 초록색으로요.",
+   "그는 훌륭한 화가예요."
+  ],
+  "why": "날짜는 말하지 않았지만 비가 그쳐야 칠할 수 있다고 조건을 알려 준 대답입니다.",
+  "x": [
+   "칠할 색을 말하므로 What color에 맞습니다.",
+   "화가 한 사람을 칭찬하는 말이고 he가 누구인지도 알 수 없습니다."
+  ],
+  "trap": "repaint에서 painter와 색깔이 떠오르게 했습니다."
+ },
+ {
+  "id": "p2-087",
+  "t": "where",
+  "q": "Where are the spare batteries?",
+  "qko": "여분 건전지는 어디에 있어요?",
+  "c": [
+   "In the box under the sink.",
+   "Two for the flashlight.",
+   "Yes, I have some spare time."
+  ],
+  "cko": [
+   "싱크대 아래 상자에요.",
+   "손전등에 두 개요.",
+   "네, 여유 시간이 좀 있어요."
+  ],
+  "why": "In과 under로 보관된 자리를 짚어 주었습니다.",
+  "x": [
+   "필요한 개수입니다. How many에 맞는 대답입니다.",
+   "Where에 Yes로 답했고 spare가 '여가의'라는 뜻으로 바뀌었습니다."
+  ],
+  "trap": "spare가 '여분의'도 되고 '여가의'도 되는 점을 이용했습니다."
+ },
+ {
+  "id": "p2-088",
+  "t": "what",
+  "q": "What was the problem with the last batch of mugs?",
+  "qko": "지난번에 만든 머그잔은 뭐가 문제였어요?",
+  "c": [
+   "The handles were cracked.",
+   "Hot tea with lemon, please.",
+   "No, it won't last long."
+  ],
+  "cko": [
+   "손잡이에 금이 가 있었어요.",
+   "레몬 넣은 뜨거운 차로 주세요.",
+   "아니요, 오래가지 않을 거예요."
+  ],
+  "why": "머그잔의 어느 부분이 어떻게 잘못됐는지 말했습니다.",
+  "x": [
+   "음료를 주문하는 말입니다.",
+   "What 질문에 No로 답했고, last는 '지속되다'라는 동사입니다."
+  ],
+  "trap": "last가 '지난'과 '지속되다'로 다르게 쓰였고, mugs에서 tea가 떠오릅니다."
+ },
+ {
+  "id": "p2-089",
+  "t": "indirect",
+  "q": "Would you like me to carry that box for you?",
+  "qko": "그 상자 제가 들어 드릴까요?",
+  "c": [
+   "It's not as heavy as it looks.",
+   "Carrie works on the second floor.",
+   "A dozen per box."
+  ],
+  "cko": [
+   "보기만큼 무겁지 않아요.",
+   "캐리는 2층에서 일해요.",
+   "한 상자에 열두 개씩이요."
+  ],
+  "why": "무겁지 않으니 혼자 들 수 있다는 뜻으로, 도와주겠다는 제안을 부드럽게 사양했습니다.",
+  "x": [
+   "사람 이름과 근무 층을 말할 뿐 도움을 받을지는 답하지 않습니다.",
+   "상자에 든 수량이라 How many에 맞습니다."
+  ],
+  "trap": "carry와 이름 Carrie는 소리가 똑같습니다."
+ },
+ {
+  "id": "p2-090",
+  "t": "indirect",
+  "q": "Who's giving the opening speech at the conference?",
+  "qko": "콘퍼런스 개회사는 누가 하나요?",
+  "c": [
+   "There's a program on your chair.",
+   "For about twenty minutes.",
+   "The store opens at ten."
+  ],
+  "cko": [
+   "의자 위에 행사 안내문이 있어요.",
+   "20분쯤이요.",
+   "그 가게는 10시에 열어요."
+  ],
+  "why": "이름을 대는 대신, 순서와 연사가 적힌 안내문을 보라고 알려 주었습니다.",
+  "x": [
+   "연설 길이이므로 How long에 맞습니다.",
+   "가게 여는 시각은 행사와 무관합니다."
+  ],
+  "trap": "opening speech의 opening을 가게 개점으로 돌렸습니다."
+ },
+ {
+  "id": "p2-091",
+  "t": "yesno",
+  "q": "Is there a discount for large groups?",
+  "qko": "단체 할인이 있나요?",
+  "c": [
+   "Yes, ten percent for twenty or more.",
+   "The bigger one on the left.",
+   "I didn't count them."
+  ],
+  "cko": [
+   "네, 20명 이상이면 10퍼센트요.",
+   "왼쪽에 있는 더 큰 거요.",
+   "저는 세어 보지 않았어요."
+  ],
+  "why": "할인이 있다고 답하고 할인율과 인원 조건을 붙였습니다.",
+  "x": [
+   "물건을 고를 때 하는 말입니다. Which one에 맞습니다.",
+   "them이 가리키는 대상이 없고 할인 여부도 말하지 않습니다."
+  ],
+  "trap": "discount 안에 count가 들리고, large에서 bigger가 떠오릅니다."
+ },
+ {
+  "id": "p2-092",
+  "t": "why",
+  "q": "Why hasn't Monique replied to my message?",
+  "qko": "모니크가 왜 제 메시지에 답을 안 할까요?",
+  "c": [
+   "She's on a plane to Cairo.",
+   "A text message is fine.",
+   "Yes, she applied for it."
+  ],
+  "cko": [
+   "카이로행 비행기에 타고 있어요.",
+   "문자 메시지도 괜찮아요.",
+   "네, 그녀가 거기 지원했어요."
+  ],
+  "why": "비행 중이라 메시지를 볼 수 없다는 사정이 이유가 됩니다.",
+  "x": [
+   "연락 방법을 고르는 말이지 답이 없는 이유가 아닙니다.",
+   "Why에 Yes로 답했고, applied는 지원했다는 뜻입니다."
+  ],
+  "trap": "replied와 applied의 끝소리가 같습니다."
+ },
+ {
+  "id": "p2-093",
+  "t": "indirect",
+  "q": "How much will it cost to repair the delivery van?",
+  "qko": "배달용 밴을 고치는 데 얼마나 들까요?",
+  "c": [
+   "The mechanic hasn't looked at it yet.",
+   "Yes, it was delivered on time.",
+   "Along the coast road."
+  ],
+  "cko": [
+   "정비사가 아직 살펴보지 않았어요.",
+   "네, 제시간에 배달됐어요.",
+   "해안 도로를 따라서요."
+  ],
+  "why": "아직 점검 전이라 금액을 알 수 없다는 뜻입니다. '모른다'를 상황으로 돌려 말했습니다.",
+  "x": [
+   "How much에 Yes가 나올 수 없고 수리비도 말하지 않습니다.",
+   "다니는 길을 말합니다."
+  ],
+  "trap": "cost와 coast, delivery와 delivered를 겹쳤습니다."
+ },
+ {
+  "id": "p2-094",
+  "t": "statement",
+  "q": "I'm thinking of applying for the assistant manager position.",
+  "qko": "부지점장 자리에 지원해 볼까 해요.",
+  "c": [
+   "You'd be perfect for it.",
+   "Yes, the supplies are in the closet.",
+   "He managed to find a seat."
+  ],
+  "cko": [
+   "당신이라면 딱 맞을 거예요.",
+   "네, 비품은 벽장에 있어요.",
+   "그는 겨우 자리를 찾았어요."
+  ],
+  "why": "지원을 고민한다는 말에 잘 어울린다고 격려했습니다.",
+  "x": [
+   "비품 위치를 알려 주는 말로, 지원 이야기와 이어지지 않습니다.",
+   "manage to가 '간신히 해내다'로 쓰였고 he가 누구인지도 없습니다."
+  ],
+  "trap": "applying과 supplies, manager와 managed의 소리가 겹칩니다."
+ },
+ {
+  "id": "p2-095",
+  "t": "when",
+  "q": "When did you last update the customer list?",
+  "qko": "고객 명단을 마지막으로 수정한 게 언제예요?",
+  "c": [
+   "Just before the holidays.",
+   "Thirty-five names.",
+   "Yes, that's the last one."
+  ],
+  "cko": [
+   "연휴 바로 전에요.",
+   "서른다섯 명이요.",
+   "네, 그게 마지막 남은 거예요."
+  ],
+  "why": "날짜 대신 '연휴 전'이라는 때로 답했습니다.",
+  "x": [
+   "명단에 있는 이름의 수입니다. How many에 맞습니다.",
+   "When에 Yes로 답했고, 마지막 남은 물건을 말합니다."
+  ],
+  "trap": "last가 질문에서는 '마지막으로'라는 부사, 오답에서는 '마지막의'라는 형용사입니다."
+ },
+ {
+  "id": "p2-096",
+  "t": "indirect",
+  "q": "Do you know where Conference Room B is?",
+  "qko": "B 회의실이 어디인지 아세요?",
+  "c": [
+   "I'm heading there myself.",
+   "The conference was very informative.",
+   "There's room for two more suitcases."
+  ],
+  "cko": [
+   "저도 거기로 가는 길이에요.",
+   "콘퍼런스는 아주 유익했어요.",
+   "여행 가방 두 개를 더 넣을 공간이 있어요."
+  ],
+  "why": "같은 곳으로 가는 중이니 따라오면 된다는 뜻입니다.",
+  "x": [
+   "행사에 다녀온 소감이라 위치를 찾는 데 도움이 되지 않습니다.",
+   "room이 '공간'이라는 뜻으로 쓰였습니다."
+  ],
+  "trap": "Conference Room을 conference와 room으로 나누어 오답에 하나씩 넣었습니다."
+ },
+ {
+  "id": "p2-097",
+  "t": "choice",
+  "q": "Are you paying for the whole table or just for yourself?",
+  "qko": "일행 것까지 모두 계산하시나요, 본인 것만 하시나요?",
+  "c": [
+   "Separate checks, please.",
+   "The table's made of oak.",
+   "On the shelf by the window."
+  ],
+  "cko": [
+   "따로 계산해 주세요.",
+   "그 탁자는 참나무로 만들었어요.",
+   "창가 선반 위에요."
+  ],
+  "why": "checks는 계산서입니다. 따로 달라고 했으니 자기 것만 내겠다는 선택입니다.",
+  "x": [
+   "가구 재료를 말합니다. 질문의 table은 함께 앉은 일행입니다.",
+   "물건이 놓인 자리를 말합니다."
+  ],
+  "trap": "yourself와 shelf의 끝소리가 비슷합니다."
+ },
+ {
+  "id": "p2-098",
+  "t": "why",
+  "q": "Why is there a long line outside the bakery?",
+  "qko": "빵집 앞에 왜 줄이 길게 서 있죠?",
+  "c": [
+   "They're giving away free samples.",
+   "About twenty minutes long.",
+   "I'll have the apple pie, thanks."
+  ],
+  "cko": [
+   "무료 시식을 나눠 주고 있어요.",
+   "20분 정도 길이예요.",
+   "저는 애플파이로 할게요."
+  ],
+  "why": "공짜로 나눠 주니 사람이 몰렸다는 이유가 됩니다.",
+  "x": [
+   "시간 길이만 말해 줄이 생긴 까닭을 알 수 없습니다.",
+   "주문할 때 하는 말입니다."
+  ],
+  "trap": "long의 반복과 bakery에서 떠오르는 apple pie가 함정입니다."
+ },
+ {
+  "id": "p2-099",
+  "t": "indirect",
+  "q": "Shouldn't the caterers be here by now?",
+  "qko": "음식 업체가 지금쯤 와 있어야 하지 않나요?",
+  "c": [
+   "The bridge is closed this morning.",
+   "The chicken and the pasta, please.",
+   "No, I can't hear the speaker either."
+  ],
+  "cko": [
+   "오늘 아침에 다리가 통제됐어요.",
+   "치킨과 파스타로 주세요.",
+   "네, 저도 연사 말이 안 들려요."
+  ],
+  "why": "길이 막혀 늦는다고 추측하게 하는 답입니다. 업체가 늦는 이유를 바로 상황으로 말했습니다.",
+  "x": [
+   "메뉴를 고르는 말입니다.",
+   "소리가 안 들린다는 말로, 도착 여부와 관계가 없습니다."
+  ],
+  "trap": "here와 hear는 소리가 같고, caterers에서 음식 이름이 떠오릅니다."
+ },
+ {
+  "id": "p2-100",
+  "t": "how",
+  "q": "How far is the warehouse from here?",
+  "qko": "창고는 여기서 얼마나 멀어요?",
+  "c": [
+   "It's a ten-minute drive.",
+   "Since last September.",
+   "The house is for sale."
+  ],
+  "cko": [
+   "차로 10분 거리예요.",
+   "지난 9월부터요.",
+   "그 집은 매물로 나와 있어요."
+  ],
+  "why": "거리를 킬로미터가 아니라 걸리는 시간으로 말했습니다.",
+  "x": [
+   "기간의 시작점입니다. How long에 맞습니다.",
+   "집을 판다는 말이고 거리는 나오지 않습니다."
+  ],
+  "trap": "warehouse의 뒷부분이 house로 들립니다."
+ },
+ {
+  "id": "p2-101",
+  "t": "indirect",
+  "q": "Which of these two logos do you prefer?",
+  "qko": "이 두 로고 중 어느 쪽이 더 좋으세요?",
+  "c": [
+   "Could you print them in color for me?",
+   "We used to go there often.",
+   "Yes, I referred him to you."
+  ],
+  "cko": [
+   "컬러로 출력해 주시겠어요?",
+   "우리는 예전에 거기 자주 갔어요.",
+   "네, 제가 그분을 당신에게 소개했어요."
+  ],
+  "why": "색을 보고 나서 고르겠다는 뜻으로 되물었습니다. 결정을 미룬 답입니다.",
+  "x": [
+   "장소에 관한 추억이라 there가 가리킬 곳이 없습니다.",
+   "Which에 Yes로 답했고, 사람을 소개했다는 이야기입니다."
+  ],
+  "trap": "prefer와 referred의 소리가 닮았습니다."
+ },
+ {
+  "id": "p2-102",
+  "t": "request",
+  "q": "Would you mind if I opened a window?",
+  "qko": "창문을 열어도 될까요?",
+  "c": [
+   "Go right ahead.",
+   "The store windows look lovely.",
+   "It opens at eight."
+  ],
+  "cko": [
+   "그러세요.",
+   "가게 진열창이 예쁘네요.",
+   "8시에 열어요."
+  ],
+  "why": "Would you mind if ~?는 해도 되는지 묻는 말이고, Go ahead로 허락했습니다.",
+  "x": [
+   "진열창을 칭찬할 뿐 열어도 되는지 답하지 않습니다.",
+   "영업 시작 시각입니다. When에 맞습니다."
+  ],
+  "trap": "window와 open을 그대로 되풀이한 오답입니다."
+ },
+ {
+  "id": "p2-103",
+  "t": "tag",
+  "q": "The museum isn't open on Mondays, is it?",
+  "qko": "박물관은 월요일에 안 열죠?",
+  "c": [
+   "Only in the summer.",
+   "A collection of old maps.",
+   "The musician arrived late."
+  ],
+  "cko": [
+   "여름에만 열어요.",
+   "옛 지도 소장품이요.",
+   "그 음악가는 늦게 도착했어요."
+  ],
+  "why": "여름철에만 월요일에도 문을 연다고 예외를 알려 주었습니다. Yes나 No가 없어도 답이 됩니다.",
+  "x": [
+   "전시물을 말하므로 What에 맞습니다.",
+   "음악가 이야기는 개관일과 무관합니다."
+  ],
+  "trap": "museum과 musician의 첫소리가 비슷합니다."
+ },
+ {
+  "id": "p2-104",
+  "t": "indirect",
+  "q": "Where will the new employees sit?",
+  "qko": "새 직원들은 어디에 앉나요?",
+  "c": [
+   "We're getting four more desks tomorrow.",
+   "At eight thirty sharp.",
+   "Yes, they're employed here."
+  ],
+  "cko": [
+   "내일 책상 네 개가 더 들어와요.",
+   "8시 30분 정각에요.",
+   "네, 그들은 여기 직원이에요."
+  ],
+  "why": "자리를 콕 집지는 않았지만, 새 책상이 오면 거기 앉게 된다는 뜻입니다.",
+  "x": [
+   "시각을 말하므로 When에 맞습니다.",
+   "Where에 Yes로 답했고 이미 아는 사실만 되풀이합니다."
+  ],
+  "trap": "employees와 employed를 겹쳐 놓았습니다."
+ },
+ {
+  "id": "p2-105",
+  "t": "what",
+  "q": "What time should we leave for the airport?",
+  "qko": "공항으로 몇 시에 출발해야 할까요?",
+  "c": [
+   "Two o'clock, to be safe.",
+   "By taxi, probably.",
+   "Please leave it on my desk."
+  ],
+  "cko": [
+   "안전하게 2시요.",
+   "아마 택시로요.",
+   "제 책상 위에 두세요."
+  ],
+  "why": "What time에 시각으로 답하고, 여유를 두자는 to be safe를 붙였습니다.",
+  "x": [
+   "이동 수단입니다. How에 맞습니다.",
+   "leave가 '두다'로 쓰였습니다."
+  ],
+  "trap": "leave의 두 뜻(출발하다, 두다)을 이용했습니다."
+ },
+ {
+  "id": "p2-106",
+  "t": "statement",
+  "q": "This invoice doesn't include the shipping charge.",
+  "qko": "이 청구서에 배송비가 빠져 있어요.",
+  "c": [
+   "That's because delivery is free this month.",
+   "On a larger ship.",
+   "No, her voice was very clear."
+  ],
+  "cko": [
+   "이번 달은 배송이 무료라서 그래요.",
+   "더 큰 배로요.",
+   "아니요, 그녀 목소리는 아주 또렷했어요."
+  ],
+  "why": "빠진 것이 실수가 아니라 무료 배송 때문이라고 설명했습니다.",
+  "x": [
+   "배의 크기를 말해 청구 내용과 이어지지 않습니다.",
+   "목소리에 대한 평이고 her가 누구인지도 없습니다."
+  ],
+  "trap": "invoice와 voice, shipping과 ship의 소리가 겹칩니다."
+ },
+ {
+  "id": "p2-107",
+  "t": "indirect",
+  "q": "Who left the lights on in the meeting room last night?",
+  "qko": "어젯밤에 회의실 불을 누가 켜 놓고 갔나요?",
+  "c": [
+   "The cleaners were here until midnight.",
+   "Turn right at the lights.",
+   "Yes, it was a short meeting."
+  ],
+  "cko": [
+   "청소하시는 분들이 자정까지 계셨어요.",
+   "신호등에서 오른쪽으로 도세요.",
+   "네, 짧은 회의였어요."
+  ],
+  "why": "마지막까지 있던 사람이 청소 직원들이니 그들일 거라고 짐작하게 하는 답입니다.",
+  "x": [
+   "lights가 신호등을 뜻하는 길 안내입니다.",
+   "Who에 Yes로 답했고 회의 길이를 말합니다."
+  ],
+  "trap": "left의 반대말 right와 lights를 함께 넣어 헷갈리게 했습니다."
+ },
+ {
+  "id": "p2-108",
+  "t": "yesno",
+  "q": "Are the tickets refundable?",
+  "qko": "이 표는 환불되나요?",
+  "c": [
+   "Yes, up to a day before the show.",
+   "Two adults and one child.",
+   "It was a lot of fun."
+  ],
+  "cko": [
+   "네, 공연 하루 전까지요.",
+   "어른 둘, 아이 하나요.",
+   "아주 재미있었어요."
+  ],
+  "why": "환불된다고 답하고 언제까지 가능한지 덧붙였습니다.",
+  "x": [
+   "표를 살 때 인원을 말하는 대답입니다.",
+   "다녀온 뒤의 소감이라 환불 여부와 상관없습니다."
+  ],
+  "trap": "refundable 속의 fund가 fun처럼 들립니다."
+ },
+ {
+  "id": "p2-109",
+  "t": "indirect",
+  "q": "Didn't you use to work at the Riverside branch?",
+  "qko": "예전에 리버사이드 지점에서 일하지 않으셨어요?",
+  "c": [
+   "You have an excellent memory.",
+   "The tree's branches need cutting.",
+   "By the river, around noon."
+  ],
+  "cko": [
+   "기억력이 정말 좋으시네요.",
+   "그 나무는 가지를 쳐야 해요.",
+   "정오쯤 강가에서요."
+  ],
+  "why": "기억력을 칭찬한 것은 그 말이 맞다는 뜻이므로, 그곳에서 일했다고 인정한 셈입니다.",
+  "x": [
+   "branch를 '나뭇가지'로 쓴 말입니다.",
+   "만날 장소와 시간을 정하는 말입니다."
+  ],
+  "trap": "branch의 두 뜻과 Riverside의 river를 이용했습니다."
+ },
+ {
+  "id": "p2-110",
+  "t": "where",
+  "q": "Where should I send the completed application?",
+  "qko": "작성한 지원서는 어디로 보내야 하나요?",
+  "c": [
+   "To the address at the bottom of the form.",
+   "Sometime before Friday.",
+   "The app is free to download."
+  ],
+  "cko": [
+   "양식 맨 아래에 있는 주소로요.",
+   "금요일 전에요.",
+   "그 앱은 무료로 내려받을 수 있어요."
+  ],
+  "why": "받는 주소가 적힌 자리를 알려 주어 보낼 곳을 답했습니다.",
+  "x": [
+   "보낼 기한입니다. When에 맞습니다.",
+   "휴대폰 앱의 가격을 말합니다."
+  ],
+  "trap": "application의 앞부분이 app으로 들립니다."
+ },
+ {
+  "id": "p2-111",
+  "t": "indirect",
+  "q": "How was the new restaurant on Pine Street?",
+  "qko": "파인가에 새로 생긴 식당은 어땠어요?",
+  "c": [
+   "There was a two-hour wait, so we left.",
+   "Take the number six bus.",
+   "I'll get some rest tonight."
+  ],
+  "cko": [
+   "두 시간을 기다려야 해서 그냥 나왔어요.",
+   "6번 버스를 타세요.",
+   "오늘 밤엔 좀 쉬려고요."
+  ],
+  "why": "먹어 보지 못해 평가할 수 없다는 뜻입니다.",
+  "x": [
+   "가는 방법을 알려 줍니다. How do I get there에 맞습니다.",
+   "쉬겠다는 계획이라 식당 평가가 아닙니다."
+  ],
+  "trap": "restaurant의 앞부분이 rest로 들리고, Pine Street 때문에 길 안내가 그럴듯해 보입니다."
+ },
+ {
+  "id": "p2-112",
+  "t": "how",
+  "q": "How many copies of the handout do we need?",
+  "qko": "유인물은 몇 부 필요한가요?",
+  "c": [
+   "Thirty should be enough.",
+   "Black coffee, please.",
+   "On both sides of the page."
+  ],
+  "cko": [
+   "서른 부면 충분할 거예요.",
+   "블랙커피로 주세요.",
+   "종이 양면에요."
+  ],
+  "why": "How many에 숫자로 답했습니다.",
+  "x": [
+   "음료 주문입니다.",
+   "인쇄 방식을 말할 뿐 부수는 나오지 않습니다."
+  ],
+  "trap": "copies와 coffee의 소리가 비슷합니다."
+ },
+ {
+  "id": "p2-113",
+  "t": "indirect",
+  "q": "Do you want to eat here or take the food back to the office?",
+  "qko": "여기서 드실래요, 아니면 음식을 사무실로 가져갈까요?",
+  "c": [
+   "My next meeting starts in ten minutes.",
+   "The chef used to work in Rome.",
+   "The office is on the third floor."
+  ],
+  "cko": [
+   "제 다음 회의가 10분 뒤에 시작해요.",
+   "그 주방장은 로마에서 일했었어요.",
+   "사무실은 3층이에요."
+  ],
+  "why": "10분밖에 없으니 앉아서 먹을 시간이 없고, 가져가자는 뜻이 됩니다.",
+  "x": [
+   "요리사의 경력은 어디서 먹을지와 상관없습니다.",
+   "사무실 층수만 알려 줍니다. 선택이 아닙니다."
+  ],
+  "trap": "질문에 나온 office를 그대로 되풀이해 답처럼 들리게 했습니다."
+ },
+ {
+  "id": "p2-114",
+  "t": "who",
+  "q": "Who should I speak to about a billing error?",
+  "qko": "청구 오류는 누구에게 말해야 하나요?",
+  "c": [
+   "Ask for Lucia in customer service.",
+   "On the second page of the bill.",
+   "Loudly enough for everyone to hear."
+  ],
+  "cko": [
+   "고객 서비스 부서의 루시아를 찾으세요.",
+   "청구서 두 번째 장에요.",
+   "모두에게 들릴 만큼 크게요."
+  ],
+  "why": "찾아갈 사람의 이름과 부서를 알려 주었습니다.",
+  "x": [
+   "오류가 있는 위치입니다. Where에 맞습니다.",
+   "말하는 방식을 설명합니다. How에 맞습니다."
+  ],
+  "trap": "billing과 bill, speak에서 떠오르는 loudly를 이용했습니다."
+ },
+ {
+  "id": "p2-115",
+  "t": "indirect",
+  "q": "The copier's making black lines on every page again.",
+  "qko": "복사기에서 또 페이지마다 검은 줄이 나와요.",
+  "c": [
+   "I've been using the one upstairs.",
+   "A cup of black tea, please.",
+   "The line's for ticket holders only."
+  ],
+  "cko": [
+   "저는 위층 걸 쓰고 있어요.",
+   "홍차 한 잔 주세요.",
+   "그 줄은 표 있는 사람만 서는 곳이에요."
+  ],
+  "why": "자기도 이 복사기를 피하고 있다는 말로, 위층 복사기를 쓰라고 권한 셈입니다.",
+  "x": [
+   "음료를 주문하는 말입니다.",
+   "line이 '사람들이 선 줄'로 바뀌었습니다."
+  ],
+  "trap": "black과 line을 다른 뜻으로 되풀이했습니다."
+ },
+ {
+  "id": "p2-116",
+  "t": "indirect",
+  "q": "Could you give Mr. Novak a ride to his hotel?",
+  "qko": "노바크 씨를 호텔까지 태워다 주실 수 있어요?",
+  "c": [
+   "My car's in the repair shop.",
+   "Yes, he writes very well.",
+   "A room with two beds."
+  ],
+  "cko": [
+   "제 차가 정비소에 있어요.",
+   "네, 그는 글을 아주 잘 써요.",
+   "침대 두 개 있는 방이요."
+  ],
+  "why": "차가 없으니 태워 줄 수 없다는 거절입니다.",
+  "x": [
+   "Yes로 시작하지만 글솜씨 이야기로 이어집니다.",
+   "객실을 고를 때 하는 말입니다."
+  ],
+  "trap": "ride와 write의 소리가 비슷하고, hotel에서 객실이 떠오릅니다."
+ },
+ {
+  "id": "p2-117",
+  "t": "why",
+  "q": "Why don't we take a break for a few minutes?",
+  "qko": "잠깐 쉬었다 할까요?",
+  "c": [
+   "Good idea. I need some fresh air.",
+   "Because it was broken.",
+   "About fifteen minutes ago."
+  ],
+  "cko": [
+   "좋아요. 바람 좀 쐬어야겠어요.",
+   "고장 났기 때문이에요.",
+   "15분쯤 전에요."
+  ],
+  "why": "Why don't we ~?는 이유를 묻는 말이 아니라 함께 하자는 제안이고, 거기에 찬성했습니다.",
+  "x": [
+   "이유를 묻는 말로 잘못 들었을 때 고르게 되는 대답입니다.",
+   "지난 시점을 말합니다. When에 맞습니다."
+  ],
+  "trap": "Why만 듣고 Because를 고르게 하며, break와 broken도 겹칩니다."
+ },
+ {
+  "id": "p2-118",
+  "t": "tag",
+  "q": "We need a permit to film here, don't we?",
+  "qko": "여기서 촬영하려면 허가가 필요하죠?",
+  "c": [
+   "Yes, I've already applied for one.",
+   "The film was two hours long.",
+   "It's a permanent position."
+  ],
+  "cko": [
+   "네, 벌써 신청해 놨어요.",
+   "그 영화는 두 시간짜리였어요.",
+   "그건 정규직이에요."
+  ],
+  "why": "필요하다고 확인하면서 신청까지 끝냈다고 알렸습니다. one은 a permit입니다.",
+  "x": [
+   "film이 명사 '영화'로 쓰였습니다.",
+   "일자리의 형태를 말합니다."
+  ],
+  "trap": "permit과 permanent의 앞소리가 같습니다."
+ },
+ {
+  "id": "p2-119",
+  "t": "indirect",
+  "q": "When does the spring catalog come out?",
+  "qko": "봄 카탈로그는 언제 나오나요?",
+  "c": [
+   "Dmitri's the one editing it.",
+   "Through the side exit.",
+   "Winter coats and scarves."
+  ],
+  "cko": [
+   "편집은 드미트리가 맡고 있어요.",
+   "옆쪽 출구로요.",
+   "겨울 코트와 목도리요."
+  ],
+  "why": "나는 모르니 담당자인 드미트리에게 물어보라는 뜻입니다.",
+  "x": [
+   "나가는 길입니다. come out을 '밖으로 나오다'로 받았습니다.",
+   "카탈로그에 실리는 상품이고 시기가 아닙니다."
+  ],
+  "trap": "come out의 두 뜻(출간되다, 밖으로 나오다)과 spring에서 떠오르는 winter를 썼습니다."
+ },
+ {
+  "id": "p2-120",
+  "t": "what",
+  "q": "What's the fastest way to get to the stadium?",
+  "qko": "경기장까지 가장 빨리 가는 방법이 뭐예요?",
+  "c": [
+   "Take the subway from Grant Square.",
+   "Almost fifty thousand seats.",
+   "Yes, he runs very fast."
+  ],
+  "cko": [
+   "그랜트 광장에서 지하철을 타세요.",
+   "거의 5만 석이요.",
+   "네, 그는 아주 빨리 달려요."
+  ],
+  "why": "타야 할 교통편과 타는 곳을 알려 주었습니다.",
+  "x": [
+   "경기장 규모입니다. How many seats에 맞습니다.",
+   "What에 Yes로 답했고 달리는 사람 이야기를 합니다."
+  ],
+  "trap": "fastest와 fast, stadium에서 떠오르는 seats가 함정입니다."
+ },
+ {
+  "id": "p2-121",
+  "t": "statement",
+  "q": "Our train is leaving from platform nine instead of six.",
+  "qko": "우리 기차가 6번이 아니라 9번 승강장에서 떠난대요.",
+  "c": [
+   "Then we'd better hurry.",
+   "It's a training video.",
+   "Six people were absent."
+  ],
+  "cko": [
+   "그럼 서둘러야겠네요.",
+   "그건 교육용 영상이에요.",
+   "여섯 명이 결석했어요."
+  ],
+  "why": "승강장이 바뀌어 더 걸어야 하니 서두르자고 반응했습니다.",
+  "x": [
+   "영상의 종류를 말해 기차와 관계가 없습니다.",
+   "결석 인원이며 six만 되풀이했습니다."
+  ],
+  "trap": "train과 training, 숫자 six의 반복이 함정입니다."
+ },
+ {
+  "id": "p2-122",
+  "t": "indirect",
+  "q": "Are you going to buy the apartment on Grove Avenue?",
+  "qko": "그로브가에 있는 아파트를 사실 건가요?",
+  "c": [
+   "The owner just raised the price.",
+   "Two bedrooms and a balcony.",
+   "No, I arrived by bus."
+  ],
+  "cko": [
+   "집주인이 막 가격을 올렸어요.",
+   "침실 두 개에 발코니가 있어요.",
+   "아니요, 저는 버스로 왔어요."
+  ],
+  "why": "값이 올라 사기 어려워졌다는 뜻입니다.",
+  "x": [
+   "집의 구조입니다. 살지 말지는 말하지 않습니다.",
+   "타고 온 교통수단을 말합니다."
+  ],
+  "trap": "buy와 by는 소리가 같습니다."
+ },
+ {
+  "id": "p2-123",
+  "t": "indirect",
+  "q": "Isn't Ms. Farouk joining us for dinner?",
+  "qko": "파루크 씨는 저녁을 같이 안 하시나요?",
+  "c": [
+   "Her train doesn't get in until ten.",
+   "The soup and a salad.",
+   "Yes, she enjoyed it."
+  ],
+  "cko": [
+   "타신 기차가 10시에야 도착해요.",
+   "수프와 샐러드요.",
+   "네, 그녀는 즐거워했어요."
+  ],
+  "why": "10시면 저녁이 끝난 뒤이므로 못 온다는 뜻입니다.",
+  "x": [
+   "먹을 음식을 고르는 말입니다.",
+   "이미 끝난 일에 대한 소감이라, 앞으로 올지 묻는 말과 맞지 않습니다."
+  ],
+  "trap": "joining과 enjoyed의 소리가 비슷합니다."
+ },
+ {
+  "id": "p2-124",
+  "t": "where",
+  "q": "Where can I find a list of approved suppliers?",
+  "qko": "승인된 공급업체 목록은 어디서 볼 수 있어요?",
+  "c": [
+   "It's on the company intranet.",
+   "No later than Tuesday.",
+   "He was very surprised by it."
+  ],
+  "cko": [
+   "회사 인트라넷에 있어요.",
+   "늦어도 화요일까지요.",
+   "그는 그것에 아주 놀랐어요."
+  ],
+  "why": "목록이 올라와 있는 곳을 on으로 알려 주었습니다.",
+  "x": [
+   "기한입니다. When에 맞습니다.",
+   "누군가의 반응을 말할 뿐 목록 위치가 없습니다."
+  ],
+  "trap": "suppliers와 surprised의 앞소리가 비슷합니다."
+ },
+ {
+  "id": "p2-125",
+  "t": "indirect",
+  "q": "What did you think of the second candidate?",
+  "qko": "두 번째 지원자는 어땠어요?",
+  "c": [
+   "I was on a call during that interview.",
+   "It'll only take a second.",
+   "The candle smells wonderful."
+  ],
+  "cko": [
+   "그 면접 때 저는 통화 중이었어요.",
+   "금방 끝나요.",
+   "그 양초는 향이 참 좋네요."
+  ],
+  "why": "면접에 들어가지 못해서 평가할 수 없다는 뜻입니다.",
+  "x": [
+   "second가 '아주 짧은 시간'으로 쓰였습니다.",
+   "양초 향기에 대한 말입니다."
+  ],
+  "trap": "second의 두 뜻과, candidate와 비슷하게 시작하는 candle을 이용했습니다."
+ }
+]

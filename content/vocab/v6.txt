@@ -211,7 +211,7 @@ contemporary|adj.현대의, 동시대의|general|contemporary art=현대 미술;
 gate|n.문, 탑승구|travel|boarding gate=탑승구;main gate=정문|Flight 207 to Boston will now depart from Gate 14.|보스턴행 207편은 이제 14번 탑승구에서 출발합니다.
 ease|n.쉬움, 편안함; v.완화하다|general|with ease=쉽게;ease of use=사용 편의성|Wider lanes should ease traffic congestion near the shopping center.|차선을 넓히면 쇼핑센터 근처의 교통 혼잡이 완화될 것입니다.
 beer|n.맥주|food|draft beer=생맥주|The restaurant serves a locally brewed beer with its dinner menu.|그 식당은 저녁 메뉴와 함께 지역에서 양조한 맥주를 제공합니다.
-specialist|n.전문가; adj.전문의|hr|IT specialist=IT 전문가;marketing specialist=마케팅 전문가|An IT specialist will set up your computer on your first day.|입사 첫날 IT 전문가가 컴퓨터를 설정해 드립니다.
+specialist|n.전문가, 전문의; adj.전문적인|hr|IT specialist=IT 전문가;marketing specialist=마케팅 전문가|An IT specialist will set up your computer on your first day.|입사 첫날 IT 전문가가 컴퓨터를 설정해 드립니다.
 assure|v.장담하다, 보장하다|service|assure A that=A에게 ~라고 확언하다|I can assure you that your order will ship by Friday.|주문하신 상품은 금요일까지 발송된다고 장담드릴 수 있습니다.
 profile|n.개요, 인물 소개; v.소개하다|general|company profile=회사 소개;keep a low profile=눈에 띄지 않게 지내다|Please update your online profile with your current job title.|온라인 프로필에 현재 직함을 반영해 주세요.
 mood|n.기분, 분위기|general|in a good mood=기분이 좋은|Soft music and warm lighting create a relaxed mood in the café.|잔잔한 음악과 따뜻한 조명이 카페에 편안한 분위기를 만듭니다.
@@ -276,7 +276,7 @@ fascinate|v.매혹하다|general|be fascinated by=~에 매료되다|Visitors are
 external|adj.외부의|office|external audit=외부 감사;external use=외용|An external auditor will review our accounts in March.|3월에 외부 감사인이 우리 회계를 검토할 것입니다.
 spare|adj.여분의; v.(시간을) 내다|general|spare parts=예비 부품;spare time=여가 시간|Could you spare a few minutes to complete our survey?|설문에 응답할 시간을 잠시 내주시겠어요?
 whenever|conj.~할 때마다, ~할 때는 언제든|function|whenever possible=가능할 때마다|Please turn off the lights whenever you leave the meeting room.|회의실에서 나갈 때는 언제나 불을 꺼 주세요.
-depression|n.우울증, 불경기|general|economic depression=경제 불황|The novel describes family life during the economic depression.|그 소설은 경제 대공황 시기의 가족생활을 묘사합니다.
+depression|n.우울증, 불경기|general|economic depression=경제 불황|The novel describes family life during the economic depression.|그 소설은 경제 불황기의 가족생활을 묘사합니다.
 guilty|adj.유죄의, 죄책감이 드는|general|feel guilty about=~에 죄책감을 느끼다;be found guilty=유죄 판결을 받다|Don't feel guilty about taking the vacation days you have earned.|정당하게 얻은 휴가를 쓰는 데 죄책감을 느끼지 마세요.
 underlie|v.~의 기초가 되다, 밑에 깔려 있다|advanced|underlying cause=근본 원인|Trust and respect underlie every successful business partnership.|신뢰와 존중은 모든 성공적인 사업 제휴의 바탕이 됩니다.
 mom|n.엄마|general|working mom=일하는 엄마|The shop is offering a special gift set for moms this May.|그 가게는 올해 5월 엄마들을 위한 특별 선물 세트를 판매합니다.
@@ -401,7 +401,7 @@ loud|adj.시끄러운, 큰 소리의|general|a loud noise=큰 소음|The music i
 dimension|n.치수, 크기; 차원|manufacturing|the dimensions of=~의 치수|Please check the dimensions of the desk before placing your order.|주문하시기 전에 책상의 치수를 확인해 주세요.
 subsequent|adj.그 이후의, 다음의|advanced|subsequent to=~ 다음에|The first session is free, but subsequent classes require a fee.|첫 시간은 무료지만 이후 수업은 수강료가 필요합니다.
 infection|n.감염|general|prevent infection=감염을 예방하다|Washing your hands often helps prevent the spread of infection.|손을 자주 씻으면 감염 확산을 막는 데 도움이 됩니다.
-jacket|n.재킷, 상의|general|safety jacket=안전 조끼형 상의;life jacket=구명조끼|You may leave your jacket in the cloakroom beside the entrance.|재킷은 입구 옆 물품 보관실에 맡기셔도 됩니다.
+jacket|n.재킷, 상의|general|safety jacket=안전 재킷;life jacket=구명조끼|You may leave your jacket in the cloakroom beside the entrance.|재킷은 입구 옆 물품 보관실에 맡기셔도 됩니다.
 efficiency|n.효율(성)|manufacturing|improve efficiency=효율을 높이다;energy efficiency=에너지 효율|The new layout of the warehouse has greatly improved efficiency.|창고의 새 배치로 효율이 크게 향상되었습니다.
 dirty|adj.더러운; v.더럽히다|facility|dirty dishes=설거지거리|Please do not leave dirty dishes in the break room sink.|휴게실 싱크대에 더러운 그릇을 두지 마세요.
 statistic|n.통계 (수치)|general|official statistics=공식 통계|The latest statistics show that online shopping continues to grow.|최신 통계는 온라인 쇼핑이 계속 늘고 있음을 보여 줍니다.
@@ -465,7 +465,7 @@ deposit|n.보증금, 예금; v.예금하다|bank|security deposit=임대 보증�
 pleasant|adj.쾌적한, 즐거운|general|pleasant atmosphere=쾌적한 분위기|We hope you have a pleasant stay at our hotel.|저희 호텔에서 즐겁게 머무시기를 바랍니다.
 overseas|adj.해외의; adv.해외로|travel|overseas market=해외 시장;overseas shipping=해외 배송|The company is preparing to expand into overseas markets.|회사는 해외 시장 진출을 준비하고 있습니다.
 advocate|n.옹호자; v.지지하다, 주장하다|advanced|strong advocate of=~의 강력한 지지자|Dr. Mensah is a strong advocate of flexible working hours.|멘사 박사는 유연 근무제를 강력히 지지합니다.
-establishment|n.설립; 업소, 시설|general|dining establishment=음식점;the establishment of=~의 설립|This establishment has served local families for over fifty years.|이 업소는 50년 넘게 지역 가정에 봉사해 왔습니다.
+establishment|n.설립; 업소, 시설|general|dining establishment=음식점;the establishment of=~의 설립|This establishment has served local families for over fifty years.|이 업소는 50년 넘게 지역 가족 손님들을 맞아 왔습니다.
 summary|n.요약|office|in summary=요약하면;a summary of=~의 요약|Please prepare a one-page summary of the meeting.|회의 내용을 한 쪽으로 요약해 주세요.
 rough|adj.대략적인, 거친|general|rough estimate=대략적인 견적;rough draft=초고|Can you give me a rough estimate of the repair costs?|수리비의 대략적인 견적을 알려 주실 수 있나요?
 pen|n.펜|office|ballpoint pen=볼펜|Visitors can borrow a pen at the registration desk.|방문객은 등록 데스크에서 펜을 빌릴 수 있습니다.
@@ -536,7 +536,7 @@ comprehensive|adj.포괄적인, 종합적인|advanced|comprehensive guide=종합
 incentive|n.장려책, 인센티브|hr|financial incentive=금전적 인센티브;incentive to=~하게 하는 유인|The company offers cash incentives to staff who refer new hires.|회사는 신입 사원을 추천한 직원에게 현금 인센티브를 줍니다.
 league|n.(스포츠) 리그, 연맹|general|be in a different league=차원이 다르다|Several employees play in an amateur soccer league on weekends.|직원 몇 명은 주말에 아마추어 축구 리그에서 뜁니다.
 dialog|n.대화|general|dialog box=대화 상자|A dialog box will appear asking you to confirm the change.|변경 사항을 확인하라는 대화 상자가 나타납니다.
-cream|n.크림, 유크림|food|ice cream=아이스크림;sunscreen cream=자외선 차단 크림|Would you like cream or sugar with your coffee?|커피에 크림이나 설탕을 넣어 드릴까요?
+cream|n.크림, 유크림|food|ice cream=아이스크림;hand cream=핸드크림|Would you like cream or sugar with your coffee?|커피에 크림이나 설탕을 넣어 드릴까요?
 rapid|adj.빠른, 급속한|general|rapid growth=급성장|The company's rapid growth has created many new positions.|회사의 급성장으로 새 일자리가 많이 생겼습니다.
 cancel|v.취소하다|reservation|cancel a reservation=예약을 취소하다;cancel an order=주문을 취소하다|You may cancel your reservation up to one day in advance.|예약은 하루 전까지 취소할 수 있습니다.
 regret|v.유감으로 생각하다, 후회하다; n.후회|notice|regret to inform=~을 알리게 되어 유감이다|We regret to inform you that the item is out of stock.|해당 상품이 품절임을 알려 드리게 되어 유감입니다.

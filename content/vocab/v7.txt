@@ -110,14 +110,14 @@ scan|v.스캔하다, 훑어보다|office|scan a document=문서를 스캔하다|
 bunch|n.다발, 묶음, 무리|general|a bunch of=한 다발의, 많은|Someone left a bunch of keys on the reception counter.|누군가 안내 데스크에 열쇠 꾸러미를 두고 갔습니다.
 racial|adj.인종의|general|racial discrimination=인종 차별|The company's policy strictly forbids racial discrimination.|회사 방침은 인종 차별을 엄격히 금지합니다.
 greet|v.맞이하다, 인사하다|service|greet customers=고객을 맞이하다|Please greet every customer as soon as they enter the store.|고객이 매장에 들어오면 바로 인사해 주세요.
-hopefully|adv.바라건대|general||Hopefully, the new system will be ready by the end of May.|바라건대 새 시스템이 5월 말까지 준비되었으면 합니다.
+hopefully|adv.바라건대|general||Hopefully, the new system will be ready by the end of May.|새 시스템이 5월 말까지 준비되면 좋겠습니다.
 sanction|n.제재, 승인; v.승인하다, 제재하다|advanced|economic sanctions=경제 제재|The overtime was not sanctioned by the department manager.|그 초과 근무는 부서장의 승인을 받지 않았습니다.
 trick|n.요령, 속임수; v.속이다|general|do the trick=효과가 있다|The trick is to prepare your questions before the call.|요령은 통화 전에 질문을 준비해 두는 것입니다.
 paragraph|n.단락, 문단|office|the opening paragraph=첫 단락|The second paragraph of the letter explains the new fee.|편지의 둘째 단락은 새 요금을 설명합니다.
 maker|n.제조업체, 만드는 사람|manufacturing|decision maker=의사 결정자;coffee maker=커피 메이커|Every guest room is equipped with a coffee maker.|모든 객실에는 커피 메이커가 비치되어 있습니다.
 chocolate|n.초콜릿|food|a box of chocolates=초콜릿 한 상자|The hotel leaves a small box of chocolates for returning guests.|그 호텔은 재방문 투숙객에게 작은 초콜릿 상자를 놓아 둡니다.
 stimulate|v.자극하다, 활성화하다|finance|stimulate the economy=경제를 활성화하다;stimulate demand=수요를 자극하다|The tax cut is intended to stimulate the local economy.|그 감세 조치는 지역 경제를 활성화하기 위한 것입니다.
-belt|n.벨트, 띠|transport|seat belt=안전벨트;conveyor belt=컨베이어 벨트|Please fasten your seat belt until the plane stops completely.|비행기가 완전히 멈출 때까지 안전벨트를 매 주세요.
+belt|n.벨트, 띠|transport|seat belt=안전벨트;conveyor belt=컨베이어 벨트|Please keep your seat belt fastened until the plane stops completely.|비행기가 완전히 멈출 때까지 안전벨트를 매 주세요.
 potato|n.감자|food|mashed potatoes=으깬 감자|Each entrée is served with roasted potatoes and seasonal vegetables.|모든 주요리에는 구운 감자와 제철 채소가 곁들여집니다.
 narrative|n.이야기, 서술|advanced|personal narrative=체험담|The annual report includes a short narrative about each project.|연례 보고서에는 각 프로젝트에 관한 짧은 설명이 실립니다.
 tissue|n.화장지, (생물의) 조직|general|a box of tissues=티슈 한 상자|A box of tissues has been placed in every meeting room.|모든 회의실에 티슈 한 상자씩 비치했습니다.
@@ -248,7 +248,7 @@ subsequently|adv.그 후에|advanced||The product was recalled and subsequently 
 gentle|adj.온화한, 부드러운, 완만한|general|gentle reminder=정중한 알림|This is a gentle reminder that your payment is due Friday.|납부 기한이 금요일임을 정중히 다시 알려 드립니다.
 attendance|n.출석, 참석(자 수)|meeting|attendance record=출석 기록;in attendance=참석한|Attendance at this year's conference was higher than expected.|올해 학회의 참석자 수는 예상보다 많았습니다.
 ownership|n.소유(권)|finance|change of ownership=소유권 변경|The restaurant has reopened under new ownership.|그 식당은 주인이 바뀌어 다시 문을 열었습니다.
-qualification|n.자격, 자격 요건|hr|academic qualifications=학력;job qualifications=직무 자격 요건|Her qualifications make her an ideal candidate for the position.|그녀의 자격 요건은 그 직책에 더없이 적합합니다.
+qualification|n.자격, 자격 요건|hr|academic qualifications=학력;job qualifications=직무 자격 요건|Her qualifications make her an ideal candidate for the position.|그녀는 자격을 볼 때 그 직책에 더없이 적합한 후보입니다.
 suspend|v.중단하다, 정지시키다|notice|suspend service=운행을 중단하다;suspend an account=계정을 정지하다|Bus service on this route will be suspended during the parade.|퍼레이드 동안 이 노선의 버스 운행이 중단됩니다.
 functional|adj.기능적인, 작동하는|general|fully functional=완전히 작동하는|The new website will be fully functional by Monday.|새 웹사이트는 월요일까지 완전히 정상 작동할 것입니다.
 voluntary|adj.자발적인, 임의의|hr|on a voluntary basis=자율적으로;voluntary retirement=희망퇴직|Attendance at the evening workshop is entirely voluntary.|저녁 워크숍 참석은 전적으로 자율입니다.

@@ -1,0 +1,2510 @@
+[
+ {
+  "id": "p4-31",
+  "kind": "phone",
+  "lv": 2,
+  "title": "새 안경 도착 안내",
+  "sp": {
+   "N": "w2"
+  },
+  "s": [
+   [
+    "N",
+    "Hello, this message is for Mr. Okafor. This is Denise at Clearwater Optical.",
+    "안녕하세요, 오카포 님께 남기는 메시지입니다. 클리어워터 안경의 데니즈입니다."
+   ],
+   [
+    "N",
+    "Your new reading glasses came in this morning, two days ahead of schedule.",
+    "주문하신 새 돋보기가 오늘 아침에, 예정보다 이틀 일찍 들어왔습니다."
+   ],
+   [
+    "N",
+    "When we checked them, however, we noticed that the frames are a lighter shade of brown than the ones you picked out. The manufacturer has stopped making that color.",
+    "그런데 확인해 보니 테가 고르신 것보다 연한 갈색입니다. 제조사에서 그 색을 더는 만들지 않는다고 합니다."
+   ],
+   [
+    "N",
+    "If you're happy with these, we'll take fifteen percent off the price. If not, you're welcome to choose different frames, and we'll move your lenses over at no cost.",
+    "이것도 괜찮으시면 15퍼센트 할인해 드리겠습니다. 마음에 안 드시면 다른 테를 고르셔도 되고, 렌즈는 무료로 옮겨 드리겠습니다."
+   ],
+   [
+    "N",
+    "Either way, please stop by so we can adjust them to fit your face. It only takes about ten minutes.",
+    "어느 쪽이든 얼굴에 맞게 조정해 드려야 하니 들러 주세요. 10분 정도면 됩니다."
+   ],
+   [
+    "N",
+    "We're open until seven today, but we'll be closed tomorrow for inventory. Thank you.",
+    "오늘은 7시까지 영업하고, 내일은 재고 조사로 쉽니다. 감사합니다."
+   ]
+  ],
+  "qs": [
+   {
+    "t": "place",
+    "q": "Where does the speaker most likely work?",
+    "qko": "화자는 어디에서 일할 것 같은가?",
+    "c": [
+     "At an eyewear store",
+     "At a bookstore",
+     "At a picture framing shop",
+     "At a hair salon"
+    ],
+    "cko": [
+     "안경점",
+     "서점",
+     "액자 가게",
+     "미용실"
+    ],
+    "why": "돋보기가 도착했다고 알리고 테와 렌즈를 이야기합니다. Optical은 안경점 이름에 쓰는 말입니다.",
+    "x": [
+     "reading이 나오지만 reading glasses는 돋보기입니다.",
+     "frames는 여기서 액자가 아니라 안경테입니다.",
+     "얼굴에 맞게 조정하는 것은 안경입니다."
+    ],
+    "ev": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      1
+     ]
+    ],
+    "pp": [
+     "reading glasses",
+     "eyewear"
+    ]
+   },
+   {
+    "t": "detail",
+    "q": "What problem does the speaker mention?",
+    "qko": "화자는 어떤 문제를 말하는가?",
+    "c": [
+     "An item is not the color ordered.",
+     "A delivery arrived later than expected.",
+     "A lens was scratched during shipping.",
+     "A price was listed incorrectly."
+    ],
+    "cko": [
+     "물건이 주문한 색이 아니다.",
+     "배송이 예상보다 늦었다.",
+     "렌즈가 배송 중에 긁혔다.",
+     "가격이 잘못 적혔다."
+    ],
+    "why": "고른 것보다 연한 갈색 테가 왔다고 했습니다.",
+    "x": [
+     "예정보다 이틀 일찍 들어왔습니다.",
+     "렌즈는 문제가 없어서 새 테로 옮겨 줄 수 있습니다.",
+     "가격은 할인해 주겠다는 제안에서만 나옵니다."
+    ],
+    "ev": [
+     [
+      0,
+      2
+     ]
+    ],
+    "pp": [
+     "a lighter shade of brown than the ones you picked out",
+     "not the color ordered"
+    ]
+   },
+   {
+    "t": "detail",
+    "q": "What does the speaker say about tomorrow?",
+    "qko": "화자는 내일에 대해 무엇이라고 말하는가?",
+    "c": [
+     "The business will not be open.",
+     "A sale will begin.",
+     "An order will be shipped.",
+     "An appointment will take place."
+    ],
+    "cko": [
+     "영업을 하지 않는다.",
+     "할인 행사가 시작된다.",
+     "주문품이 발송된다.",
+     "예약된 방문이 있다."
+    ],
+    "why": "재고 조사 때문에 내일은 쉰다고 했습니다.",
+    "x": [
+     "15퍼센트 할인은 색이 다른 데 대한 보상입니다.",
+     "안경은 이미 매장에 도착했습니다.",
+     "들러 달라고 했을 뿐 내일로 약속을 잡지 않았습니다."
+    ],
+    "ev": [
+     [
+      0,
+      5
+     ]
+    ],
+    "pp": [
+     "closed",
+     "not be open"
+    ]
+   }
+  ],
+  "w": [
+   "frames=안경테",
+   "adjust=조정하다",
+   "inventory=재고 조사"
+  ]
+ },
+ {
+  "id": "p4-32",
+  "kind": "announce",
+  "lv": 2,
+  "title": "수족관 아기 펭귄 공개",
+  "sp": {
+   "N": "m3"
+  },
+  "s": [
+   [
+    "N",
+    "Good afternoon, everyone, and welcome to Pelican Bay Aquarium.",
+    "안녕하세요, 여러분. 펠리컨 베이 수족관에 오신 것을 환영합니다."
+   ],
+   [
+    "N",
+    "We have two baby penguins, born just last month, and from today you can see them in the Polar Room.",
+    "지난달에 태어난 아기 펭귄 두 마리를 오늘부터 극지관에서 보실 수 있습니다."
+   ],
+   [
+    "N",
+    "To keep them calm, we're letting in only fifteen visitors at a time, and we ask that you don't tap on the glass.",
+    "펭귄이 놀라지 않도록 한 번에 열다섯 분만 입장하시며, 유리를 두드리지 말아 주시기 바랍니다."
+   ],
+   [
+    "N",
+    "If the line's too long for you, their three o'clock feeding will be shown live on the big screen in the café.",
+    "줄이 너무 길면 3시에 먹이 주는 모습을 카페의 대형 화면에서 생중계로 보실 수 있습니다."
+   ],
+   [
+    "N",
+    "For families, the children's craft table has moved from the lobby to the second floor, right beside the elevators.",
+    "가족 관람객께 알려 드립니다. 어린이 만들기 코너가 로비에서 2층 엘리베이터 바로 옆으로 옮겨졌습니다."
+   ],
+   [
+    "N",
+    "Please remember that the outdoor tide pool is closed today because of strong winds.",
+    "야외 바다 생물 체험 풀은 강풍으로 오늘 닫혀 있습니다."
+   ],
+   [
+    "N",
+    "Your ticket's good for two days, so come back tomorrow if you run out of time. Enjoy your visit!",
+    "입장권은 이틀간 쓸 수 있으니 시간이 모자라면 내일 다시 오세요. 즐거운 관람 되세요!"
+   ]
+  ],
+  "qs": [
+   {
+    "t": "detail",
+    "q": "What can visitors see for the first time today?",
+    "qko": "방문객은 오늘 무엇을 처음으로 볼 수 있는가?",
+    "c": [
+     "Some young animals",
+     "A renovated café",
+     "An outdoor pool",
+     "A film about the ocean"
+    ],
+    "cko": [
+     "어린 동물",
+     "새로 단장한 카페",
+     "야외 풀",
+     "바다에 관한 영화"
+    ],
+    "why": "지난달에 태어난 펭귄을 오늘부터 공개한다고 했습니다.",
+    "x": [
+     "카페는 먹이 주는 장면을 중계하는 곳입니다.",
+     "야외 풀은 강풍 때문에 오늘 닫혀 있습니다.",
+     "화면으로 보여 주는 것은 영화가 아니라 생중계입니다."
+    ],
+    "ev": [
+     [
+      0,
+      1
+     ]
+    ],
+    "pp": [
+     "baby penguins",
+     "young animals"
+    ]
+   },
+   {
+    "t": "reason",
+    "q": "Why is the number of visitors to a room limited?",
+    "qko": "한 전시실의 입장 인원을 제한하는 이유는 무엇인가?",
+    "c": [
+     "To avoid upsetting the penguins",
+     "To follow a fire safety rule",
+     "To allow time for cleaning",
+     "To leave space for a craft table"
+    ],
+    "cko": [
+     "펭귄에게 스트레스를 주지 않으려고",
+     "화재 안전 규정을 지키려고",
+     "청소할 시간을 두려고",
+     "만들기 코너 자리를 남기려고"
+    ],
+    "why": "To keep them calm이라고 목적을 먼저 말한 뒤 열다섯 명이라는 인원을 알렸습니다.",
+    "x": [
+     "안전 규정은 언급되지 않았습니다.",
+     "청소 이야기는 없습니다.",
+     "만들기 코너는 2층 엘리베이터 옆에 있습니다."
+    ],
+    "ev": [
+     [
+      0,
+      2
+     ]
+    ],
+    "pp": [
+     "keep them calm",
+     "avoid upsetting"
+    ]
+   },
+   {
+    "t": "detail",
+    "q": "What does the speaker say about the tickets?",
+    "qko": "화자는 입장권에 대해 무엇이라고 말하는가?",
+    "c": [
+     "They can be used again the next day.",
+     "They must be shown on the second floor.",
+     "They are cheaper for families.",
+     "They include a snack at the café."
+    ],
+    "cko": [
+     "다음 날 다시 쓸 수 있다.",
+     "2층에서 보여 줘야 한다.",
+     "가족에게 더 싸다.",
+     "카페 간식이 포함된다."
+    ],
+    "why": "이틀 동안 유효하니 내일 다시 오라고 했습니다.",
+    "x": [
+     "2층은 어린이 만들기 코너가 옮겨 간 곳입니다.",
+     "가족에게는 만들기 코너를 안내했을 뿐입니다.",
+     "카페에서는 화면을 볼 수 있다고만 했습니다."
+    ],
+    "ev": [
+     [
+      0,
+      6
+     ]
+    ],
+    "pp": [
+     "good for two days",
+     "used again the next day"
+    ]
+   }
+  ],
+  "w": [
+   "feeding=먹이 주기",
+   "craft=공예, 만들기",
+   "good for=~ 동안 유효한"
+  ]
+ },
+ {
+  "id": "p4-33",
+  "kind": "meeting",
+  "lv": 4,
+  "title": "호텔 수건 교체 안내 카드",
+  "sp": {
+   "N": "w1"
+  },
+  "s": [
+   [
+    "N",
+    "Good morning, everyone. Before you start on the guest rooms, I've got some news about our towel policy.",
+    "안녕하세요, 여러분. 객실 청소를 시작하기 전에 수건 방침에 관한 소식이 있어요."
+   ],
+   [
+    "N",
+    "Since February, we've only changed towels when guests leave them on the floor. The idea was to save water, and our water bill has dropped by almost a third.",
+    "2월부터 손님이 수건을 바닥에 둔 경우에만 갈아 드렸죠. 물을 아끼자는 취지였고 수도 요금이 거의 3분의 1 줄었어요."
+   ],
+   [
+    "N",
+    "But in last month's reviews, several guests complained that we'd forgotten to replace theirs.",
+    "그런데 지난달 후기에서 몇몇 손님이 수건을 안 갈아 줬다고 불평했어요."
+   ],
+   [
+    "N",
+    "Now, we do explain the policy in every bathroom. But that card on the shelf is about the size of a postage stamp.",
+    "물론 욕실마다 방침을 설명해 두긴 했죠. 그런데 선반 위의 그 카드가 거의 우표만 하잖아요."
+   ],
+   [
+    "N",
+    "So the print shop is making a new one that'll hang on the door handle.",
+    "그래서 인쇄소에서 문손잡이에 거는 새 카드를 만들고 있어요."
+   ],
+   [
+    "N",
+    "They'll be here on Thursday. When you do your rooms that day, please take away the old cards and put up the new ones.",
+    "목요일에 도착해요. 그날 객실을 청소할 때 예전 카드를 치우고 새 카드를 걸어 주세요."
+   ],
+   [
+    "N",
+    "Oh, and Paolo, could you see me afterward about your vacation dates?",
+    "아, 파올로는 끝나고 휴가 날짜 때문에 잠깐 봐요."
+   ]
+  ],
+  "qs": [
+   {
+    "t": "detail",
+    "q": "What has the towel policy achieved?",
+    "qko": "수건 방침은 어떤 성과를 냈는가?",
+    "c": [
+     "Lower utility costs",
+     "Faster room cleaning",
+     "More positive reviews",
+     "Fewer missing towels"
+    ],
+    "cko": [
+     "공과금 절감",
+     "더 빠른 객실 청소",
+     "더 좋은 후기",
+     "수건 분실 감소"
+    ],
+    "why": "수도 요금이 거의 3분의 1 줄었다고 했습니다.",
+    "x": [
+     "청소 시간은 언급되지 않았습니다.",
+     "후기에는 오히려 불평이 올라왔습니다.",
+     "수건이 없어진다는 이야기는 없습니다."
+    ],
+    "ev": [
+     [
+      0,
+      1
+     ]
+    ],
+    "pp": [
+     "our water bill has dropped",
+     "Lower utility costs"
+    ]
+   },
+   {
+    "t": "intent",
+    "q": "What does the speaker imply when she says, \"that card on the shelf is about the size of a postage stamp\"?",
+    "qko": "화자가 \"선반 위의 그 카드가 거의 우표만 하잖아요\"라고 말한 의도는 무엇인가?",
+    "c": [
+     "Guests are unlikely to notice it.",
+     "It was inexpensive to produce.",
+     "Guests often take it home.",
+     "It should be sent by mail."
+    ],
+    "cko": [
+     "손님 눈에 잘 띄지 않는다.",
+     "만드는 비용이 적게 들었다.",
+     "손님들이 자주 가져간다.",
+     "우편으로 보내야 한다."
+    ],
+    "why": "설명해 두었는데도 불평이 나온 까닭을 말하는 대목입니다. 카드가 너무 작아 못 본다는 뜻이고, 그래서 문손잡이에 걸 새 카드를 만듭니다.",
+    "x": [
+     "제작비 이야기가 아니라 안내가 전달되지 않은 이유를 말하고 있습니다.",
+     "카드가 없어진다는 말은 없습니다.",
+     "우표는 크기를 빗댄 표현일 뿐입니다."
+    ],
+    "ev": [
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      4
+     ]
+    ]
+   },
+   {
+    "t": "request",
+    "q": "What are the listeners asked to do on Thursday?",
+    "qko": "청자들은 목요일에 무엇을 하도록 요청받는가?",
+    "c": [
+     "Replace some notices",
+     "Collect used towels",
+     "Visit a print shop",
+     "Submit vacation requests"
+    ],
+    "cko": [
+     "안내문을 교체한다",
+     "쓴 수건을 모은다",
+     "인쇄소에 간다",
+     "휴가를 신청한다"
+    ],
+    "why": "예전 카드를 치우고 새 카드를 걸어 달라고 했습니다.",
+    "x": [
+     "수건 수거는 평소 일이고 목요일에 따로 부탁한 것이 아닙니다.",
+     "카드는 호텔로 배달됩니다.",
+     "휴가 이야기는 파올로 한 사람에게 한 말입니다."
+    ],
+    "ev": [
+     [
+      0,
+      5
+     ]
+    ],
+    "pp": [
+     "take away the old cards and put up the new ones",
+     "Replace"
+    ]
+   }
+  ],
+  "w": [
+   "policy=방침",
+   "postage stamp=우표",
+   "put up=걸다, 붙이다"
+  ]
+ },
+ {
+  "id": "p4-34",
+  "kind": "ad",
+  "lv": 3,
+  "title": "사무실 이사 업체 광고",
+  "sp": {
+   "N": "m4"
+  },
+  "s": [
+   [
+    "N",
+    "Moving to a new office shouldn't mean a week of lost work.",
+    "사무실을 옮긴다고 일주일이나 일을 못 해서는 안 됩니다."
+   ],
+   [
+    "N",
+    "At Swiftlift Movers, we pack your desks, files, and computers on Friday evening. By Monday morning, everything's set up exactly the way it was.",
+    "스위프트리프트 이사는 금요일 저녁에 책상, 서류, 컴퓨터를 포장합니다. 월요일 아침이면 모든 것이 전과 똑같이 놓여 있습니다."
+   ],
+   [
+    "N",
+    "How do we do it? Our crews photograph every workstation before they touch a thing, so nothing ends up in the wrong place.",
+    "어떻게 가능할까요? 작업팀이 손대기 전에 모든 자리를 사진으로 찍어 두기 때문에 엉뚱한 곳에 놓이는 물건이 없습니다."
+   ],
+   [
+    "N",
+    "We've moved law firms, dental clinics, and even a recording studio.",
+    "법률 사무소, 치과, 심지어 녹음 스튜디오도 옮겨 봤습니다."
+   ],
+   [
+    "N",
+    "And we give you one fixed price before the move, so there are no surprises on the bill.",
+    "이사 전에 확정 금액을 알려 드리니 청구서를 보고 놀랄 일도 없습니다."
+   ],
+   [
+    "N",
+    "Planning a move this autumn? Reserve before August thirty-first, and we'll keep your extra furniture in our warehouse free for three months.",
+    "올가을에 이사하시나요? 8월 31일 전에 예약하시면 남는 가구를 저희 창고에 석 달간 무료로 보관해 드립니다."
+   ],
+   [
+    "N",
+    "Call today, and one of our planners will come to your office to give you an estimate.",
+    "오늘 전화 주시면 담당자가 사무실로 찾아가 견적을 내 드립니다."
+   ]
+  ],
+  "qs": [
+   {
+    "t": "who",
+    "q": "Who is the advertisement most likely intended for?",
+    "qko": "광고는 누구를 대상으로 하는 것 같은가?",
+    "c": [
+     "Business owners",
+     "Families buying a first home",
+     "Professional photographers",
+     "Furniture manufacturers"
+    ],
+    "cko": [
+     "사업주",
+     "첫 집을 사는 가족",
+     "전문 사진사",
+     "가구 제조업체"
+    ],
+    "why": "사무실 이전을 다루고 법률 사무소와 치과를 고객 사례로 듭니다.",
+    "x": [
+     "집이 아니라 사무실을 옮기는 서비스입니다.",
+     "사진은 작업팀이 자리 배치를 기록하려고 찍습니다.",
+     "가구는 옮기고 보관할 물건입니다."
+    ],
+    "ev": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      3
+     ]
+    ]
+   },
+   {
+    "t": "reason",
+    "q": "Why does the company take photographs?",
+    "qko": "이 회사는 왜 사진을 찍는가?",
+    "c": [
+     "To put items back in their original positions",
+     "To advertise its work to new customers",
+     "To keep a record of damage to furniture",
+     "To calculate the price of a move"
+    ],
+    "cko": [
+     "물건을 원래 자리에 다시 놓기 위해",
+     "새 고객에게 작업을 홍보하기 위해",
+     "가구 손상을 기록해 두기 위해",
+     "이사 비용을 계산하기 위해"
+    ],
+    "why": "엉뚱한 곳에 놓이는 물건이 없도록 옮기기 전에 자리를 찍어 둔다고 했습니다.",
+    "x": [
+     "홍보에 쓴다는 말은 없습니다.",
+     "파손에 대한 언급은 없습니다.",
+     "견적은 담당자가 직접 찾아가서 냅니다."
+    ],
+    "ev": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ]
+    ],
+    "pp": [
+     "exactly the way it was",
+     "original positions"
+    ]
+   },
+   {
+    "t": "detail",
+    "q": "What is offered to customers who reserve before the end of August?",
+    "qko": "8월 말 전에 예약한 고객에게 무엇을 제공하는가?",
+    "c": [
+     "Free storage",
+     "A lower fixed price",
+     "Packing materials",
+     "A weekend appointment"
+    ],
+    "cko": [
+     "무료 보관",
+     "더 낮은 확정 금액",
+     "포장 재료",
+     "주말 예약"
+    ],
+    "why": "남는 가구를 창고에 석 달간 무료로 보관해 준다고 했습니다.",
+    "x": [
+     "확정 금액은 모든 고객에게 적용되며 더 깎아 준다는 말은 없습니다.",
+     "포장은 회사가 해 주지만 재료를 준다는 혜택은 없습니다.",
+     "주말 작업은 원래 하는 방식입니다."
+    ],
+    "ev": [
+     [
+      0,
+      5
+     ]
+    ],
+    "pp": [
+     "keep your extra furniture in our warehouse free",
+     "Free storage"
+    ]
+   }
+  ],
+  "w": [
+   "workstation=(개인) 업무 자리",
+   "end up=결국 ~하게 되다",
+   "estimate=견적"
+  ]
+ },
+ {
+  "id": "p4-35",
+  "kind": "broadcast",
+  "lv": 3,
+  "title": "주말 날씨와 마라톤 연기",
+  "sp": {
+   "N": "w3"
+  },
+  "s": [
+   [
+    "N",
+    "Good morning. You're listening to Harbor Radio, and here's your weekend weather.",
+    "안녕하세요. 하버 라디오입니다. 주말 날씨 전해 드립니다."
+   ],
+   [
+    "N",
+    "If you've got outdoor plans today, you're in luck. We'll have clear skies and a high of seventy-five degrees.",
+    "오늘 야외 계획이 있으시다면 운이 좋으시네요. 하늘이 맑고 최고 기온은 화씨 75도입니다."
+   ],
+   [
+    "N",
+    "Things change tonight, though. A storm's moving in from the west, with heavy rain and strong winds through most of Sunday.",
+    "하지만 오늘 밤부터 달라집니다. 서쪽에서 폭풍이 다가와 일요일 대부분 폭우와 강풍이 이어지겠습니다."
+   ],
+   [
+    "N",
+    "Because of that, the city has postponed tomorrow's Harbor Half Marathon until the following weekend.",
+    "이 때문에 시에서는 내일 예정된 하버 하프 마라톤을 다음 주말로 미뤘습니다."
+   ],
+   [
+    "N",
+    "Runners don't need to sign up again. Your race number will still be valid.",
+    "참가자는 다시 신청하지 않으셔도 됩니다. 등번호는 그대로 유효합니다."
+   ],
+   [
+    "N",
+    "If you live near the water, it's a good idea to bring in your garden furniture before you go to bed.",
+    "바닷가에 사시는 분들은 주무시기 전에 정원 가구를 안으로 들여놓는 게 좋겠습니다."
+   ],
+   [
+    "N",
+    "I'll be back with an update at noon. Now, here's Theo with some music to start your Saturday.",
+    "정오에 새 소식으로 돌아오겠습니다. 이제 토요일을 여는 음악을 테오가 전해 드립니다."
+   ]
+  ],
+  "qs": [
+   {
+    "t": "detail",
+    "q": "What kind of weather is expected on Sunday?",
+    "qko": "일요일에는 어떤 날씨가 예상되는가?",
+    "c": [
+     "Stormy",
+     "Sunny",
+     "Foggy",
+     "Snowy"
+    ],
+    "cko": [
+     "폭풍우가 치는 날씨",
+     "맑은 날씨",
+     "안개 낀 날씨",
+     "눈 오는 날씨"
+    ],
+    "why": "오늘 밤 폭풍이 다가와 일요일 대부분 비바람이 분다고 했습니다.",
+    "x": [
+     "맑은 것은 토요일인 오늘입니다.",
+     "안개는 언급되지 않았습니다.",
+     "최고 기온이 75도인 때이고 눈 예보는 없습니다."
+    ],
+    "ev": [
+     [
+      0,
+      2
+     ]
+    ],
+    "pp": [
+     "heavy rain and strong winds",
+     "Stormy"
+    ]
+   },
+   {
+    "t": "detail",
+    "q": "What does the speaker say about the race?",
+    "qko": "화자는 경주에 대해 무엇이라고 말하는가?",
+    "c": [
+     "Its participants will remain registered.",
+     "Its route has been shortened.",
+     "It will be held indoors.",
+     "It has been canceled for the year."
+    ],
+    "cko": [
+     "참가 신청이 그대로 유지된다.",
+     "코스가 짧아졌다.",
+     "실내에서 열린다.",
+     "올해는 취소되었다."
+    ],
+    "why": "다시 신청할 필요가 없고 등번호도 유효하다고 했습니다.",
+    "x": [
+     "바뀐 것은 날짜뿐입니다.",
+     "장소를 실내로 옮긴다는 말은 없습니다.",
+     "취소가 아니라 다음 주말로 미뤄졌습니다."
+    ],
+    "ev": [
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      4
+     ]
+    ],
+    "pp": [
+     "don't need to sign up again",
+     "remain registered"
+    ]
+   },
+   {
+    "t": "request",
+    "q": "What are some listeners advised to do?",
+    "qko": "일부 청자들은 무엇을 하라는 조언을 받는가?",
+    "c": [
+     "Move some items indoors",
+     "Leave home early",
+     "Stock up on food",
+     "Call the station at noon"
+    ],
+    "cko": [
+     "물건을 실내로 옮긴다",
+     "일찍 집을 나선다",
+     "식료품을 비축한다",
+     "정오에 방송국에 전화한다"
+    ],
+    "why": "바닷가에 사는 사람들에게 정원 가구를 들여놓으라고 했습니다.",
+    "x": [
+     "출발 시간에 대한 말은 없습니다.",
+     "식료품은 언급되지 않았습니다.",
+     "정오는 새 날씨 소식을 전하는 시각입니다."
+    ],
+    "ev": [
+     [
+      0,
+      5
+     ]
+    ],
+    "pp": [
+     "bring in your garden furniture",
+     "Move some items indoors"
+    ]
+   }
+  ],
+  "w": [
+   "in luck=운이 좋은",
+   "valid=유효한",
+   "update=새 소식"
+  ]
+ },
+ {
+  "id": "p4-36",
+  "kind": "tour",
+  "lv": 3,
+  "title": "옛 범선 견학",
+  "sp": {
+   "N": "m2"
+  },
+  "s": [
+   [
+    "N",
+    "Welcome aboard the Marigold, everyone. I'm Stefan, and I'll be showing you around for the next forty-five minutes.",
+    "메리골드호에 오신 것을 환영합니다, 여러분. 저는 스테판이고 앞으로 45분 동안 안내해 드리겠습니다."
+   ],
+   [
+    "N",
+    "This ship was built in eighteen eighty-nine to carry tea, and it crossed the Atlantic more than sixty times.",
+    "이 배는 1889년에 차를 실어 나르려고 만들었고 대서양을 예순 번 넘게 건넜습니다."
+   ],
+   [
+    "N",
+    "Nearly everything you see on deck is original. The sails aren't, though. Volunteers from the town sewed those last year.",
+    "갑판에 보이는 것은 거의 다 원래 것입니다. 하지만 돛은 아닙니다. 지난해 마을 자원봉사자들이 꿰매어 만들었습니다."
+   ],
+   [
+    "N",
+    "We'll begin with the captain's cabin, and then go down to the kitchen and the sleeping area.",
+    "선장실부터 보고, 그다음 주방과 침실 쪽으로 내려가겠습니다."
+   ],
+   [
+    "N",
+    "The steps are steep and the ceilings are low, so please hold the rail and watch your head.",
+    "계단이 가파르고 천장이 낮으니 난간을 잡고 머리를 조심하세요."
+   ],
+   [
+    "N",
+    "I'm afraid the cargo area is off limits this week while we repair some of the floorboards.",
+    "아쉽지만 화물칸은 바닥 판자를 수리하느라 이번 주에는 들어갈 수 없습니다."
+   ],
+   [
+    "N",
+    "When we finish, stop at the table by the exit. My colleague Rosa will teach you to tie a few sailors' knots.",
+    "견학이 끝나면 출구 옆 탁자에 들러 보세요. 동료 로사가 선원들이 쓰는 매듭법을 가르쳐 드립니다."
+   ]
+  ],
+  "qs": [
+   {
+    "t": "detail",
+    "q": "What does the speaker say about the sails?",
+    "qko": "화자는 돛에 대해 무엇이라고 말하는가?",
+    "c": [
+     "They were made recently.",
+     "They are over a hundred years old.",
+     "They were donated by a tea company.",
+     "They are being cleaned this week."
+    ],
+    "cko": [
+     "최근에 만들었다.",
+     "100년이 넘었다.",
+     "차 회사가 기증했다.",
+     "이번 주에 세척 중이다."
+    ],
+    "why": "갑판의 다른 것과 달리 돛은 지난해 자원봉사자들이 만든 것이라고 했습니다.",
+    "x": [
+     "1889년에 만든 것은 배입니다.",
+     "차는 이 배가 나르던 화물입니다.",
+     "이번 주에 작업하는 곳은 화물칸입니다."
+    ],
+    "ev": [
+     [
+      0,
+      2
+     ]
+    ],
+    "pp": [
+     "sewed those last year",
+     "made recently"
+    ]
+   },
+   {
+    "t": "reason",
+    "q": "Why are the listeners unable to visit the cargo area?",
+    "qko": "청자들은 왜 화물칸에 들어갈 수 없는가?",
+    "c": [
+     "Maintenance work is being done.",
+     "The steps to it are too steep.",
+     "It is used by volunteers.",
+     "There is not enough time."
+    ],
+    "cko": [
+     "보수 작업을 하고 있다.",
+     "내려가는 계단이 너무 가파르다.",
+     "자원봉사자들이 쓰고 있다.",
+     "시간이 부족하다."
+    ],
+    "why": "바닥 판자를 수리하느라 이번 주에는 막아 두었다고 했습니다.",
+    "x": [
+     "가파른 계단은 난간을 잡고 지나갈 곳이며 출입을 막는 이유가 아닙니다.",
+     "자원봉사자는 돛을 만든 사람들입니다.",
+     "45분은 전체 견학 시간일 뿐입니다."
+    ],
+    "ev": [
+     [
+      0,
+      5
+     ]
+    ],
+    "pp": [
+     "repair some of the floorboards",
+     "maintenance work"
+    ]
+   },
+   {
+    "t": "detail",
+    "q": "What can the listeners do after the tour?",
+    "qko": "청자들은 견학 뒤에 무엇을 할 수 있는가?",
+    "c": [
+     "Learn a skill",
+     "Sample some tea",
+     "Meet a ship's captain",
+     "Have a picture taken"
+    ],
+    "cko": [
+     "기술을 배운다",
+     "차를 시음한다",
+     "선장을 만난다",
+     "사진을 찍는다"
+    ],
+    "why": "출구 옆에서 로사가 매듭 묶는 법을 가르쳐 준다고 했습니다.",
+    "x": [
+     "차는 옛날에 실어 나르던 물건으로만 나옵니다.",
+     "선장실을 볼 뿐 선장을 만나지는 않습니다.",
+     "사진 촬영은 언급되지 않았습니다."
+    ],
+    "ev": [
+     [
+      0,
+      6
+     ]
+    ],
+    "pp": [
+     "teach you to tie a few sailors' knots",
+     "Learn a skill"
+    ]
+   }
+  ],
+  "w": [
+   "aboard=승선한, 배에",
+   "off limits=출입 금지인",
+   "knot=매듭"
+  ]
+ },
+ {
+  "id": "p4-37",
+  "kind": "news",
+  "lv": 4,
+  "title": "공공 자전거의 성공",
+  "sp": {
+   "N": "w4"
+  },
+  "s": [
+   [
+    "N",
+    "This is Olivia Marchetti with your local business report.",
+    "지역 경제 소식의 올리비아 마르케티입니다."
+   ],
+   [
+    "N",
+    "Two years ago, the town of Kelsey Falls put three hundred yellow bicycles on its streets for anyone to rent by the hour.",
+    "2년 전 켈시폴스 마을은 누구나 시간제로 빌릴 수 있는 노란 자전거 300대를 거리에 내놓았습니다."
+   ],
+   [
+    "N",
+    "Critics said nobody would ride in a town with so many hills. Well, by eight fifteen this morning, the rental station at city hall was empty.",
+    "비판하는 사람들은 언덕이 이렇게 많은 마을에서 누가 타겠느냐고 했습니다. 그런데 오늘 아침 8시 15분, 시청 앞 대여소는 텅 비어 있었습니다."
+   ],
+   [
+    "N",
+    "Officials say the secret was switching to electric models last spring, since they make the climbs much easier.",
+    "관계자들은 지난봄 전기 자전거로 바꾼 것이 비결이라고 말합니다. 오르막이 훨씬 쉬워졌기 때문입니다."
+   ],
+   [
+    "N",
+    "Local shops are benefiting, too. Several along River Street say they've had more customers since a station opened nearby.",
+    "동네 가게도 덕을 보고 있습니다. 리버가의 여러 가게는 근처에 대여소가 생긴 뒤 손님이 늘었다고 합니다."
+   ],
+   [
+    "N",
+    "The town now wants to add another hundred bicycles, and it's looking for a company to help pay for them.",
+    "마을은 이제 100대를 더 늘리려 하며 비용을 보탤 기업을 찾고 있습니다."
+   ],
+   [
+    "N",
+    "Interested businesses have until the end of November to apply.",
+    "관심 있는 기업은 11월 말까지 신청하면 됩니다."
+   ]
+  ],
+  "qs": [
+   {
+    "t": "intent",
+    "q": "What does the speaker imply when she says, \"the rental station at city hall was empty\"?",
+    "qko": "화자가 \"시청 앞 대여소는 텅 비어 있었습니다\"라고 말한 의도는 무엇인가?",
+    "c": [
+     "A service is popular.",
+     "Some critics were right.",
+     "Some bicycles were stolen.",
+     "A station has been closed."
+    ],
+    "cko": [
+     "서비스가 인기 있다.",
+     "비판이 옳았다.",
+     "자전거를 도난당했다.",
+     "대여소가 문을 닫았다."
+    ],
+    "why": "아무도 안 탈 거라던 예상을 Well로 받아 뒤집는 말입니다. 아침 일찍 자전거가 모두 대여되었다는 뜻이고, 이어서 성공 비결을 설명합니다.",
+    "x": [
+     "바로 뒤에 성공 비결이 나오므로 비판이 빗나갔다는 뜻입니다.",
+     "도난은 언급되지 않았고 대여가 늘었다는 흐름입니다.",
+     "비었다는 것은 남은 자전거가 없다는 말입니다."
+    ],
+    "ev": [
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      3
+     ]
+    ]
+   },
+   {
+    "t": "detail",
+    "q": "What change was made last spring?",
+    "qko": "지난봄에 무엇이 바뀌었는가?",
+    "c": [
+     "The bicycles were upgraded.",
+     "Rental prices were reduced.",
+     "Several shops were opened.",
+     "Some roads were widened."
+    ],
+    "cko": [
+     "자전거를 더 좋은 것으로 바꿨다.",
+     "대여 요금을 내렸다.",
+     "가게가 여러 곳 생겼다.",
+     "도로를 넓혔다."
+    ],
+    "why": "전기 자전거로 바꾸어 오르막이 쉬워졌다고 했습니다.",
+    "x": [
+     "요금은 시간제라고만 했습니다.",
+     "가게는 원래 있었고 손님이 늘었습니다.",
+     "도로 공사 이야기는 없습니다."
+    ],
+    "ev": [
+     [
+      0,
+      3
+     ]
+    ],
+    "pp": [
+     "switching to electric models",
+     "were upgraded"
+    ]
+   },
+   {
+    "t": "detail",
+    "q": "What can businesses do until the end of November?",
+    "qko": "기업은 11월 말까지 무엇을 할 수 있는가?",
+    "c": [
+     "Apply to provide funding",
+     "Rent bicycles at a discount",
+     "Request a new rental station",
+     "Vote on a town project"
+    ],
+    "cko": [
+     "자금 지원을 신청한다",
+     "할인된 값에 자전거를 빌린다",
+     "새 대여소를 요청한다",
+     "마을 사업에 투표한다"
+    ],
+    "why": "추가할 자전거의 비용을 보탤 기업을 찾고 있고 11월 말까지 신청을 받습니다.",
+    "x": [
+     "기업 할인은 언급되지 않았습니다.",
+     "늘리려는 것은 자전거이고 대여소 요청은 받지 않습니다.",
+     "투표 이야기는 나오지 않습니다."
+    ],
+    "ev": [
+     [
+      0,
+      5
+     ],
+     [
+      0,
+      6
+     ]
+    ],
+    "pp": [
+     "help pay for them",
+     "provide funding"
+    ]
+   }
+  ],
+  "w": [
+   "critic=비판하는 사람",
+   "switch to=~로 바꾸다",
+   "benefit=이익을 얻다"
+  ]
+ },
+ {
+  "id": "p4-38",
+  "kind": "talk",
+  "lv": 3,
+  "title": "요리 학교 특강 연사 소개",
+  "sp": {
+   "N": "m1"
+  },
+  "s": [
+   [
+    "N",
+    "Good evening, and thank you for coming to the Culinary Institute's spring lecture.",
+    "안녕하세요. 요리 학교 봄 특강에 와 주셔서 감사합니다."
+   ],
+   [
+    "N",
+    "Our guest tonight, Amara Diallo, didn't plan to be a baker. She spent twelve years as a chemist at a perfume company.",
+    "오늘 모신 아마라 디알로 씨는 원래 제빵사가 될 생각이 없었습니다. 향수 회사에서 12년간 화학자로 일했죠."
+   ],
+   [
+    "N",
+    "Then she started making bread at home, and she noticed that the two jobs had a lot in common.",
+    "그러다 집에서 빵을 만들기 시작했고, 두 일이 비슷한 점이 많다는 것을 알게 됐습니다."
+   ],
+   [
+    "N",
+    "Today she owns three bakeries, and her book about the science of flavor has been translated into nine languages.",
+    "지금은 빵집 세 곳을 운영하고, 맛의 과학에 관한 책은 9개 언어로 번역되었습니다."
+   ],
+   [
+    "N",
+    "This evening she'll show us how smell affects what we taste. You'll find a small sealed cup under your seat, but please don't open it until she tells you to.",
+    "오늘 저녁에는 냄새가 맛에 어떤 영향을 주는지 보여 주실 겁니다. 좌석 아래에 밀봉된 작은 컵이 있는데, 말씀하실 때까지 열지 말아 주세요."
+   ],
+   [
+    "N",
+    "Afterward, she'll be in the lobby to sign books and chat. Now, let's give her a warm welcome.",
+    "강연이 끝나면 로비에서 책에 사인도 하고 이야기도 나누실 겁니다. 이제 따뜻한 박수로 맞아 주세요."
+   ]
+  ],
+  "qs": [
+   {
+    "t": "detail",
+    "q": "What was Ms. Diallo's previous job?",
+    "qko": "디알로 씨의 이전 직업은 무엇이었는가?",
+    "c": [
+     "Scientist",
+     "Translator",
+     "Restaurant critic",
+     "Cooking instructor"
+    ],
+    "cko": [
+     "과학자",
+     "번역가",
+     "음식 평론가",
+     "요리 강사"
+    ],
+    "why": "향수 회사에서 12년 동안 화학자로 일했다고 했습니다.",
+    "x": [
+     "번역된 것은 디알로 씨의 책입니다.",
+     "평론 활동은 언급되지 않았습니다.",
+     "요리 학교에는 오늘 초청 연사로 왔습니다."
+    ],
+    "ev": [
+     [
+      0,
+      1
+     ]
+    ],
+    "pp": [
+     "a chemist",
+     "Scientist"
+    ]
+   },
+   {
+    "t": "request",
+    "q": "What are the listeners asked to do with a cup?",
+    "qko": "청자들은 컵을 어떻게 하도록 요청받는가?",
+    "c": [
+     "Wait for instructions before opening it",
+     "Fill it with water from the lobby",
+     "Pass it to the person beside them",
+     "Return it after the lecture"
+    ],
+    "cko": [
+     "지시가 있을 때까지 열지 않는다",
+     "로비에서 물을 담는다",
+     "옆 사람에게 건넨다",
+     "강연 뒤에 돌려준다"
+    ],
+    "why": "연사가 말할 때까지 열지 말아 달라고 했습니다.",
+    "x": [
+     "컵은 이미 밀봉되어 있고, 로비는 강연 뒤에 연사를 만날 곳입니다.",
+     "컵은 좌석마다 하나씩 놓여 있습니다.",
+     "반납하라는 말은 없습니다."
+    ],
+    "ev": [
+     [
+      0,
+      4
+     ]
+    ],
+    "pp": [
+     "don't open it until she tells you to",
+     "Wait for instructions"
+    ]
+   },
+   {
+    "t": "detail",
+    "q": "What will happen in the lobby after the lecture?",
+    "qko": "강연 뒤 로비에서 무슨 일이 있을 것인가?",
+    "c": [
+     "The guest will meet audience members.",
+     "Fresh bread will be served.",
+     "A baking contest will be held.",
+     "Perfume will be on sale."
+    ],
+    "cko": [
+     "연사가 청중을 만난다.",
+     "갓 구운 빵을 나눠 준다.",
+     "제빵 대회가 열린다.",
+     "향수를 판매한다."
+    ],
+    "why": "책에 사인하고 이야기도 나눈다고 했습니다.",
+    "x": [
+     "빵집을 운영하지만 빵을 준다는 말은 없습니다.",
+     "대회는 언급되지 않았습니다.",
+     "향수는 전에 다니던 회사의 제품입니다."
+    ],
+    "ev": [
+     [
+      0,
+      5
+     ]
+    ],
+    "pp": [
+     "sign books and chat",
+     "meet audience members"
+    ]
+   }
+  ],
+  "w": [
+   "have in common=공통점이 있다",
+   "sealed=밀봉된",
+   "affect=영향을 주다"
+  ]
+ },
+ {
+  "id": "p4-39",
+  "kind": "chart",
+  "lv": 3,
+  "title": "전시장 위치 변경 안내",
+  "sp": {
+   "N": "w2"
+  },
+  "graphic": {
+   "title": "Interior Design Expo: Hall Guide",
+   "cols": [
+    "Hall",
+    "Exhibits"
+   ],
+   "rows": [
+    [
+     "Hall A",
+     "Office Furniture"
+    ],
+    [
+     "Hall B",
+     "Lighting"
+    ],
+    [
+     "Hall C",
+     "Kitchen Equipment"
+    ],
+    [
+     "Hall D",
+     "Flooring"
+    ]
+   ]
+  },
+  "s": [
+   [
+    "N",
+    "Good morning, and welcome to day two of the Interior Design Expo. I have a few changes to announce.",
+    "안녕하세요. 인테리어 디자인 박람회 둘째 날에 오신 것을 환영합니다. 변경 사항을 몇 가지 알려 드립니다."
+   ],
+   [
+    "N",
+    "A pipe burst in one of our halls overnight, so the companies displaying lamps and ceiling lights have had to move.",
+    "밤사이 전시장 한 곳에서 배관이 터져, 램프와 천장 조명을 전시하는 업체들이 자리를 옮겼습니다."
+   ],
+   [
+    "N",
+    "For the rest of the day, you'll find them sharing a space with the flooring companies.",
+    "오늘 하루 동안 바닥재 업체들과 같은 전시장을 씁니다."
+   ],
+   [
+    "N",
+    "The guide in your program was printed before this happened, so please keep that in mind.",
+    "안내 책자의 전시장 안내는 그 전에 인쇄된 것이니 참고해 주시기 바랍니다."
+   ],
+   [
+    "N",
+    "Also, the designer Kofi Mensah will give his talk at two o'clock rather than one, because his flight got in late.",
+    "또한 디자이너 코피 멘사의 강연은 비행기가 늦게 도착해 1시가 아니라 2시에 시작합니다."
+   ],
+   [
+    "N",
+    "Space for that is limited, so if you'd like to go, pick up a free ticket at the registration desk.",
+    "자리가 한정되어 있으니 들으실 분은 등록 데스크에서 무료 입장권을 받아 가세요."
+   ],
+   [
+    "N",
+    "Finally, fill out a visitor survey before you leave, and we'll give you a canvas bag. Have a great day!",
+    "끝으로 나가시기 전에 방문객 설문을 작성하시면 천 가방을 드립니다. 즐거운 하루 보내세요!"
+   ]
+  ],
+  "qs": [
+   {
+    "t": "reason",
+    "q": "Why did some companies have to move?",
+    "qko": "일부 업체는 왜 자리를 옮겨야 했는가?",
+    "c": [
+     "There was a plumbing problem.",
+     "Their displays were too large.",
+     "Their equipment arrived late.",
+     "A hall had no electricity."
+    ],
+    "cko": [
+     "배관에 문제가 있었다.",
+     "전시물이 너무 컸다.",
+     "장비가 늦게 도착했다.",
+     "전시장에 전기가 끊겼다."
+    ],
+    "why": "밤사이 전시장 한 곳의 배관이 터졌다고 했습니다.",
+    "x": [
+     "전시물 크기는 언급되지 않았습니다.",
+     "늦게 도착한 것은 멘사 씨의 비행기입니다.",
+     "조명 업체가 옮겼지만 원인은 전기가 아니라 배관입니다."
+    ],
+    "ev": [
+     [
+      0,
+      1
+     ]
+    ],
+    "pp": [
+     "A pipe burst",
+     "a plumbing problem"
+    ]
+   },
+   {
+    "t": "graphic",
+    "q": "Look at the graphic. Where can visitors see lighting products today?",
+    "qko": "시각 자료를 보시오. 방문객은 오늘 어디에서 조명 제품을 볼 수 있는가?",
+    "c": [
+     "In Hall D",
+     "In Hall B",
+     "In Hall A",
+     "In Hall C"
+    ],
+    "cko": [
+     "D 전시장",
+     "B 전시장",
+     "A 전시장",
+     "C 전시장"
+    ],
+    "why": "조명 업체들이 바닥재(flooring) 업체들과 같은 곳을 쓴다고 했고, 표에서 Flooring은 D 전시장입니다.",
+    "x": [
+     "표에 적힌 원래 자리이며 배관이 터져 비운 곳입니다.",
+     "사무용 가구 전시장이고 조명 업체가 옮겨 간 곳이 아닙니다.",
+     "주방 설비 전시장이고 안내에 나오지 않습니다."
+    ],
+    "ev": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ]
+    ]
+   },
+   {
+    "t": "detail",
+    "q": "What must visitors do to attend Mr. Mensah's talk?",
+    "qko": "멘사 씨의 강연에 참석하려면 방문객은 무엇을 해야 하는가?",
+    "c": [
+     "Obtain a pass",
+     "Complete a survey",
+     "Pay an extra fee",
+     "Sign up on a Web site"
+    ],
+    "cko": [
+     "입장권을 받는다",
+     "설문을 작성한다",
+     "추가 요금을 낸다",
+     "웹사이트에서 신청한다"
+    ],
+    "why": "자리가 한정되어 있어 등록 데스크에서 무료 입장권을 받아야 합니다.",
+    "x": [
+     "설문은 천 가방을 받는 조건입니다.",
+     "입장권은 무료입니다.",
+     "온라인 신청은 언급되지 않았습니다."
+    ],
+    "ev": [
+     [
+      0,
+      5
+     ]
+    ],
+    "pp": [
+     "pick up a free ticket",
+     "Obtain a pass"
+    ]
+   }
+  ],
+  "w": [
+   "burst=터지다",
+   "flooring=바닥재",
+   "keep in mind=유념하다"
+  ]
+ },
+ {
+  "id": "p4-40",
+  "kind": "chart",
+  "lv": 4,
+  "title": "직원 주방 공사 순서 변경",
+  "sp": {
+   "N": "m4"
+  },
+  "graphic": {
+   "title": "Staff Kitchen Renovation",
+   "cols": [
+    "Week of",
+    "Work"
+   ],
+   "rows": [
+    [
+     "March 3",
+     "Removal of old fixtures"
+    ],
+    [
+     "March 10",
+     "Plumbing and wiring"
+    ],
+    [
+     "March 17",
+     "Wall tiling"
+    ],
+    [
+     "March 24",
+     "Cabinet installation"
+    ]
+   ]
+  },
+  "s": [
+   [
+    "N",
+    "Hello, Ms. Lindqvist. This is Rashid from Cooper Street Builders, calling about your staff kitchen.",
+    "안녕하세요, 린드크비스트 씨. 쿠퍼 스트리트 건설의 라시드입니다. 직원 주방 건으로 전화드렸어요."
+   ],
+   [
+    "N",
+    "First, the good news. The city gave us the building permit yesterday, so we can start on March third as planned.",
+    "먼저 좋은 소식입니다. 어제 시에서 건축 허가가 나와서 예정대로 3월 3일에 시작할 수 있습니다."
+   ],
+   [
+    "N",
+    "I do have to make one change, though. The tiles you picked are coming from Italy, and they've been held up at the port.",
+    "그런데 한 가지 바꿀 것이 있어요. 고르신 타일이 이탈리아에서 오는데 항구에 묶여 있습니다."
+   ],
+   [
+    "N",
+    "So rather than stop work, we'd like to switch the last two jobs around. The finishing date stays the same.",
+    "그래서 공사를 멈추는 대신 마지막 두 작업의 순서를 바꾸려고 합니다. 끝나는 날짜는 그대로예요."
+   ],
+   [
+    "N",
+    "During the second week, we'll have to shut off the water for a couple of days, but I'll let you know exactly when.",
+    "둘째 주에는 이틀쯤 물을 끊어야 하는데 정확한 날짜는 알려 드릴게요."
+   ],
+   [
+    "N",
+    "Could you have someone empty the cupboards before we arrive? My crew will start at seven in the morning. Thanks, and call me with any questions.",
+    "저희가 도착하기 전에 찬장을 비워 주시겠어요? 저희 팀은 아침 7시에 시작합니다. 감사합니다. 궁금한 점은 전화 주세요."
+   ]
+  ],
+  "qs": [
+   {
+    "t": "detail",
+    "q": "What happened yesterday?",
+    "qko": "어제 무슨 일이 있었는가?",
+    "c": [
+     "A project received official approval.",
+     "Some tiles were delivered.",
+     "A water pipe was repaired.",
+     "Some cupboards were removed."
+    ],
+    "cko": [
+     "공사가 공식 승인을 받았다.",
+     "타일이 배달되었다.",
+     "수도관을 수리했다.",
+     "찬장을 떼어 냈다."
+    ],
+    "why": "시에서 건축 허가가 나왔다고 했습니다.",
+    "x": [
+     "타일은 항구에 묶여 있습니다.",
+     "물은 둘째 주에 이틀쯤 끊을 예정입니다.",
+     "공사는 3월 3일에 시작하고, 그 전에 찬장을 비워야 합니다."
+    ],
+    "ev": [
+     [
+      0,
+      1
+     ]
+    ],
+    "pp": [
+     "gave us the building permit",
+     "A project was approved"
+    ]
+   },
+   {
+    "t": "graphic",
+    "q": "Look at the graphic. What work will be done during the week of March 17?",
+    "qko": "시각 자료를 보시오. 3월 17일 주에는 어떤 작업을 할 것인가?",
+    "c": [
+     "Cabinet installation",
+     "Wall tiling",
+     "Plumbing and wiring",
+     "Removal of old fixtures"
+    ],
+    "cko": [
+     "수납장 설치",
+     "벽 타일 작업",
+     "배관과 배선",
+     "기존 설비 철거"
+    ],
+    "why": "마지막 두 작업의 순서를 바꾼다고 했습니다. 표에서 17일 주의 타일과 24일 주의 수납장이 서로 자리를 바꿉니다.",
+    "x": [
+     "표에는 17일 주로 적혀 있지만 타일이 늦어져 24일 주로 밀립니다.",
+     "둘째 주인 10일 주의 작업이고 바뀌지 않습니다.",
+     "예정대로 3월 3일 주에 합니다."
+    ],
+    "ev": [
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      3
+     ]
+    ]
+   },
+   {
+    "t": "request",
+    "q": "What does the speaker ask the listener to do?",
+    "qko": "화자는 청자에게 무엇을 해 달라고 하는가?",
+    "c": [
+     "Have some storage areas cleared out",
+     "Turn off the water supply",
+     "Choose some different tiles",
+     "Send a list of questions"
+    ],
+    "cko": [
+     "수납공간을 비워 둔다",
+     "수도를 잠근다",
+     "다른 타일을 고른다",
+     "질문 목록을 보낸다"
+    ],
+    "why": "공사팀이 오기 전에 누군가에게 찬장을 비우게 해 달라고 했습니다.",
+    "x": [
+     "물은 공사팀이 끊습니다.",
+     "타일을 바꾸지 않고 작업 순서만 바꿉니다.",
+     "궁금한 점이 있으면 전화하라고만 했습니다."
+    ],
+    "ev": [
+     [
+      0,
+      5
+     ]
+    ],
+    "pp": [
+     "empty the cupboards",
+     "cleared out"
+    ]
+   }
+  ],
+  "w": [
+   "permit=허가(증)",
+   "hold up=지연시키다",
+   "fixture=(붙박이) 설비"
+  ]
+ },
+ {
+  "id": "p4-41",
+  "kind": "airport",
+  "lv": 3,
+  "title": "기내 수하물 자원자 모집",
+  "sp": {
+   "N": "w1"
+  },
+  "s": [
+   [
+    "N",
+    "Attention, passengers on Flight four eighteen to Vancouver.",
+    "밴쿠버행 418편 승객 여러분께 안내 말씀 드립니다."
+   ],
+   [
+    "N",
+    "We're on time this evening, but every seat is taken, and the overhead bins won't hold everyone's bags.",
+    "오늘 저녁 정시에 출발하지만 좌석이 모두 찼고, 머리 위 짐칸에 모든 분의 가방이 들어가지 않습니다."
+   ],
+   [
+    "N",
+    "We're looking for fifteen volunteers to check their carry-on bags here at the gate. It's free of charge, and you can collect your bag at baggage claim in Vancouver.",
+    "이곳 탑승구에서 기내용 가방을 부쳐 주실 분 열다섯 분을 찾습니다. 무료이며 가방은 밴쿠버 수하물 찾는 곳에서 받으시면 됩니다."
+   ],
+   [
+    "N",
+    "To thank you, we'll let you get on the plane right after families with small children.",
+    "감사의 뜻으로 어린 자녀를 동반한 가족 바로 다음에 탑승하실 수 있게 해 드립니다."
+   ],
+   [
+    "N",
+    "Please take out any medicine, keys, or electronics before you hand over your bag.",
+    "가방을 맡기시기 전에 약, 열쇠, 전자 기기는 꺼내 주세요."
+   ],
+   [
+    "N",
+    "If you're interested, come to the counter now. We'll start boarding in about twenty minutes.",
+    "원하시는 분은 지금 카운터로 와 주세요. 약 20분 뒤에 탑승을 시작하겠습니다."
+   ]
+  ],
+  "qs": [
+   {
+    "t": "detail",
+    "q": "What problem does the speaker mention?",
+    "qko": "화자는 어떤 문제를 말하는가?",
+    "c": [
+     "Storage space is limited.",
+     "A flight has been delayed.",
+     "Some luggage is missing.",
+     "Some seats are broken."
+    ],
+    "cko": [
+     "짐을 넣을 공간이 부족하다.",
+     "비행기가 지연되었다.",
+     "짐이 없어졌다.",
+     "좌석이 고장 났다."
+    ],
+    "why": "머리 위 짐칸에 모두의 가방이 들어가지 않는다고 했습니다.",
+    "x": [
+     "정시에 출발한다고 했습니다.",
+     "가방은 지금 부칠 것이며 잃어버린 것이 아닙니다.",
+     "좌석은 모두 찼을 뿐입니다."
+    ],
+    "ev": [
+     [
+      0,
+      1
+     ]
+    ],
+    "pp": [
+     "the overhead bins won't hold everyone's bags",
+     "Storage space is limited"
+    ]
+   },
+   {
+    "t": "detail",
+    "q": "What will volunteers receive?",
+    "qko": "자원한 사람은 무엇을 받는가?",
+    "c": [
+     "Early boarding",
+     "A seat upgrade",
+     "A meal voucher",
+     "A partial refund"
+    ],
+    "cko": [
+     "우선 탑승",
+     "좌석 승급",
+     "식사권",
+     "일부 환불"
+    ],
+    "why": "어린 자녀를 동반한 가족 바로 다음에 태워 준다고 했습니다.",
+    "x": [
+     "좌석이 다 찼고 승급 이야기는 없습니다.",
+     "식사는 언급되지 않았습니다.",
+     "무료라는 것은 가방을 부치는 비용입니다."
+    ],
+    "ev": [
+     [
+      0,
+      3
+     ]
+    ],
+    "pp": [
+     "get on the plane right after families",
+     "Early boarding"
+    ]
+   },
+   {
+    "t": "request",
+    "q": "What are volunteers asked to do?",
+    "qko": "자원한 사람은 무엇을 하도록 요청받는가?",
+    "c": [
+     "Remove certain items from their bags",
+     "Weigh their bags at a counter",
+     "Wait until families have landed",
+     "Buy tags for their luggage"
+    ],
+    "cko": [
+     "가방에서 특정 물건을 꺼낸다",
+     "카운터에서 가방 무게를 잰다",
+     "가족들이 내릴 때까지 기다린다",
+     "짐에 달 꼬리표를 산다"
+    ],
+    "why": "약, 열쇠, 전자 기기를 꺼낸 뒤 맡기라고 했습니다.",
+    "x": [
+     "카운터로 오라고 했지만 무게 이야기는 없습니다.",
+     "가족은 탑승 순서를 설명할 때 나옵니다.",
+     "비용이 들지 않는다고 했습니다."
+    ],
+    "ev": [
+     [
+      0,
+      4
+     ]
+    ],
+    "pp": [
+     "take out any medicine, keys, or electronics",
+     "Remove certain items"
+    ]
+   }
+  ],
+  "w": [
+   "overhead bin=머리 위 짐칸",
+   "check=(짐을) 부치다",
+   "hand over=건네다"
+  ]
+ },
+ {
+  "id": "p4-42",
+  "kind": "meeting",
+  "lv": 4,
+  "title": "차 포장재와 습기 문제",
+  "sp": {
+   "N": "m2"
+  },
+  "s": [
+   [
+    "N",
+    "Let's turn to the new tea boxes. As you know, we replaced the plastic wrapping with paper in April.",
+    "새 차 상자 이야기로 넘어가죠. 아시다시피 4월에 비닐 포장을 종이로 바꿨습니다."
+   ],
+   [
+    "N",
+    "Customers like the look. However, three stores in rainy areas have sent boxes back because the tea inside had gone damp.",
+    "고객들은 모양을 마음에 들어 합니다. 그런데 비가 많은 지역의 매장 세 곳에서 안에 든 차가 눅눅해졌다며 상자를 돌려보냈어요."
+   ],
+   [
+    "N",
+    "I don't want to go back to plastic. Instead, our supplier's suggested covering the paper with a thin coating made from seaweed.",
+    "비닐로 돌아가고 싶지는 않습니다. 대신 납품업체에서 해초로 만든 얇은 막을 종이에 입히자고 제안했어요."
+   ],
+   [
+    "N",
+    "Two hundred coated boxes are arriving tomorrow. Ingrid's team will keep them in a humid room for three weeks and see how they hold up.",
+    "막을 입힌 상자 200개가 내일 도착합니다. 잉그리드 팀이 습한 방에 3주간 두고 얼마나 버티는지 볼 겁니다."
+   ],
+   [
+    "N",
+    "If it works, we'll switch in the autumn.",
+    "효과가 있으면 가을에 바꾸겠습니다."
+   ],
+   [
+    "N",
+    "In the meantime, I'd like the sales team to phone every store that carries our tea and remind them to keep it somewhere dry.",
+    "그동안 영업팀은 우리 차를 파는 모든 매장에 전화해서 건조한 곳에 보관하라고 다시 알려 주세요."
+   ]
+  ],
+  "qs": [
+   {
+    "t": "detail",
+    "q": "What problem does the speaker describe?",
+    "qko": "화자는 어떤 문제를 설명하는가?",
+    "c": [
+     "Some products were affected by moisture.",
+     "Customers dislike a design.",
+     "A supplier has raised its prices.",
+     "Some boxes were sent to the wrong stores."
+    ],
+    "cko": [
+     "제품이 습기의 영향을 받았다.",
+     "고객이 디자인을 싫어한다.",
+     "납품업체가 가격을 올렸다.",
+     "상자가 엉뚱한 매장으로 갔다."
+    ],
+    "why": "비가 많은 지역에서 차가 눅눅해져 반품되었다고 했습니다.",
+    "x": [
+     "고객들은 새 포장의 모양을 좋아합니다.",
+     "납품업체는 해결책을 제안했습니다.",
+     "매장이 돌려보낸 이유는 배송이 아니라 상태입니다."
+    ],
+    "ev": [
+     [
+      0,
+      1
+     ]
+    ],
+    "pp": [
+     "had gone damp",
+     "affected by moisture"
+    ]
+   },
+   {
+    "t": "detail",
+    "q": "What will Ingrid's team do?",
+    "qko": "잉그리드의 팀은 무엇을 할 것인가?",
+    "c": [
+     "Test some packaging",
+     "Redesign a label",
+     "Visit a supplier",
+     "Repair a storage room"
+    ],
+    "cko": [
+     "포장재를 시험한다",
+     "라벨을 다시 디자인한다",
+     "납품업체를 방문한다",
+     "보관실을 수리한다"
+    ],
+    "why": "막을 입힌 상자를 습한 방에 3주간 두고 버티는지 확인합니다.",
+    "x": [
+     "라벨은 언급되지 않았습니다.",
+     "상자가 내일 회사로 도착합니다.",
+     "습한 방은 시험하려고 일부러 쓰는 곳입니다."
+    ],
+    "ev": [
+     [
+      0,
+      3
+     ]
+    ],
+    "pp": [
+     "see how they hold up",
+     "Test"
+    ]
+   },
+   {
+    "t": "request",
+    "q": "What does the speaker ask the sales team to do?",
+    "qko": "화자는 영업팀에 무엇을 해 달라고 하는가?",
+    "c": [
+     "Contact some retailers",
+     "Offer customers a discount",
+     "Collect some returned boxes",
+     "Find stores in drier areas"
+    ],
+    "cko": [
+     "소매점에 연락한다",
+     "고객에게 할인을 해 준다",
+     "반품된 상자를 수거한다",
+     "건조한 지역의 매장을 찾는다"
+    ],
+    "why": "차를 파는 모든 매장에 전화해 건조하게 보관하라고 알리라고 했습니다.",
+    "x": [
+     "할인 이야기는 없습니다.",
+     "상자는 매장이 이미 돌려보냈습니다.",
+     "매장을 바꾸는 것이 아니라 보관 장소를 건조하게 하라는 부탁입니다."
+    ],
+    "ev": [
+     [
+      0,
+      5
+     ]
+    ],
+    "pp": [
+     "phone every store",
+     "Contact some retailers"
+    ]
+   }
+  ],
+  "w": [
+   "damp=눅눅한",
+   "coating=(표면에 입힌) 막",
+   "hold up=견디다, 버티다"
+  ]
+ },
+ {
+  "id": "p4-43",
+  "kind": "ad",
+  "lv": 3,
+  "title": "상품 사진 촬영 강좌",
+  "sp": {
+   "N": "w3"
+  },
+  "s": [
+   [
+    "N",
+    "Do your products look better in real life than they do online?",
+    "여러분의 상품은 온라인보다 실물이 더 나은가요?"
+   ],
+   [
+    "N",
+    "Then sign up for Picture Perfect, a four-week evening course at the Marlow Arts Center.",
+    "그렇다면 말로 아트 센터의 4주짜리 저녁 강좌 '픽처 퍼펙트'에 등록하세요."
+   ],
+   [
+    "N",
+    "You won't need expensive equipment. Everything we teach can be done with the phone in your pocket and a sheet of white paper.",
+    "비싼 장비는 필요 없습니다. 주머니 속 휴대폰과 흰 종이 한 장이면 배우는 것을 모두 할 수 있습니다."
+   ],
+   [
+    "N",
+    "Each week, bring in something you sell, and our instructors will help you light it, photograph it, and edit the result.",
+    "매주 판매하는 물건을 하나 가져오시면 강사가 조명, 촬영, 보정을 도와드립니다."
+   ],
+   [
+    "N",
+    "Last year's students told us their Internet sales rose by an average of twenty percent.",
+    "작년 수강생들은 인터넷 매출이 평균 20퍼센트 늘었다고 했습니다."
+   ],
+   [
+    "N",
+    "Classes have no more than ten people, and the next course starts on September ninth.",
+    "한 반은 열 명 이하이며 다음 강좌는 9월 9일에 시작합니다."
+   ],
+   [
+    "N",
+    "Not sure it's for you? Come to our open house on September second, meet the instructors, and try a short lesson for free.",
+    "나에게 맞을지 모르시겠다고요? 9월 2일 공개 행사에 오셔서 강사도 만나고 짧은 수업도 무료로 들어 보세요."
+   ]
+  ],
+  "qs": [
+   {
+    "t": "who",
+    "q": "Who is the course most likely intended for?",
+    "qko": "강좌는 누구를 대상으로 하는 것 같은가?",
+    "c": [
+     "People who sell goods online",
+     "Experienced photographers",
+     "Phone repair technicians",
+     "Collectors of modern art"
+    ],
+    "cko": [
+     "온라인으로 물건을 파는 사람",
+     "경력 있는 사진사",
+     "휴대폰 수리 기사",
+     "현대 미술 수집가"
+    ],
+    "why": "상품이 온라인에서 덜 좋아 보이느냐고 묻고, 판매하는 물건을 가져오라고 합니다.",
+    "x": [
+     "휴대폰으로 하는 기초 강좌이고 장비가 필요 없습니다.",
+     "휴대폰은 촬영 도구로 쓰입니다.",
+     "아트 센터는 강좌가 열리는 장소일 뿐입니다."
+    ],
+    "ev": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      4
+     ]
+    ],
+    "pp": [
+     "Internet sales",
+     "sell goods online"
+    ]
+   },
+   {
+    "t": "detail",
+    "q": "What should participants bring each week?",
+    "qko": "참가자는 매주 무엇을 가져와야 하는가?",
+    "c": [
+     "An item to photograph",
+     "A professional camera",
+     "A printed photograph",
+     "A desk lamp"
+    ],
+    "cko": [
+     "촬영할 물건",
+     "전문가용 카메라",
+     "인화한 사진",
+     "탁상용 조명"
+    ],
+    "why": "판매하는 물건을 가져오면 촬영을 도와준다고 했습니다.",
+    "x": [
+     "비싼 장비는 필요 없고 휴대폰이면 된다고 했습니다.",
+     "사진은 수업에서 찍고 보정합니다.",
+     "조명은 강사가 도와준다고 했지 가져오라고 하지 않았습니다."
+    ],
+    "ev": [
+     [
+      0,
+      3
+     ]
+    ],
+    "pp": [
+     "something you sell",
+     "An item to photograph"
+    ]
+   },
+   {
+    "t": "detail",
+    "q": "What will happen on September 2?",
+    "qko": "9월 2일에 무슨 일이 있을 것인가?",
+    "c": [
+     "An introductory event",
+     "The first class of a course",
+     "An exhibition of student work",
+     "A sale on equipment"
+    ],
+    "cko": [
+     "소개 행사",
+     "강좌의 첫 수업",
+     "수강생 작품 전시회",
+     "장비 할인 판매"
+    ],
+    "why": "강사를 만나고 짧은 수업을 무료로 들어 보는 공개 행사입니다.",
+    "x": [
+     "강좌는 9월 9일에 시작합니다.",
+     "전시회는 언급되지 않았습니다.",
+     "장비를 판다는 말은 없습니다."
+    ],
+    "ev": [
+     [
+      0,
+      6
+     ]
+    ],
+    "pp": [
+     "open house",
+     "An introductory event"
+    ]
+   }
+  ],
+  "w": [
+   "light=조명을 비추다",
+   "edit=편집하다, 보정하다",
+   "open house=공개 행사"
+  ]
+ },
+ {
+  "id": "p4-44",
+  "kind": "phone",
+  "lv": 4,
+  "title": "어린이 지도책 삽화 수정",
+  "sp": {
+   "N": "m3"
+  },
+  "s": [
+   [
+    "N",
+    "Hi, Sunita, it's Gregor at Lantern Books. I've just been looking at your drawings for the children's atlas.",
+    "안녕하세요, 수니타. 랜턴 북스의 그레고르예요. 방금 어린이 지도책에 들어갈 그림을 보고 있었어요."
+   ],
+   [
+    "N",
+    "They're wonderful. The whole office has been passing them around, and the whale is everyone's favorite.",
+    "정말 훌륭해요. 사무실 사람들이 다 돌려 봤는데 고래를 제일 좋아하네요."
+   ],
+   [
+    "N",
+    "There's just one thing. The page about deserts shows a polar bear.",
+    "그런데 한 가지만요. 사막을 다룬 쪽에 북극곰이 있어요."
+   ],
+   [
+    "N",
+    "I know you were working from our notes, and they went through a lot of versions, so that may well be our fault.",
+    "저희가 드린 메모를 보고 작업하셨을 텐데, 메모가 여러 번 바뀌었으니 저희 잘못일 수도 있어요."
+   ],
+   [
+    "N",
+    "The files don't go to the printer until the twenty-second, so there's still time.",
+    "파일은 22일에나 인쇄소로 가니까 아직 시간이 있어요."
+   ],
+   [
+    "N",
+    "And while I've got you, we're planning a second book, this time about rivers. I'd love for you to do the cover.",
+    "그리고 말 나온 김에, 두 번째 책을 기획하고 있는데 이번에는 강이 주제예요. 표지를 맡아 주시면 정말 좋겠어요."
+   ],
+   [
+    "N",
+    "I'm out tomorrow, but could you call me on Thursday so we can talk about the fee? Thanks!",
+    "내일은 자리에 없는데, 작업비 이야기를 하게 목요일에 전화 주시겠어요? 고마워요!"
+   ]
+  ],
+  "qs": [
+   {
+    "t": "who",
+    "q": "Who most likely is the listener?",
+    "qko": "청자는 누구일 것 같은가?",
+    "c": [
+     "An illustrator",
+     "A travel writer",
+     "A printer",
+     "A zoo employee"
+    ],
+    "cko": [
+     "삽화가",
+     "여행 작가",
+     "인쇄업자",
+     "동물원 직원"
+    ],
+    "why": "지도책에 들어갈 그림을 그렸고 다음 책의 표지도 부탁받았습니다.",
+    "x": [
+     "글이 아니라 그림을 맡았습니다.",
+     "인쇄소는 22일에 파일을 받을 곳입니다.",
+     "고래와 북극곰은 그림 속 동물입니다."
+    ],
+    "ev": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      5
+     ]
+    ],
+    "pp": [
+     "your drawings",
+     "illustrator"
+    ]
+   },
+   {
+    "t": "intent",
+    "q": "Why does the speaker say, \"The page about deserts shows a polar bear\"?",
+    "qko": "화자가 \"사막을 다룬 쪽에 북극곰이 있어요\"라고 말한 이유는 무엇인가?",
+    "c": [
+     "To point out a mistake",
+     "To praise a creative idea",
+     "To suggest a topic for a book",
+     "To explain the order of some pages"
+    ],
+    "cko": [
+     "실수를 지적하기 위해",
+     "창의적인 생각을 칭찬하기 위해",
+     "책 주제를 제안하기 위해",
+     "쪽 순서를 설명하기 위해"
+    ],
+    "why": "북극곰은 사막에 살지 않습니다. 바로 뒤에 저희 잘못일 수도 있다, 아직 시간이 있다고 하므로 고쳐 달라는 뜻입니다.",
+    "x": [
+     "칭찬은 앞에서 끝났고 There's just one thing으로 문제를 꺼냈습니다.",
+     "다음 책의 주제는 강입니다.",
+     "순서가 아니라 그림과 내용이 맞지 않는 점을 말합니다."
+    ],
+    "ev": [
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      4
+     ]
+    ]
+   },
+   {
+    "t": "reason",
+    "q": "Why does the speaker want the listener to call on Thursday?",
+    "qko": "화자는 왜 청자가 목요일에 전화하기를 바라는가?",
+    "c": [
+     "To discuss payment for a project",
+     "To confirm a printing date",
+     "To go over some notes",
+     "To arrange a trip to a river"
+    ],
+    "cko": [
+     "작업비를 의논하려고",
+     "인쇄 날짜를 확인하려고",
+     "메모를 함께 검토하려고",
+     "강으로 가는 여행을 준비하려고"
+    ],
+    "why": "새 책의 표지를 부탁하면서 작업비를 이야기하자고 했습니다.",
+    "x": [
+     "인쇄소에 보내는 날은 22일로 이미 말했습니다.",
+     "메모는 실수의 원인으로 언급했을 뿐입니다.",
+     "강은 다음 책의 주제입니다."
+    ],
+    "ev": [
+     [
+      0,
+      5
+     ],
+     [
+      0,
+      6
+     ]
+    ],
+    "pp": [
+     "talk about the fee",
+     "discuss payment"
+    ]
+   }
+  ],
+  "w": [
+   "atlas=지도책",
+   "may well=아마 ~일 것이다",
+   "while I've got you=말 나온 김에"
+  ]
+ },
+ {
+  "id": "p4-45",
+  "kind": "announce",
+  "lv": 3,
+  "title": "연극 시작 전 안내 방송",
+  "sp": {
+   "N": "w4"
+  },
+  "s": [
+   [
+    "N",
+    "Ladies and gentlemen, welcome to the Orpheus Theater. Tonight's performance will begin in five minutes.",
+    "신사 숙녀 여러분, 오르페우스 극장에 오신 것을 환영합니다. 오늘 공연은 5분 뒤에 시작합니다."
+   ],
+   [
+    "N",
+    "This evening, the part of the clockmaker will be played by Desmond Achebe. Victor Lindholm is unwell and sends his apologies.",
+    "오늘 저녁 시계공 역은 데즈먼드 아체베가 맡습니다. 빅터 린드홀름은 몸이 좋지 않아 죄송하다는 말씀을 전해 왔습니다."
+   ],
+   [
+    "N",
+    "The first act runs for seventy minutes. If you leave your seat during that time, you'll have to watch from the back until the intermission.",
+    "1막은 70분입니다. 그동안 자리를 뜨시면 휴식 시간까지 뒤쪽에서 보셔야 합니다."
+   ],
+   [
+    "N",
+    "Please switch off your phones completely. Even a silent screen can be distracting in a dark room.",
+    "휴대폰은 전원을 완전히 꺼 주세요. 소리가 없어도 어두운 곳에서는 화면이 방해될 수 있습니다."
+   ],
+   [
+    "N",
+    "Drinks for the intermission can be ordered now at the bar, so you won't have to stand in line later.",
+    "휴식 시간에 드실 음료는 지금 바에서 주문하실 수 있으니 나중에 줄을 서지 않으셔도 됩니다."
+   ],
+   [
+    "N",
+    "And do stay in your seats at the end. The director will come on stage to take your questions. Thank you, and enjoy the show.",
+    "그리고 공연이 끝난 뒤에도 자리에 남아 주세요. 연출가가 무대에 올라 질문을 받습니다. 감사합니다. 즐겁게 관람하세요."
+   ]
+  ],
+  "qs": [
+   {
+    "t": "detail",
+    "q": "What has changed about tonight's performance?",
+    "qko": "오늘 공연에서 무엇이 바뀌었는가?",
+    "c": [
+     "One of the actors",
+     "The starting time",
+     "The length of an act",
+     "The price of drinks"
+    ],
+    "cko": [
+     "배우 한 명",
+     "시작 시각",
+     "막의 길이",
+     "음료 가격"
+    ],
+    "why": "아픈 빅터 린드홀름 대신 데즈먼드 아체베가 시계공을 맡습니다.",
+    "x": [
+     "5분 뒤에 시작한다고만 했고 바뀌었다는 말은 없습니다.",
+     "1막이 70분이라는 안내일 뿐입니다.",
+     "음료는 미리 주문할 수 있다는 말만 나옵니다."
+    ],
+    "ev": [
+     [
+      0,
+      1
+     ]
+    ],
+    "pp": [
+     "will be played by Desmond Achebe",
+     "One of the actors"
+    ]
+   },
+   {
+    "t": "reason",
+    "q": "Why does the speaker suggest ordering drinks now?",
+    "qko": "화자는 왜 지금 음료를 주문하라고 제안하는가?",
+    "c": [
+     "To avoid a wait",
+     "To receive a discount",
+     "To enjoy them during the first act",
+     "To support the theater"
+    ],
+    "cko": [
+     "기다리지 않으려고",
+     "할인을 받으려고",
+     "1막 중에 마시려고",
+     "극장을 후원하려고"
+    ],
+    "why": "나중에 줄을 서지 않아도 된다고 이유를 말했습니다.",
+    "x": [
+     "할인은 언급되지 않았습니다.",
+     "휴식 시간에 마실 음료입니다.",
+     "후원 이야기는 없습니다."
+    ],
+    "ev": [
+     [
+      0,
+      4
+     ]
+    ],
+    "pp": [
+     "won't have to stand in line",
+     "avoid a wait"
+    ]
+   },
+   {
+    "t": "detail",
+    "q": "What will take place after the performance?",
+    "qko": "공연 뒤에 무엇이 있을 것인가?",
+    "c": [
+     "A question-and-answer session",
+     "A tour of the backstage area",
+     "A reception at the bar",
+     "An award presentation"
+    ],
+    "cko": [
+     "질의응답 시간",
+     "무대 뒤 견학",
+     "바에서 여는 환영회",
+     "시상식"
+    ],
+    "why": "연출가가 무대에 올라 질문을 받는다고 했습니다.",
+    "x": [
+     "관객은 자리에 남아 있고 연출가가 무대로 나옵니다.",
+     "바는 음료를 미리 주문하는 곳입니다.",
+     "상을 준다는 말은 없습니다."
+    ],
+    "ev": [
+     [
+      0,
+      5
+     ]
+    ],
+    "pp": [
+     "take your questions",
+     "question-and-answer"
+    ]
+   }
+  ],
+  "w": [
+   "part=배역",
+   "intermission=(공연) 휴식 시간",
+   "distracting=집중을 방해하는"
+  ]
+ },
+ {
+  "id": "p4-46",
+  "kind": "chart",
+  "lv": 4,
+  "title": "웹사이트 방문자 수와 영상",
+  "sp": {
+   "N": "m1"
+  },
+  "graphic": {
+   "title": "Web Site Visitors",
+   "cols": [
+    "Month",
+    "Visitors"
+   ],
+   "rows": [
+    [
+     "January",
+     "18,000"
+    ],
+    [
+     "February",
+     "17,500"
+    ],
+    [
+     "March",
+     "29,000"
+    ],
+    [
+     "April",
+     "22,000"
+    ]
+   ]
+  },
+  "s": [
+   [
+    "N",
+    "Thanks for joining, everyone. I'd like to show you how many people visited our Web site this year.",
+    "참석해 주셔서 감사합니다, 여러분. 올해 우리 웹사이트를 찾은 사람 수를 보여 드리겠습니다."
+   ],
+   [
+    "N",
+    "Find the month when the number jumped by more than ten thousand. That's when we posted our repair videos.",
+    "숫자가 만 명 넘게 뛰어오른 달을 찾아보세요. 우리가 수리 영상을 올린 때입니다."
+   ],
+   [
+    "N",
+    "People came to learn how to sharpen a spade or fix a leaking hose, and many of them ended up buying garden tools from us.",
+    "삽을 갈거나 물이 새는 호스를 고치는 법을 배우러 왔다가 우리 원예 도구를 사 간 사람이 많았습니다."
+   ],
+   [
+    "N",
+    "Since then, we haven't put up anything new, and you can see the result.",
+    "그 뒤로는 새로 올린 것이 없고, 그 결과는 보시는 대로입니다."
+   ],
+   [
+    "N",
+    "So we've hired a part-time video editor, and we'll be releasing one clip every week from June.",
+    "그래서 시간제 영상 편집자를 뽑았고, 6월부터 매주 한 편씩 공개할 예정입니다."
+   ],
+   [
+    "N",
+    "What I need from you is topics. Please ask the customers you talk to this week what they have trouble with, and send me a list by Friday.",
+    "여러분께 필요한 것은 주제입니다. 이번 주에 응대하는 고객에게 어떤 점이 어려운지 물어보고 금요일까지 목록을 보내 주세요."
+   ]
+  ],
+  "qs": [
+   {
+    "t": "detail",
+    "q": "What does the speaker's company sell?",
+    "qko": "화자의 회사는 무엇을 파는가?",
+    "c": [
+     "Gardening equipment",
+     "Video cameras",
+     "Kitchen knives",
+     "Plumbing services"
+    ],
+    "cko": [
+     "원예용품",
+     "비디오카메라",
+     "주방용 칼",
+     "배관 서비스"
+    ],
+    "why": "영상을 보러 온 사람들이 원예 도구를 사 갔다고 했습니다.",
+    "x": [
+     "영상은 홍보 수단입니다.",
+     "가는 법을 알려 준 것은 칼이 아니라 삽입니다.",
+     "물이 새는 호스를 고치는 법을 영상으로 알려 줄 뿐입니다."
+    ],
+    "ev": [
+     [
+      0,
+      2
+     ]
+    ],
+    "pp": [
+     "garden tools",
+     "Gardening equipment"
+    ]
+   },
+   {
+    "t": "graphic",
+    "q": "Look at the graphic. When did the company post its repair videos?",
+    "qko": "시각 자료를 보시오. 회사는 언제 수리 영상을 올렸는가?",
+    "c": [
+     "In March",
+     "In January",
+     "In February",
+     "In April"
+    ],
+    "cko": [
+     "3월",
+     "1월",
+     "2월",
+     "4월"
+    ],
+    "why": "만 명 넘게 늘어난 달에 올렸다고 했습니다. 17,500에서 29,000으로 11,500명 늘어난 달은 3월입니다.",
+    "x": [
+     "표의 첫 달이라 얼마나 늘었는지 알 수 없고, 2월과도 거의 같습니다.",
+     "1월보다 500명 줄었습니다.",
+     "3월보다 7,000명 줄었습니다."
+    ],
+    "ev": [
+     [
+      0,
+      1
+     ]
+    ]
+   },
+   {
+    "t": "request",
+    "q": "What are the listeners asked to do this week?",
+    "qko": "청자들은 이번 주에 무엇을 하도록 요청받는가?",
+    "c": [
+     "Gather ideas from customers",
+     "Interview video editors",
+     "Record a short clip",
+     "Test some garden tools"
+    ],
+    "cko": [
+     "고객에게서 아이디어를 모은다",
+     "영상 편집자를 면접한다",
+     "짧은 영상을 찍는다",
+     "원예 도구를 시험해 본다"
+    ],
+    "why": "고객이 어려워하는 점을 물어보고 금요일까지 목록을 보내 달라고 했습니다.",
+    "x": [
+     "편집자는 이미 뽑았습니다.",
+     "청자들에게 부탁한 것은 촬영이 아니라 주제입니다.",
+     "도구는 회사가 파는 상품으로만 나옵니다."
+    ],
+    "ev": [
+     [
+      0,
+      5
+     ]
+    ],
+    "pp": [
+     "ask the customers you talk to",
+     "Gather ideas from customers"
+    ]
+   }
+  ],
+  "w": [
+   "sharpen=날을 갈다",
+   "spade=삽",
+   "end up -ing=결국 ~하게 되다"
+  ]
+ }
+]

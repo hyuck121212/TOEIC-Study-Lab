@@ -132,6 +132,7 @@ def build_vocab():
     rev = {}
     for w, fs in forms.items():
         for x in fs: rev.setdefault(x.lower(), w)
+    low = set(open(f"{ROOT}/content/vocab_low.txt", encoding="utf-8").read().split())  # 업무 지문과 거리가 먼 단어: 사전에는 두되 새 단어로는 맨 끝에 낸다
     out = []; used = set(); st = dict(ko_match=0, ko_nomatch=0, ko_noref=0, tatoeba=0)
     for w, li in lists.items():
         if w not in rows or w in EXCLUDE: continue
@@ -157,9 +158,11 @@ def build_vocab():
             if held("vq-" + w): d.pop("quiz", None)
             if d.get("quiz"): d["quiz"] = shuf(d["quiz"], "vq-" + w)
             e["d"] = d
+        if w in low: e["lo"] = 1
         if REV.get("v/" + w): e["rv"] = REV["v/" + w]["st"]
         out.append(e)
-    out.sort(key=lambda e: ("d" not in e, {3: 0, 2: 1, 4: 2, 1: 3}[e["lv"]]))  # 기본 목록은 시험에 쓰이는 단어부터
+    # 기본 목록은 시험에 쓰이는 단어부터: 심화 해설이 있는 단어 → 업무 주제 단어 → 일반 단어 → 거리가 먼 단어
+    out.sort(key=lambda e: (e.get("lo", 0), "d" not in e, {3: 0, 2: 1, 4: 2, 1: 3}[e["lv"]] + 2 * (e["t"] == "general")))
     dump("vocab", out); return out, st
 def main():
     vocab, st = build_vocab()
@@ -187,25 +190,27 @@ def main():
             n = int(x["id"][-3:]); a, b = [("w1", "m2"), ("m1", "w2"), ("w3", "m4"), ("m3", "w4")][n % 4]
             x["say"] = [[a, x["q"], 0.8]] + [[b, f"{'ABC'[i]}. {c}", 0.6] for i, c in enumerate(x["c"])]
         else: x["say"] = [[x["sp"][s[0]], s[1], 0.35] for s in x["s"]]
-    dump("lc", lc); pp = load("paraphrase"); dump("paraphrase", pp)
+    pp = load("paraphrase"); dump("paraphrase", pp)
     # ---------- 모의고사 ----------
     exams = []; rnd = random.Random(20261227); pool = {}
     for q in p5: pool.setdefault(q["t"], []).append(q)
     for v in pool.values(): rnd.shuffle(v)
     MIX = dict(pos=3, noun=1, pron=2, adjadv=2, agree=1, tense=2, voice=1, gerinf=1, part=2, prep=3, conj=2, rel=1, comp=1, vocab=5, colloc=1, context=1, mixed=1)
-    p6l = sorted(p6, key=lambda s: (s["lv"], s["id"]))
-    for n in (1, 2, 3):
+    # 회차 구성은 한 번 정하면 바꾸지 않는다(지난 시험 결과가 문항 id로 남는다). 1~3회는 p6-40까지, 4회는 그 뒤에서 뽑는다.
+    p6o = sorted(p6, key=lambda s: (s["lv"], s["id"])); p6a = [s for s in p6o if s["id"] <= "p6-40"]; p6b = [s for s in p6o if s["id"] > "p6-40"]
+    for n in (1, 2, 3, 4):
         L = lambda pre, k: [x["id"] for x in lc if x["id"].startswith(pre)][(n-1)*k:n*k]
         e = dict(id=n, p1=L("p1", 6), p2=L("p2", 25), p3=L("p3", 13), p4=L("p4", 10)); pick = []
         for t, k in MIX.items(): pick += [pool[t].pop() for _ in range(k) if pool.get(t)]
         pick.sort(key=lambda q: (q["lv"], q["id"])); e["p5"] = [q["id"] for q in pick]
-        e["p6"] = [s["id"] for s in p6l[n-1::max(1, len(p6l)//4)][:4]]; e["p7"] = [s["id"] for s in p7 if s["id"].startswith(f"p7-e{n}-")]
+        p6l = p6a if n < 4 else p6b; e["p6"] = [s["id"] for s in p6l[(n-1) % 3::len(p6l)//4][:4]]; e["p7"] = [s["id"] for s in p7 if s["id"].startswith(f"p7-e{n}-")]
         exams.append(e)
     dump("exams", exams)
     for q in p5: q["ex"] = next((e["id"] for e in exams if q["id"] in e["p5"]), 0)
     for s in p6: s["ex"] = next((e["id"] for e in exams if s["id"] in e["p6"]), 0)
     for s in p7: s["ex"] = next((e["id"] for e in exams if s["id"] in e["p7"]), 0)
-    dump("p5", p5); dump("p6", p6); dump("p7", p7)
+    for x in lc: x["ex"] = next((e["id"] for e in exams if x["id"] in e[f"p{x['part']}"]), 0)
+    dump("lc", lc); dump("p5", p5); dump("p6", p6); dump("p7", p7)
     tp = {}
     for x in lc:
         f = f"{ROOT}/data/lc_time/{x['id']}.json"
@@ -214,7 +219,7 @@ def main():
     allq = [q for u in g for q in u["qs"]] + p5 + [q for s in p6 + p7 for q in s["qs"]] + [q for x in lc for q in (x.get("qs") or [x])]
     rv = {}
     for q in allq: rv[q["rv"]] = rv.get(q["rv"], 0) + 1
-    meta = dict(built=__import__("datetime").date.today().isoformat(), words=len(vocab), words_deep=sum("d" in v for v in vocab), words_by_level=[sum(v["lv"] == i for v in vocab) for i in (1, 2, 3, 4)], ko_crosscheck=st,
+    meta = dict(built=__import__("datetime").date.today().isoformat(), words=len(vocab), words_low=sum("lo" in v for v in vocab), words_deep=sum("d" in v for v in vocab), words_by_level=[sum(v["lv"] == i for v in vocab) for i in (1, 2, 3, 4)], ko_crosscheck=st,
         words_reviewed=sum(v.get("rv") in ("ok", "fixed") for v in vocab), collocations=sum(len(v["co"]) + len(v.get("d", {}).get("pat", [])) for v in vocab), examples=sum(len(v["ex"]) for v in vocab), examples_tatoeba=st["tatoeba"], paraphrases=len(pp),
         grammar_units=len(g), grammar_questions=sum(len(u["qs"]) for u in g), p5=len(p5), p5_variants=sum("v" in q for q in p5), p6_sets=len(p6), p6_questions=sum(len(s["qs"]) for s in p6), p7_sets=len(p7), p7_questions=sum(len(s["qs"]) for s in p7),
         lc={f"p{k}": sum(len(x.get("qs") or [1]) for x in lc if x["part"] == k) for k in (1, 2, 3, 4)}, exams=len(exams), exam_sizes=[{k: sum(len(next(s for s in S if s["id"] == i).get("qs") or [1]) for i in e[k]) for k, S in (("p1", lc), ("p2", lc), ("p3", lc), ("p4", lc), ("p5", p5), ("p6", p6), ("p7", p7))} for e in exams], review=rv,

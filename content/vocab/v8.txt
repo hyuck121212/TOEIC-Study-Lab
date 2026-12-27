@@ -488,7 +488,7 @@ relation|n.관계|general|public relations=홍보;in relation to=~에 관하여|
 touch|v.만지다; n.접촉, 연락|general|keep in touch=연락하고 지내다;get in touch with=~에게 연락하다|Please do not touch the items on display.|전시품에 손대지 마세요.
 file|n.파일, 서류철; v.(서류를) 정리하다, 제출하다|office|on file=보관된;file a complaint=불만을 제기하다|We will keep your résumé on file for six months.|귀하의 이력서는 6개월간 보관하겠습니다.
 middle|n.중앙, 중순; adj.중간의|general|in the middle of=~ 도중에;middle management=중간 관리층|The system crashed in the middle of my presentation.|발표 도중에 시스템이 멈췄습니다.
-bar|n.바, 막대; v.금지하다|food|snack bar=간이식당;sidebar=보조 기사|Guests can relax at the bar on the top floor.|투숙객은 꼭대기 층의 바에서 쉴 수 있습니다.
+bar|n.바, 막대; v.금지하다|food|snack bar=간이식당;bar chart=막대그래프|Guests can relax at the bar on the top floor.|투숙객은 꼭대기 층의 바에서 쉴 수 있습니다.
 suffer|v.겪다, 고통받다|general|suffer from=~로 고통받다;suffer a loss=손실을 입다|The region suffered heavy damage from the flood.|그 지역은 홍수로 큰 피해를 입었습니다.
 strategy|n.전략|marketing|marketing strategy=마케팅 전략|The team developed a new strategy to attract younger buyers.|팀은 젊은 구매자를 끌기 위한 새 전략을 세웠습니다.
 deep|adj.깊은; adv.깊이|general|a deep discount=대폭 할인;deep understanding=깊은 이해|The pool is two meters deep at this end.|수영장의 이쪽 끝은 깊이가 2미터입니다.

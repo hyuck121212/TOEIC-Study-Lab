@@ -394,7 +394,7 @@ flaw|n.결함, 흠|manufacturing|design flaw=설계 결함|Testing revealed a de
 fluctuate|v.변동하다|finance|fluctuating prices=변동하는 가격|Fuel prices tend to fluctuate with global demand.|연료 가격은 세계 수요에 따라 변동하는 경향이 있습니다.
 fluent|adj.유창한|hr|fluent in=~에 유창한|The position requires someone fluent in Spanish and English.|그 직책은 스페인어와 영어에 유창한 사람이 필요합니다.
 honestly|adv.솔직히, 정직하게|general|answer honestly=솔직히 답하다|The survey works only if employees answer honestly.|직원들이 솔직하게 답해야 설문이 효과가 있습니다.
-housekeep|v.(객실·집) 관리를 하다|hotel|housekeeping staff=객실 관리 직원|Our housekeeping staff cleans occupied rooms every other day.|저희 객실 관리 직원은 투숙 중인 객실을 이틀에 한 번 청소합니다.
+housekeep|v.(객실·집) 관리를 하다|hotel|housekeeping staff=객실 관리 직원|Before joining our hotel, he used to housekeep for a private family.|그는 우리 호텔에 입사하기 전에 한 가정의 살림을 돌보는 일을 했습니다.
 hurricane|n.허리케인|travel|hurricane season=허리케인 철|The cruise was rerouted to avoid an approaching hurricane.|유람선은 다가오는 허리케인을 피해 항로를 바꿨습니다.
 hygiene|n.위생|facility|personal hygiene=개인 위생;hygiene standards=위생 기준|Kitchen workers must follow strict hygiene standards.|주방 직원은 엄격한 위생 기준을 따라야 합니다.
 integral|adj.필수적인, 없어서는 안 될|advanced|integral part=필수적인 부분|Customer feedback is an integral part of our design process.|고객 의견은 우리 설계 과정의 필수적인 부분입니다.
@@ -412,7 +412,7 @@ partial|adj.부분적인; (~을) 몹시 좋아하는|finance|partial refund=부�
 penalize|v.불이익을 주다, 처벌하다|contract|be penalized for=~으로 불이익을 받다|Contractors will be penalized for missing the completion date.|시공업체는 완공일을 지키지 못하면 불이익을 받습니다.
 pollute|v.오염시키다|manufacturing|pollute the water=수질을 오염시키다|The new filters prevent waste from polluting the river.|새 여과 장치는 폐기물이 강을 오염시키는 것을 막습니다.
 prescribe|v.처방하다; 규정하다|general|prescribe medicine=약을 처방하다|The doctor prescribed an ointment for the rash.|의사는 발진에 바르는 연고를 처방했습니다.
-probable|adj.있을 법한, 유력한|advanced|probable cause=유력한 원인|A software error is the most probable cause of the delay.|지연의 가장 유력한 원인은 소프트웨어 오류입니다.
+probable|adj.있을 법한, 유력한|advanced|most probable cause=가장 유력한 원인|A software error is the most probable cause of the delay.|지연의 가장 유력한 원인은 소프트웨어 오류입니다.
 prominent|adj.저명한; 눈에 잘 띄는|advanced|prominent location=눈에 잘 띄는 위치|Display the discount sign in a prominent place.|할인 표지판은 눈에 잘 띄는 곳에 놓으세요.
 rainfall|n.강우(량)|general|annual rainfall=연간 강우량|Heavy rainfall has slowed work at the construction site.|폭우로 건설 현장 작업이 더뎌졌습니다.
 relocation|n.이전, 전근|hr|relocation expenses=이사 비용;relocation package=전근 지원책|The offer includes assistance with relocation expenses.|제안에는 이사 비용 지원이 포함됩니다.
@@ -472,7 +472,7 @@ doorman|n.(호텔·아파트의) 도어맨, 문지기|hotel||The doorman hailed 
 electronically|adv.전자적으로, 온라인으로|tech|submit electronically=온라인으로 제출하다|Invoices are now sent electronically rather than by mail.|송장은 이제 우편이 아니라 전자 방식으로 발송됩니다.
 elevate|v.높이다, 올리다; 승진시키다|advanced|elevated platform=높인 승강장|A new chef helped elevate the reputation of the restaurant.|새 주방장 덕분에 식당의 평판이 올라갔습니다.
 engagement|n.약속; 참여; 약혼|hr|employee engagement=직원 몰입;speaking engagement=강연 일정|Dr. Iyer has a speaking engagement in Toronto on Friday.|아이어 박사는 금요일에 토론토에서 강연 일정이 있습니다.
-enrollment|n.등록, 등록자 수|education|open enrollment=수시 등록 기간;enrollment fee=등록비|Enrollment in the evening program closes on March 2.|야간 과정 등록은 3월 2일에 마감됩니다.
+enrollment|n.등록, 등록자 수|education|open enrollment=자유 등록 기간;enrollment fee=등록비|Enrollment in the evening program closes on March 2.|야간 과정 등록은 3월 2일에 마감됩니다.
 euro|n.유로(화)|bank|in euros=유로로|Prices on the Paris invoice are listed in euros.|파리에서 온 송장의 가격은 유로로 표시되어 있습니다.
 forbid|v.금지하다|contract|strictly forbidden=엄격히 금지된|Company rules forbid smoking anywhere on the property.|회사 규정상 구내 어디에서도 흡연이 금지됩니다.
 fork|n.포크; 갈림길|food|fork in the road=갈림길|Could we have an extra fork for the salad?|샐러드용 포크를 하나 더 주시겠어요?
