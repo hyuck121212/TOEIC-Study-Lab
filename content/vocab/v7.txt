@@ -1,0 +1,653 @@
+disagree|v.동의하지 않다|general|disagree with=~에 동의하지 않다;disagree about=~에 대해 의견이 다르다|I disagree with the idea of closing the store on Sundays.|일요일에 가게 문을 닫자는 생각에는 동의하지 않습니다.
+throat|n.목(구멍)|general|sore throat=인후통|The presenter drank some water because she had a sore throat.|발표자는 목이 아파서 물을 마셨습니다.
+insight|n.통찰(력), 이해|advanced|insight into=~에 대한 이해;valuable insight=귀중한 통찰|The survey gave us valuable insight into customer preferences.|그 설문 조사는 고객의 선호를 이해하는 데 귀중한 통찰을 주었습니다.
+tackle|v.(문제를) 다루다, 해결에 나서다|general|tackle a problem=문제를 해결하려 나서다|The committee met to tackle the problem of rising costs.|위원회는 비용 증가 문제를 해결하기 위해 모였습니다.
+forever|adv.영원히|general|take forever=아주 오래 걸리다|The old computer takes forever to start in the morning.|낡은 컴퓨터는 아침에 켜지는 데 한참 걸립니다.
+exceed|v.초과하다, 넘어서다|sales|exceed expectations=기대를 넘어서다;exceed the limit=한도를 초과하다|This year's sales are expected to exceed two million dollars.|올해 매출은 200만 달러를 넘을 것으로 예상됩니다.
+expenditure|n.지출, 경비|finance|capital expenditure=자본 지출;expenditure on=~에 대한 지출|The board has asked us to reduce expenditure on office supplies.|이사회는 사무용품 지출을 줄이라고 요청했습니다.
+joy|n.기쁨|general|jump for joy=기뻐 날뛰다|The staff reacted with joy to the news of the bonus.|직원들은 상여금 소식에 기뻐했습니다.
+pregnant|adj.임신한|hr|pregnant employee=임신한 직원|Pregnant employees may request a change to their work schedule.|임신한 직원은 근무 일정 변경을 요청할 수 있습니다.
+reliable|adj.믿을 수 있는|general|reliable supplier=믿을 만한 공급업체;reliable service=안정적인 서비스|We need a reliable supplier who always delivers on time.|항상 제때 납품하는 믿을 만한 공급업체가 필요합니다.
+gear|n.장비, 기어; v.~에 맞추다|manufacturing|safety gear=안전 장비;be geared toward=~을 대상으로 하다|All visitors must wear protective gear on the factory floor.|모든 방문객은 공장 작업장에서 보호 장비를 착용해야 합니다.
+click|v.클릭하다; n.딸깍 소리|tech|click on=~을 클릭하다|Click on the link below to confirm your registration.|등록을 확인하려면 아래 링크를 클릭하세요.
+poet|n.시인|general||A well-known poet will read from her work at the library.|유명한 시인이 도서관에서 자신의 작품을 낭독합니다.
+fortune|n.큰돈, 재산, 운|general|make a fortune=큰돈을 벌다;cost a fortune=큰돈이 들다|Replacing all the windows would cost a fortune.|창문을 전부 교체하려면 큰돈이 들 것입니다.
+ceremony|n.의식, 행사|general|award ceremony=시상식;opening ceremony=개막식|The award ceremony will be held in the grand ballroom.|시상식은 대연회장에서 열립니다.
+pile|n.더미; v.쌓다|general|a pile of=~ 한 더미;pile up=쌓이다|A pile of unopened mail was waiting on my desk.|제 책상에는 뜯지 않은 우편물이 한 무더기 놓여 있었습니다.
+pig|n.돼지|general||The children fed a baby pig during the farm tour.|아이들은 농장 견학 중에 아기 돼지에게 먹이를 주었습니다.
+mixture|n.혼합(물)|general|a mixture of=~이 섞인 것|The staff includes a mixture of experienced workers and recent graduates.|직원은 경력자와 신규 졸업자가 섞여 있습니다.
+automatically|adv.자동으로|tech|automatically renew=자동 갱신되다|Your subscription will be renewed automatically each January.|구독은 매년 1월에 자동으로 갱신됩니다.
+scholar|n.학자, 장학생|education|visiting scholar=방문 학자|A visiting scholar from Brazil will speak at the seminar.|브라질에서 온 방문 학자가 세미나에서 강연합니다.
+psychological|adj.심리적인, 심리학의|general|psychological effect=심리적 효과|Studies suggest that wall color can have a psychological effect on workers.|연구에 따르면 벽 색깔은 직원에게 심리적 영향을 줄 수 있습니다.
+dramatically|adv.극적으로, 급격히|general|increase dramatically=급증하다|Energy costs have fallen dramatically since we installed new windows.|새 창문을 설치한 이후 에너지 비용이 크게 줄었습니다.
+stake|n.지분, 이해관계; v.걸다|finance|at stake=위태로운;a stake in=~의 지분|The investment firm bought a twenty percent stake in the company.|그 투자 회사는 회사 지분 20퍼센트를 매입했습니다.
+creature|n.생물, 동물|general|sea creatures=바다 생물|The aquarium displays sea creatures from around the world.|그 수족관은 전 세계의 바다 생물을 전시합니다.
+partnership|n.제휴, 동업|contract|in partnership with=~와 제휴하여;form a partnership=제휴를 맺다|The event is organized in partnership with the local library.|이 행사는 지역 도서관과 협력하여 개최됩니다.
+participation|n.참여, 참가|meeting|participation in=~에의 참여;active participation=적극적 참여|Thank you for your participation in our annual survey.|연례 설문 조사에 참여해 주셔서 감사합니다.
+clause|n.(계약) 조항, (문법) 절|contract|a penalty clause=위약 조항|Please read the cancellation clause before signing the lease.|임대 계약에 서명하기 전에 해지 조항을 읽어 주세요.
+penalty|n.위약금, 벌금, 처벌|contract|late payment penalty=연체료;without penalty=위약금 없이|You may cancel the contract within ten days without penalty.|10일 이내에는 위약금 없이 계약을 해지할 수 있습니다.
+chamber|n.회의소, 방, 실|general|chamber of commerce=상공 회의소|The local chamber of commerce supports new business owners.|지역 상공 회의소는 신규 사업자를 지원합니다.
+fancy|adj.고급의, 화려한; v.원하다|general|fancy restaurant=고급 식당|We do not need a fancy venue for the team dinner.|팀 저녁 식사에 고급 장소까지는 필요 없습니다.
+poetry|n.시(문학 장르, 불가산)|general|poetry reading=시 낭독회|The bookstore holds a poetry reading on the last Friday of each month.|그 서점은 매월 마지막 금요일에 시 낭독회를 엽니다.
+chat|v.담소를 나누다; n.잡담, 온라인 대화|general|online chat=온라인 채팅;chat with=~와 이야기하다|Customers can chat with a representative on our website.|고객은 웹사이트에서 상담원과 채팅할 수 있습니다.
+clothing|n.의류(불가산)|sales|protective clothing=보호복;clothing store=옷 가게|The store donates unsold clothing to a local shelter.|그 가게는 팔리지 않은 의류를 지역 보호소에 기부합니다.
+evolve|v.발전하다, 진화하다|advanced|evolve into=~으로 발전하다|The small repair shop has evolved into a national chain.|그 작은 수리점은 전국 체인으로 성장했습니다.
+sake|n.~을 위함|general|for the sake of=~을 위해|For the sake of safety, please do not remove the guard.|안전을 위해 보호 덮개를 제거하지 마세요.
+shelf|n.선반|sales|on the shelf=진열대에;shelf life=유통 기한|The new cereal will be on store shelves next month.|새 시리얼은 다음 달 매장 진열대에 오릅니다.
+boost|v.끌어올리다; n.증가, 활력|marketing|boost sales=매출을 늘리다;boost morale=사기를 높이다|The holiday promotion should boost sales by at least ten percent.|연휴 판촉으로 매출이 최소 10퍼센트 늘 것입니다.
+tail|n.꼬리, 끝부분|general|at the tail end of=~의 막바지에|We joined the meeting at the tail end of the discussion.|우리는 논의가 거의 끝날 무렵에 회의에 들어갔습니다.
+possession|n.소유, 소지품|general|personal possessions=개인 소지품;take possession of=~을 인도받다|Please do not leave personal possessions unattended in the lobby.|로비에 개인 소지품을 방치하지 마세요.
+abortion|n.임신 중절|general|abortion law=임신 중절 관련 법|The evening news reported on a court ruling about abortion.|저녁 뉴스는 임신 중절에 관한 법원 판결을 보도했습니다.
+curious|adj.궁금해하는, 호기심 많은|general|be curious about=~이 궁금하다|Several clients were curious about our new delivery drones.|고객 몇 분이 우리의 새 배송 드론에 관해 궁금해했습니다.
+wooden|adj.나무로 된|general|wooden furniture=원목 가구|The fragile vases are shipped in wooden crates.|깨지기 쉬운 꽃병은 나무 상자에 담아 운송합니다.
+boom|n.호황, 급증; v.호황을 누리다|finance|economic boom=경제 호황;construction boom=건설 붐|The construction boom created thousands of jobs in the region.|건설 붐으로 그 지역에 수천 개의 일자리가 생겼습니다.
+tale|n.이야기|general|folk tale=민담|The guide shared a fascinating tale about the castle's first owner.|안내원은 성의 첫 주인에 관한 흥미로운 이야기를 들려주었습니다.
+democratic|adj.민주적인|general|democratic process=민주적 절차|The club chooses its officers through a democratic vote.|그 동호회는 민주적인 투표로 임원을 선출합니다.
+maintenance|n.유지 보수, 정비|facility|maintenance fee=관리비;scheduled maintenance=정기 점검|The pool will be closed for maintenance on Wednesday.|수영장은 수요일에 정비를 위해 문을 닫습니다.
+consequently|adv.그 결과, 따라서|advanced||The supplier raised its rates; consequently, we increased our prices.|공급업체가 요금을 올렸고, 그 결과 우리도 가격을 인상했습니다.
+pot|n.냄비, 화분, 주전자|general|coffee pot=커피 주전자;flower pot=화분|Whoever empties the coffee pot should make a fresh one.|커피 주전자를 비운 사람이 새로 내려 주세요.
+cow|n.암소, 젖소|general|dairy cow=젖소|The cheese is made from the milk of cows raised nearby.|그 치즈는 인근에서 기른 젖소의 우유로 만듭니다.
+strengthen|v.강화하다|general|strengthen ties=유대를 강화하다|The partnership will strengthen our position in the Asian market.|이번 제휴로 아시아 시장에서 우리의 입지가 강화될 것입니다.
+whilst|conj.~하는 동안, 반면에(주로 영국식)|function|whilst -ing=~하는 동안|Please remain seated whilst the vehicle is moving.|차량이 이동하는 동안에는 자리에 앉아 계세요.
+constraint|n.제약, 제한|advanced|budget constraints=예산 제약;time constraints=시간 제약|Because of budget constraints, the renovation has been postponed.|예산 제약 때문에 개보수가 연기되었습니다.
+fold|v.접다|general|fold a letter=편지를 접다;folding chair=접이식 의자|Please fold the letter in three before placing it in the envelope.|편지는 세 번 접어서 봉투에 넣어 주세요.
+bin|n.통, 상자|facility|recycling bin=재활용 통;overhead bin=기내 선반|Please place your bag in the overhead bin or under the seat.|가방은 머리 위 선반이나 좌석 밑에 놓아 주세요.
+undergo|v.겪다, (수리·검사를) 받다|general|undergo renovation=개보수 공사를 하다;undergo training=교육을 받다|The lobby will undergo renovation during the winter months.|로비는 겨울 동안 개보수 공사를 합니다.
+potentially|adv.잠재적으로, 어쩌면|general|potentially dangerous=위험할 수 있는|The new technology could potentially cut our costs in half.|그 신기술은 어쩌면 우리 비용을 절반으로 줄일 수 있습니다.
+scope|n.범위|contract|scope of work=업무 범위;beyond the scope of=~의 범위를 벗어난|Repairing the roof is beyond the scope of this contract.|지붕 수리는 이 계약의 범위를 벗어납니다.
+pretend|v.~인 척하다|general|pretend to=~하는 척하다|During the training, one employee pretended to be an angry customer.|교육 중에 한 직원이 화난 고객인 척했습니다.
+diversity|n.다양성|hr|cultural diversity=문화적 다양성;a diversity of=다양한|Our company values diversity among its employees.|우리 회사는 직원의 다양성을 소중히 여깁니다.
+allege|v.(증거 없이) 주장하다|advanced|allege that=~라고 주장하다|The lawsuit alleges that the firm failed to pay for the materials.|그 소송은 회사가 자재 대금을 지급하지 않았다고 주장합니다.
+pride|n.자부심, 자랑|general|take pride in=~에 자부심을 갖다|We take pride in the quality of our handmade furniture.|저희는 수제 가구의 품질에 자부심을 갖고 있습니다.
+intense|adj.극심한, 치열한|advanced|intense competition=치열한 경쟁;intense heat=폭염|Retailers face intense competition during the holiday season.|소매업체는 연휴 시즌에 치열한 경쟁에 직면합니다.
+inquiry|n.문의, 조사|service|make an inquiry=문의하다;customer inquiries=고객 문의|We try to answer every inquiry within one business day.|저희는 모든 문의에 영업일 기준 하루 안에 답변하려고 노력합니다.
+resign|v.사임하다, 사직하다|hr|resign from=~에서 물러나다|Mr. Baker will resign from his position at the end of June.|베이커 씨는 6월 말에 직책에서 물러날 것입니다.
+craft|n.공예, 기술; v.공들여 만들다|general|craft fair=공예품 장터|Local artists will sell their work at the weekend craft fair.|지역 예술가들이 주말 공예 장터에서 작품을 판매합니다.
+strict|adj.엄격한|general|strict rules=엄격한 규칙;strictly prohibited=엄격히 금지된|The laboratory has strict rules about protective clothing.|그 실험실에는 보호복에 관한 엄격한 규칙이 있습니다.
+concrete|adj.구체적인, 콘크리트의; n.콘크리트|general|concrete example=구체적인 예;concrete evidence=확실한 증거|Please give us a concrete example of how you solved a problem.|문제를 해결한 구체적인 사례를 들어 주세요.
+shell|n.껍데기, 조개껍질|general|eggshell=달걀 껍데기|The souvenir shop sells jewelry made from polished shell.|그 기념품점은 조개껍질로 만든 장신구를 판매합니다.
+damn|adj.빌어먹을(비속어); v.비난하다|general|not give a damn=전혀 신경 쓰지 않다|Avoid words like damn in messages to clients.|고객에게 보내는 메시지에서는 damn 같은 비속어를 피하세요.
+distinct|adj.뚜렷이 다른, 분명한|advanced|be distinct from=~와 별개이다;distinct advantage=확실한 이점|The two product lines are aimed at distinct groups of customers.|두 제품군은 뚜렷이 다른 고객층을 겨냥합니다.
+humor|n.유머, 해학|general|sense of humor=유머 감각|A good sense of humor can make meetings more enjoyable.|좋은 유머 감각은 회의를 더 즐겁게 만들 수 있습니다.
+limitation|n.한계, 제한|general|limitations on=~에 대한 제한|The free version of the software has several limitations.|그 소프트웨어의 무료 버전에는 몇 가지 제한이 있습니다.
+indication|n.표시, 징후|general|an indication of=~의 징후;give no indication=아무 기색도 보이지 않다|The early orders are a good indication of strong demand.|초기 주문량은 수요가 많다는 좋은 징표입니다.
+stability|n.안정(성)|finance|financial stability=재정 안정|Investors value the company's long record of financial stability.|투자자들은 그 회사의 오랜 재정 안정성을 높이 평가합니다.
+wise|adj.현명한|general|wise decision=현명한 결정|It would be wise to reserve the venue several months early.|몇 달 일찍 행사장을 예약하는 것이 현명합니다.
+neglect|v.소홀히 하다; n.방치|general|neglect to do=~하는 것을 잊다|Do not neglect to back up your files before the update.|업데이트 전에 파일 백업을 소홀히 하지 마세요.
+compose|v.구성하다, (글을) 작성하다, 작곡하다|office|be composed of=~으로 구성되다;compose an email=이메일을 작성하다|The panel is composed of five experts from different industries.|그 패널은 서로 다른 업계의 전문가 5명으로 구성됩니다.
+jail|n.교도소; v.수감하다|general||The old jail downtown has been turned into a museum.|시내의 옛 교도소는 박물관으로 바뀌었습니다.
+shelter|n.대피소, 보호소; v.보호하다|facility|bus shelter=버스 정류장 지붕;animal shelter=동물 보호소|The city will build a new bus shelter near our office.|시는 우리 사무실 근처에 새 버스 정류장 대기소를 지을 것입니다.
+mere|adj.단지 ~에 불과한|advanced|a mere=겨우, 고작|The new machine completes the job in a mere five minutes.|새 기계는 겨우 5분 만에 그 작업을 끝냅니다.
+carbon|n.탄소|general|carbon emissions=탄소 배출;carbon footprint=탄소 발자국|The company aims to reduce its carbon emissions by half.|회사는 탄소 배출량을 절반으로 줄이는 것이 목표입니다.
+regulate|v.규제하다, 조절하다|general|regulate the temperature=온도를 조절하다|The thermostat automatically regulates the temperature in each room.|온도 조절기는 각 방의 온도를 자동으로 조절합니다.
+cheese|n.치즈|food|cream cheese=크림치즈|The reception will offer fruit, crackers, and several kinds of cheese.|리셉션에는 과일, 크래커, 여러 종류의 치즈가 제공됩니다.
+trigger|v.작동시키다, 유발하다; n.방아쇠, 계기|general|trigger an alarm=경보를 울리다|Opening the back door after hours will trigger an alarm.|영업시간 후에 뒷문을 열면 경보가 울립니다.
+pipe|n.관, 파이프|facility|water pipe=수도관|A plumber is coming to fix the leaking pipe this morning.|배관공이 오늘 오전에 새는 관을 고치러 옵니다.
+destruction|n.파괴|general|the destruction of=~의 파괴|The fire caused the destruction of many important records.|화재로 많은 중요 기록이 소실되었습니다.
+guitar|n.기타(악기)|general|play the guitar=기타를 치다|A staff member will play the guitar at the farewell party.|직원 한 명이 송별회에서 기타를 연주합니다.
+flag|n.깃발; v.(주의) 표시를 하다|office|flag an email=이메일에 중요 표시를 하다|Please flag any invoice that appears to be incorrect.|잘못된 것으로 보이는 청구서는 표시해 두세요.
+piano|n.피아노|general|play the piano=피아노를 치다|The hotel lounge has a grand piano that guests may play.|호텔 라운지에는 투숙객이 연주할 수 있는 그랜드 피아노가 있습니다.
+magic|n.마법, 마술; adj.마법의|general|magic show=마술 공연|A magic show will be held for children at three o'clock.|3시에 어린이를 위한 마술 공연이 열립니다.
+mystery|n.수수께끼, 추리물|general|remain a mystery=수수께끼로 남다;mystery shopper=암행 고객|The cause of the power failure remains a mystery.|정전의 원인은 여전히 알 수 없습니다.
+ski|n.스키; v.스키를 타다|travel|ski resort=스키장|The package includes ski rental and a two-day lift pass.|그 상품에는 스키 대여와 2일 리프트권이 포함됩니다.
+whisper|v.속삭이다; n.속삭임|general|speak in a whisper=속삭이며 말하다|Visitors are asked to whisper while inside the reading room.|열람실 안에서는 작은 소리로 속삭여 주시기 바랍니다.
+rear|adj.뒤쪽의; n.뒤; v.기르다|transport|rear entrance=후문;at the rear of=~의 뒤쪽에|Deliveries should be made through the rear entrance.|배송품은 후문으로 반입해야 합니다.
+menu|n.메뉴, 식단표|food|lunch menu=점심 메뉴;drop-down menu=드롭다운 메뉴|The catering company sent us a sample menu for the banquet.|출장 뷔페 업체가 연회용 견본 메뉴를 보내왔습니다.
+species|n.(생물의) 종|general|endangered species=멸종 위기종|The park is home to more than sixty species of birds.|그 공원에는 60종이 넘는 새가 서식합니다.
+moon|n.달|general|full moon=보름달;once in a blue moon=아주 드물게|The evening cruise is especially popular when the moon is full.|야간 유람선은 보름달이 뜰 때 특히 인기가 있습니다.
+presumably|adv.아마, 추측하건대|advanced||Presumably, the package was delayed because of the holiday.|아마도 그 소포는 연휴 때문에 지연되었을 것입니다.
+bless|v.축복하다|general|be blessed with=~을 누리는 복을 받다|The island is blessed with mild weather throughout the year.|그 섬은 일 년 내내 온화한 날씨를 누립니다.
+airline|n.항공사|travel|airline ticket=항공권;budget airline=저가 항공사|The airline will provide hotel rooms for stranded passengers.|항공사는 발이 묶인 승객에게 호텔 객실을 제공합니다.
+amendment|n.수정, 개정(안)|contract|make an amendment to=~을 수정하다|Both parties must sign any amendment to the agreement.|계약의 모든 수정 사항에는 양 당사자가 서명해야 합니다.
+grandmother|n.할머니|general||The bakery still uses a recipe created by the owner's grandmother.|그 빵집은 지금도 주인의 할머니가 만든 조리법을 사용합니다.
+jury|n.배심원단, 심사 위원단|general|jury duty=배심원 의무|A jury of three designers will select the winning logo.|디자이너 3명으로 구성된 심사 위원단이 우승 로고를 선정합니다.
+cooperation|n.협력, 협조|office|in cooperation with=~와 협력하여|Thank you for your cooperation during the renovation work.|개보수 공사 기간에 협조해 주셔서 감사합니다.
+civilian|n.민간인; adj.민간의|general|civilian use=민수용|The former military base is now used for civilian purposes.|옛 군사 기지는 이제 민간 용도로 사용됩니다.
+composition|n.구성, 작품, 작곡|general|the composition of=~의 구성|The composition of the committee will change next year.|위원회의 구성은 내년에 바뀔 것입니다.
+coin|n.동전; v.(새말을) 만들다|bank|coin-operated=동전으로 작동하는|The vending machine accepts both coins and credit cards.|그 자판기는 동전과 신용 카드를 모두 받습니다.
+regardless|adv.상관없이|general|regardless of=~에 상관없이|The event will proceed regardless of the weather.|행사는 날씨에 관계없이 진행됩니다.
+scan|v.스캔하다, 훑어보다|office|scan a document=문서를 스캔하다|Please scan the signed form and email it to us.|서명한 양식을 스캔해 이메일로 보내 주세요.
+bunch|n.다발, 묶음, 무리|general|a bunch of=한 다발의, 많은|Someone left a bunch of keys on the reception counter.|누군가 안내 데스크에 열쇠 꾸러미를 두고 갔습니다.
+racial|adj.인종의|general|racial discrimination=인종 차별|The company's policy strictly forbids racial discrimination.|회사 방침은 인종 차별을 엄격히 금지합니다.
+greet|v.맞이하다, 인사하다|service|greet customers=고객을 맞이하다|Please greet every customer as soon as they enter the store.|고객이 매장에 들어오면 바로 인사해 주세요.
+hopefully|adv.바라건대|general||Hopefully, the new system will be ready by the end of May.|바라건대 새 시스템이 5월 말까지 준비되었으면 합니다.
+sanction|n.제재, 승인; v.승인하다, 제재하다|advanced|economic sanctions=경제 제재|The overtime was not sanctioned by the department manager.|그 초과 근무는 부서장의 승인을 받지 않았습니다.
+trick|n.요령, 속임수; v.속이다|general|do the trick=효과가 있다|The trick is to prepare your questions before the call.|요령은 통화 전에 질문을 준비해 두는 것입니다.
+paragraph|n.단락, 문단|office|the opening paragraph=첫 단락|The second paragraph of the letter explains the new fee.|편지의 둘째 단락은 새 요금을 설명합니다.
+maker|n.제조업체, 만드는 사람|manufacturing|decision maker=의사 결정자;coffee maker=커피 메이커|Every guest room is equipped with a coffee maker.|모든 객실에는 커피 메이커가 비치되어 있습니다.
+chocolate|n.초콜릿|food|a box of chocolates=초콜릿 한 상자|The hotel leaves a small box of chocolates for returning guests.|그 호텔은 재방문 투숙객에게 작은 초콜릿 상자를 놓아 둡니다.
+stimulate|v.자극하다, 활성화하다|finance|stimulate the economy=경제를 활성화하다;stimulate demand=수요를 자극하다|The tax cut is intended to stimulate the local economy.|그 감세 조치는 지역 경제를 활성화하기 위한 것입니다.
+belt|n.벨트, 띠|transport|seat belt=안전벨트;conveyor belt=컨베이어 벨트|Please fasten your seat belt until the plane stops completely.|비행기가 완전히 멈출 때까지 안전벨트를 매 주세요.
+potato|n.감자|food|mashed potatoes=으깬 감자|Each entrée is served with roasted potatoes and seasonal vegetables.|모든 주요리에는 구운 감자와 제철 채소가 곁들여집니다.
+narrative|n.이야기, 서술|advanced|personal narrative=체험담|The annual report includes a short narrative about each project.|연례 보고서에는 각 프로젝트에 관한 짧은 설명이 실립니다.
+tissue|n.화장지, (생물의) 조직|general|a box of tissues=티슈 한 상자|A box of tissues has been placed in every meeting room.|모든 회의실에 티슈 한 상자씩 비치했습니다.
+barely|adv.간신히, 거의 ~않다|general|barely enough=겨우 될 만큼|We barely had enough chairs for everyone at the seminar.|세미나에 참석한 모두가 앉을 의자가 겨우 있었습니다.
+invent|v.발명하다|tech|invent a device=장치를 발명하다|The engineer invented a tool that speeds up the packing process.|그 기술자는 포장 과정을 빠르게 해 주는 도구를 발명했습니다.
+tourism|n.관광(업)|travel|tourism industry=관광 산업|The new airport is expected to boost tourism in the region.|새 공항은 그 지역의 관광을 활성화할 것으로 기대됩니다.
+pro|n.프로, 전문가; 찬성론|general|pros and cons=장단점;pro bono=무료 봉사의|Let's discuss the pros and cons of each proposal.|각 제안의 장단점을 논의해 봅시다.
+stair|n.계단|facility|take the stairs=계단을 이용하다|Please use the stairs at the end of the hall during repairs.|수리 중에는 복도 끝의 계단을 이용해 주세요.
+hesitate|v.망설이다|email|do not hesitate to=주저하지 말고 ~하세요|If you have any questions, please do not hesitate to contact me.|궁금한 점이 있으면 주저하지 말고 연락해 주세요.
+shine|v.빛나다; n.광택|general|shine on=~을 비추다|This product will make your wooden table shine like new.|이 제품을 쓰면 원목 탁자가 새것처럼 빛납니다.
+motivation|n.동기, 의욕|hr|motivation for=~의 동기;lack of motivation=의욕 부족|Regular praise can improve employee motivation.|정기적인 칭찬은 직원의 의욕을 높일 수 있습니다.
+romantic|adj.낭만적인, 연애의|general|romantic atmosphere=낭만적인 분위기|The restaurant's candlelit terrace offers a romantic atmosphere.|그 식당의 촛불 켜진 테라스는 낭만적인 분위기를 냅니다.
+firmly|adv.단단히, 확고히|general|firmly believe=굳게 믿다|Make sure the lid is firmly closed before shipping.|발송 전에 뚜껑이 단단히 닫혔는지 확인하세요.
+interior|n.내부, 실내; adj.내부의|facility|interior design=실내 디자인|The interior of the café was completely redesigned last month.|그 카페의 내부는 지난달 완전히 새로 디자인되었습니다.
+stomach|n.위, 배|general|on an empty stomach=빈속에|This medication should not be taken on an empty stomach.|이 약은 빈속에 복용해서는 안 됩니다.
+nowhere|adv.어디에도 ~않다|general|be nowhere to be found=어디에도 없다|The missing folder was nowhere to be found.|없어진 서류철은 어디에도 없었습니다.
+pray|v.기도하다, 간절히 바라다|general|pray for=~을 위해 기도하다|Farmers in the region are praying for rain this month.|그 지역 농민들은 이달에 비가 오기를 간절히 바라고 있습니다.
+championship|n.선수권 대회, 우승|general|win a championship=선수권에서 우승하다|The city will host the national swimming championship in August.|그 도시는 8월에 전국 수영 선수권 대회를 개최합니다.
+servant|n.공무원, 하인|general|civil servant=공무원;public servant=공직자|Ms. Grant worked as a civil servant for twenty years.|그랜트 씨는 20년간 공무원으로 일했습니다.
+immigrant|n.이민자|general|immigrant worker=이민 노동자|The restaurant was opened by a family of immigrants from Vietnam.|그 식당은 베트남에서 온 이민자 가족이 열었습니다.
+excess|n.초과(량); adj.초과한|logistics|excess baggage=초과 수하물;in excess of=~을 초과하여|Passengers must pay a fee for excess baggage.|승객은 초과 수하물에 대해 요금을 내야 합니다.
+complexity|n.복잡성|advanced|the complexity of=~의 복잡함|The delivery date depends on the complexity of the order.|납품일은 주문의 복잡한 정도에 따라 달라집니다.
+liability|n.(법적) 책임, 부채|contract|limit liability=책임을 제한하다;assets and liabilities=자산과 부채|The parking garage accepts no liability for damaged vehicles.|주차 건물 측은 차량 손상에 대해 책임지지 않습니다.
+surprisingly|adv.놀랍게도, 놀랄 만큼|general|surprisingly low=놀랄 만큼 낮은|Surprisingly, the cheaper model received better customer reviews.|놀랍게도 더 저렴한 모델이 더 좋은 고객 평가를 받았습니다.
+extract|v.추출하다, 뽑아내다; n.추출물, 발췌|manufacturing|vanilla extract=바닐라 추출액;extract data=데이터를 추출하다|The program can extract contact information from scanned business cards.|그 프로그램은 스캔한 명함에서 연락처 정보를 추출할 수 있습니다.
+implementation|n.시행, 실행|office|implementation of=~의 시행|The implementation of the new policy will begin in April.|새 정책의 시행은 4월에 시작됩니다.
+bias|n.편견, 편향|advanced|without bias=편견 없이;bias against=~에 대한 편견|Removing names from applications can help reduce hiring bias.|지원서에서 이름을 지우면 채용 편견을 줄이는 데 도움이 됩니다.
+differently|adv.다르게|general|differently from=~와 다르게|If we could start over, we would plan the event differently.|다시 시작할 수 있다면 행사를 다르게 계획할 것입니다.
+catalog|n.목록, 카탈로그; v.목록을 만들다|sales|online catalog=온라인 카탈로그|The spring catalog features more than two hundred new items.|봄 카탈로그에는 200개가 넘는 신상품이 실려 있습니다.
+continuous|adj.끊임없는, 지속적인|general|continuous improvement=지속적 개선|The factory is committed to continuous improvement in product quality.|그 공장은 제품 품질의 지속적인 개선에 힘씁니다.
+golden|adj.금빛의, 절호의|general|golden opportunity=절호의 기회|The trade show is a golden opportunity to meet new buyers.|그 무역 박람회는 새 구매자를 만날 절호의 기회입니다.
+stamp|n.우표, 도장; v.도장을 찍다|office|postage stamp=우표;date stamp=날짜 도장|Please stamp the date on each document you receive.|받은 서류마다 날짜 도장을 찍어 주세요.
+guideline|n.지침|office|follow guidelines=지침을 따르다;safety guidelines=안전 지침|All writers must follow the company's style guidelines.|모든 작성자는 회사의 문체 지침을 따라야 합니다.
+envelope|n.봉투|office|self-addressed envelope=반송용 봉투|Return the completed survey in the enclosed envelope.|작성한 설문지는 동봉한 봉투에 넣어 반송해 주세요.
+knife|n.칼|food|a knife and fork=나이프와 포크|The chef sharpens every knife before the dinner service begins.|주방장은 저녁 영업 시작 전에 모든 칼을 갑니다.
+biological|adj.생물학의, 생물학적인|general|biological research=생물학 연구|The university opened a new center for biological research.|그 대학은 새 생물학 연구 센터를 열었습니다.
+consume|v.소비하다, 먹다|general|consume energy=에너지를 소비하다|The older heating system consumes far too much energy.|낡은 난방 시스템은 에너지를 지나치게 많이 소비합니다.
+luxury|n.사치(품), 호화; adj.고급의|hotel|luxury hotel=고급 호텔;luxury goods=사치품|The developer plans to build a luxury hotel by the beach.|그 개발업자는 해변에 고급 호텔을 지을 계획입니다.
+weekly|adj.매주의; adv.매주; n.주간지|office|weekly report=주간 보고서;weekly meeting=주간 회의|The weekly staff meeting has been moved to Tuesday.|주간 직원 회의가 화요일로 옮겨졌습니다.
+wherever|conj.어디에 ~하든, ~하는 곳 어디든|function|wherever possible=가능한 곳이면 어디든|You can check your account wherever you have internet access.|인터넷이 연결되는 곳이면 어디서든 계정을 확인할 수 있습니다.
+bite|v.물다; n.한 입|food|have a bite to eat=간단히 먹다|Shall we have a bite to eat before the show?|공연 전에 간단히 뭐 좀 먹을까요?
+printer|n.프린터, 인쇄업자|office|color printer=컬러 프린터;printer paper=인쇄 용지|The printer on the third floor is out of toner again.|3층 프린터의 토너가 또 떨어졌습니다.
+firstly|adv.첫째로|general||Firstly, I would like to thank everyone for coming today.|첫째로, 오늘 참석해 주신 모든 분께 감사드립니다.
+anxious|adj.불안해하는, 간절히 바라는|general|be anxious about=~을 걱정하다;be anxious to=~하기를 간절히 바라다|The client is anxious to receive the final design.|고객은 최종 디자인을 받기를 몹시 기다리고 있습니다.
+adventure|n.모험|travel|adventure tour=모험 관광|The travel agency specializes in outdoor adventure tours.|그 여행사는 야외 모험 관광을 전문으로 합니다.
+fence|n.울타리|facility|put up a fence=울타리를 치다|A temporary fence was put up around the construction site.|공사 현장 주위에 임시 울타리가 세워졌습니다.
+exhaust|v.지치게 하다, 다 써 버리다; n.배기가스|general|exhaust supplies=비품을 다 써 버리다;be exhausted=녹초가 되다|The team was exhausted after preparing for the trade show all week.|팀은 일주일 내내 박람회를 준비한 뒤 녹초가 되었습니다.
+attraction|n.관광 명소, 매력|travel|tourist attraction=관광 명소|The old lighthouse is the town's most popular tourist attraction.|그 오래된 등대는 마을에서 가장 인기 있는 관광 명소입니다.
+ocean|n.대양, 바다|general|ocean view=바다 전망;ocean freight=해상 운송|Every room on the upper floors has an ocean view.|위층의 모든 객실에서는 바다가 보입니다.
+quietly|adv.조용히|general|quietly leave=조용히 자리를 뜨다|Please close the door quietly while the training is in session.|교육이 진행되는 동안에는 문을 조용히 닫아 주세요.
+castle|n.성|travel|castle tour=성 견학|Our sightseeing package includes admission to the medieval castle.|관광 상품에는 중세 성 입장권이 포함되어 있습니다.
+veteran|n.베테랑, 참전 용사; adj.노련한|general|veteran employee=고참 직원|A veteran sales manager will train the new representatives.|노련한 영업 관리자가 신입 영업 사원을 교육합니다.
+reflection|n.반영, 비친 모습, 숙고|general|a reflection of=~의 반영|The rise in complaints is a reflection of our staff shortage.|불만 증가는 우리의 인력 부족이 반영된 결과입니다.
+nerve|n.신경, 용기|general|get on one's nerves=신경을 건드리다|The constant drilling next door was getting on everyone's nerves.|옆에서 계속되는 드릴 소리가 모두의 신경을 건드리고 있었습니다.
+determination|n.결의, 투지; 결정|general|determination to=~하려는 의지|Her determination to succeed impressed the entire hiring panel.|성공하려는 그녀의 의지는 채용 위원 전원에게 깊은 인상을 주었습니다.
+altogether|adv.완전히, 모두 합쳐|general|altogether different=전혀 다른|Altogether, the three branches sold nearly a thousand units.|세 지점을 모두 합쳐 거의 천 대를 판매했습니다.
+fiction|n.소설, 허구|general|science fiction=공상 과학 소설|The library's new arrivals include several works of historical fiction.|도서관의 신착 도서에는 역사 소설 몇 권이 포함되어 있습니다.
+carpet|n.카펫|facility|carpet cleaning=카펫 청소|The carpet in the reception area will be replaced this weekend.|이번 주말에 안내 구역의 카펫을 교체합니다.
+cluster|n.무리, 송이; v.무리를 이루다|general|a cluster of=~의 무리|A cluster of small shops has opened near the new station.|새 역 근처에 작은 가게들이 한데 모여 문을 열었습니다.
+confusion|n.혼란, 혼동|general|avoid confusion=혼란을 피하다|To avoid confusion, please label each box clearly.|혼동을 피하려면 각 상자에 라벨을 분명히 붙여 주세요.
+hurry|v.서두르다; n.서두름|general|in a hurry=급히;hurry up=서두르다|There is no need to hurry because the train is delayed.|열차가 지연되어 서두를 필요가 없습니다.
+logic|n.논리|general|the logic behind=~의 논리적 근거|I do not understand the logic behind the new seating plan.|새 좌석 배치의 논리적 근거를 이해할 수 없습니다.
+controversial|adj.논란이 많은|advanced|controversial issue=논란이 되는 문제|The decision to remove free parking proved highly controversial.|무료 주차를 없애기로 한 결정은 큰 논란이 되었습니다.
+raw|adj.날것의, 가공하지 않은|manufacturing|raw materials=원자재;raw data=원자료|The price of raw materials has increased sharply this year.|올해 원자재 가격이 급등했습니다.
+grammar|n.문법|education|grammar check=문법 검사|Please check the grammar and spelling before sending the proposal.|제안서를 보내기 전에 문법과 철자를 확인해 주세요.
+revise|v.수정하다, 개정하다|office|revised schedule=변경된 일정;revise a draft=초안을 수정하다|The revised schedule will be emailed to all participants.|변경된 일정은 모든 참가자에게 이메일로 발송됩니다.
+hint|n.힌트, 암시, 조언; v.넌지시 말하다|general|hint at=~을 암시하다|The director hinted at possible changes to the bonus system.|이사는 상여금 제도가 바뀔 수 있음을 내비쳤습니다.
+hook|n.고리, 갈고리; v.걸다|general|coat hook=옷걸이 고리;off the hook=(전화기가) 잘못 놓인|Please hang your coat on one of the hooks by the door.|코트는 문 옆 고리에 걸어 주세요.
+bell|n.종, 벨|general|ring a bell=종을 울리다, 낯익게 들리다|The shop has a small bell that rings when customers enter.|그 가게에는 손님이 들어올 때 울리는 작은 종이 있습니다.
+liquid|n.액체; adj.액체의|manufacturing|liquid soap=물비누|Liquids over a certain size are not allowed in carry-on bags.|일정 용량을 넘는 액체는 기내 수하물에 반입할 수 없습니다.
+panic|n.공황, 당황; v.당황하다|general|in a panic=허둥지둥|There is no need to panic if the screen suddenly goes black.|화면이 갑자기 꺼져도 당황할 필요 없습니다.
+uncle|n.삼촌, 아저씨|general||Mr. Costa took over the hardware store from his uncle.|코스타 씨는 삼촌에게서 철물점을 물려받았습니다.
+rice|n.쌀, 밥|food|a bowl of rice=밥 한 그릇|The curry is served with steamed rice and pickled vegetables.|카레는 밥과 절인 채소와 함께 나옵니다.
+slope|n.경사(지), 비탈|general|ski slope=스키 슬로프|The hotel is built on a gentle slope overlooking the bay.|그 호텔은 만이 내려다보이는 완만한 비탈에 지어졌습니다.
+happiness|n.행복|general|job happiness=직무 만족감|A comfortable workspace contributes to employee happiness.|편안한 업무 공간은 직원의 행복에 기여합니다.
+genuine|adj.진짜의, 진심의|advanced|genuine leather=천연 가죽;genuine interest=진심 어린 관심|These bags are made of genuine leather and come with a warranty.|이 가방은 천연 가죽으로 만들었으며 품질 보증이 됩니다.
+vessel|n.선박, 그릇, 혈관|logistics|cargo vessel=화물선|The cargo vessel was unable to dock because of high waves.|높은 파도 때문에 화물선이 접안하지 못했습니다.
+verb|n.동사|education|action verbs=동작 동사|Start each item on your résumé with a strong verb.|이력서의 각 항목은 강한 동사로 시작하세요.
+reckon|v.생각하다, 추산하다|general|reckon with=~을 고려하다|I reckon the repairs will take about three days.|수리에 3일 정도 걸릴 것 같습니다.
+silly|adj.어리석은, 우스꽝스러운|general|silly question=바보 같은 질문|No question is too silly to ask during your first week.|입사 첫 주에는 어떤 질문도 바보 같은 질문이 아닙니다.
+transportation|n.교통(수단), 수송|transport|public transportation=대중교통|Free transportation is provided between the hotel and the convention center.|호텔과 컨벤션 센터 사이에 무료 교통편이 제공됩니다.
+harbor|n.항구; v.(생각을) 품다|travel|harbor cruise=항구 유람선|Our office windows look out over the harbor.|우리 사무실 창문에서는 항구가 내려다보입니다.
+comedy|n.희극, 코미디|general|comedy show=코미디 공연|The local theater is showing a new comedy this month.|지역 극장에서는 이달에 새 희극을 공연합니다.
+chase|v.뒤쫓다, 추구하다; n.추격|general|chase down=추적해 받아 내다|I spent the afternoon chasing down overdue payments.|연체 대금을 받아 내느라 오후를 다 보냈습니다.
+storage|n.저장, 보관, 저장 장치|logistics|storage space=보관 공간;storage room=창고|The new office has plenty of storage space for supplies.|새 사무실에는 비품 보관 공간이 넉넉합니다.
+universe|n.우주|general||The science museum has a popular exhibit about the universe.|과학관에는 우주에 관한 인기 전시가 있습니다.
+horrible|adj.끔찍한, 지독한|general|horrible weather=끔찍한 날씨|We had horrible weather throughout the entire business trip.|출장 내내 날씨가 끔찍했습니다.
+sheep|n.양|general|a flock of sheep=양 떼|The wool in these sweaters comes from sheep raised in New Zealand.|이 스웨터의 양모는 뉴질랜드에서 기른 양에게서 얻습니다.
+lover|n.애호가, 연인|general|music lovers=음악 애호가;coffee lovers=커피 애호가|Coffee lovers will enjoy our weekend tasting event.|커피 애호가라면 주말 시음 행사가 즐거울 것입니다.
+rat|n.쥐|general|rat race=치열한 생존 경쟁|The inspector checked the warehouse for signs of rats.|검사관은 창고에 쥐가 있는 흔적이 있는지 확인했습니다.
+portrait|n.초상(화), 인물 사진|general|portrait photography=인물 사진 촬영|A portrait of the company's founder hangs in the lobby.|로비에는 회사 창립자의 초상화가 걸려 있습니다.
+innocent|adj.무죄의, 순진한|general|innocent mistake=악의 없는 실수|Sending the file to the wrong team was an innocent mistake.|파일을 다른 팀에 보낸 것은 악의 없는 실수였습니다.
+substitute|n.대체물, 대리인; v.대신하다|general|substitute A for B=B 대신 A를 쓰다|You may substitute olive oil for butter in this recipe.|이 조리법에서는 버터 대신 올리브유를 써도 됩니다.
+supplement|n.보충(물), 부록; v.보충하다|general|supplement one's income=부수입을 올리다;dietary supplement=건강 보조 식품|Many students take part-time jobs to supplement their income.|많은 학생이 수입을 보충하려고 시간제 일을 합니다.
+adjustment|n.조정, 적응|general|make adjustments=조정하다;salary adjustment=급여 조정|We made a few adjustments to the floor plan.|평면도를 몇 군데 조정했습니다.
+reasonably|adv.합리적으로, 상당히, 꽤|general|reasonably priced=가격이 적당한|The café offers reasonably priced meals near the station.|그 카페는 역 근처에서 적당한 가격의 식사를 제공합니다.
+filter|n.필터, 여과기; v.거르다|manufacturing|water filter=정수 필터;filter out=걸러 내다|The air filter should be replaced every three months.|공기 필터는 3개월마다 교체해야 합니다.
+flexible|adj.유연한, 융통성 있는|hr|flexible schedule=탄력 근무 일정;flexible hours=유연 근무 시간|The position offers a flexible schedule and remote work options.|그 직책은 탄력 근무와 원격 근무를 선택할 수 있습니다.
+abstract|adj.추상적인; n.초록, 요약문|advanced|abstract art=추상 미술|Please submit a short abstract of your presentation by June.|발표 내용의 짧은 초록을 6월까지 제출해 주세요.
+tent|n.천막, 텐트|general|set up a tent=천막을 치다|A large tent will be set up in case it rains.|비가 올 경우에 대비해 대형 천막을 설치합니다.
+precise|adj.정확한, 정밀한|advanced|precise measurements=정밀한 치수|The machine can cut metal with precise measurements.|그 기계는 정밀한 치수로 금속을 절단할 수 있습니다.
+distant|adj.먼, 거리가 있는|general|in the distant future=먼 훗날에|From the rooftop, you can see the distant mountains.|옥상에서는 먼 산이 보입니다.
+stranger|n.낯선 사람|general|a complete stranger=생판 모르는 사람|Networking events make it easier to talk to strangers.|교류 행사는 처음 보는 사람과 대화하기 쉽게 해 줍니다.
+shade|n.그늘, 색조; v.그늘지게 하다|general|in the shade=그늘에서;a shade of blue=파란색 계열|The paint is available in several shades of green.|그 페인트는 여러 가지 녹색 계열로 나옵니다.
+grain|n.곡물, 낟알|food|whole grain=통곡물|The bakery uses whole grain flour in most of its bread.|그 빵집은 대부분의 빵에 통곡물 가루를 씁니다.
+situate|v.위치시키다|facility|be situated in=~에 위치해 있다|The hotel is conveniently situated near the international airport.|그 호텔은 국제공항 근처의 편리한 곳에 있습니다.
+summarize|v.요약하다|office|to summarize=요약하자면|Could you summarize the main points of the report?|보고서의 요점을 정리해 주시겠어요?
+leap|v.뛰어오르다; n.도약, 급증|general|a leap in=~의 급증|The company reported a huge leap in online sales.|회사는 온라인 매출이 크게 뛰었다고 발표했습니다.
+snap|v.탁 부러지다, 딸깍 끼우다; adj.성급한|general|snap a photo=사진을 찍다|The two plastic parts snap together without any tools.|두 플라스틱 부품은 도구 없이 딸깍 끼워 맞춥니다.
+probability|n.확률, 가능성|finance|in all probability=아마도|There is a high probability that the meeting will run late.|회의가 늦게까지 이어질 가능성이 높습니다.
+leather|n.가죽|manufacturing|leather goods=가죽 제품|The store is famous for its handmade leather goods.|그 가게는 수제 가죽 제품으로 유명합니다.
+uncertainty|n.불확실성|finance|economic uncertainty=경제 불확실성|Economic uncertainty has led many firms to delay investment.|경제 불확실성 때문에 많은 기업이 투자를 미루고 있습니다.
+swear|v.맹세하다, 욕하다|general|swear by=~을 굳게 믿다|Several of my coworkers swear by this scheduling app.|동료 몇 명은 이 일정 관리 앱을 적극 신뢰합니다.
+refugee|n.난민|general|refugee camp=난민촌|The charity helps refugees find housing and employment.|그 자선 단체는 난민이 집과 일자리를 구하도록 돕습니다.
+shore|n.해안, 물가|travel|off shore=앞바다에|The restaurant is located on the north shore of the lake.|그 식당은 호수의 북쪽 물가에 있습니다.
+monthly|adj.매달의; adv.매달; n.월간지|finance|monthly fee=월 요금;monthly report=월간 보고서|The monthly fee includes unlimited access to all classes.|월 요금에는 모든 수업의 무제한 수강이 포함됩니다.
+comprise|v.~으로 구성되다, 차지하다|advanced|be comprised of=~으로 구성되다|The course comprises ten lessons and a final project.|그 강좌는 10개의 수업과 최종 과제로 구성됩니다.
+stir|v.젓다, 불러일으키다|food|stir in=넣고 젓다|Stir the sauce gently while it heats.|소스를 데우는 동안 부드럽게 저어 주세요.
+excitement|n.흥분, 신남|general|create excitement=분위기를 띄우다|The announcement of the new store created a lot of excitement.|새 매장 발표에 큰 기대감이 일었습니다.
+sigh|v.한숨 쉬다; n.한숨|general|a sigh of relief=안도의 한숨|Everyone breathed a sigh of relief when the files were recovered.|파일이 복구되자 모두 안도의 한숨을 쉬었습니다.
+pregnancy|n.임신|hr|during pregnancy=임신 기간 중|The health plan covers medical checkups during pregnancy.|건강 보험은 임신 중 검진을 보장합니다.
+experimental|adj.실험적인, 실험의|tech|experimental stage=실험 단계|The solar-powered delivery cart is still at an experimental stage.|태양광 배송 카트는 아직 실험 단계에 있습니다.
+institutional|adj.기관의, 제도의|advanced|institutional investor=기관 투자가|Institutional investors own more than half of the company's shares.|기관 투자가들이 회사 주식의 절반 이상을 보유합니다.
+slice|n.(얇은) 조각; v.얇게 썰다|food|a slice of=~ 한 조각|Each guest received a slice of cake after the speeches.|연설이 끝난 뒤 모든 손님이 케이크 한 조각씩을 받았습니다.
+wander|v.거닐다, 돌아다니다|travel|wander around=여기저기 돌아다니다|Visitors are free to wander around the garden after the tour.|방문객은 견학 후 정원을 자유롭게 거닐 수 있습니다.
+empire|n.제국, 거대 기업|general|business empire=거대 기업 집단|She built a small food stall into a restaurant empire.|그녀는 작은 음식 노점을 거대한 외식 기업으로 키웠습니다.
+subsequently|adv.그 후에|advanced||The product was recalled and subsequently redesigned.|그 제품은 회수된 후 다시 설계되었습니다.
+gentle|adj.온화한, 부드러운, 완만한|general|gentle reminder=정중한 알림|This is a gentle reminder that your payment is due Friday.|납부 기한이 금요일임을 정중히 다시 알려 드립니다.
+attendance|n.출석, 참석(자 수)|meeting|attendance record=출석 기록;in attendance=참석한|Attendance at this year's conference was higher than expected.|올해 학회의 참석자 수는 예상보다 많았습니다.
+ownership|n.소유(권)|finance|change of ownership=소유권 변경|The restaurant has reopened under new ownership.|그 식당은 주인이 바뀌어 다시 문을 열었습니다.
+qualification|n.자격, 자격 요건|hr|academic qualifications=학력;job qualifications=직무 자격 요건|Her qualifications make her an ideal candidate for the position.|그녀의 자격 요건은 그 직책에 더없이 적합합니다.
+suspend|v.중단하다, 정지시키다|notice|suspend service=운행을 중단하다;suspend an account=계정을 정지하다|Bus service on this route will be suspended during the parade.|퍼레이드 동안 이 노선의 버스 운행이 중단됩니다.
+functional|adj.기능적인, 작동하는|general|fully functional=완전히 작동하는|The new website will be fully functional by Monday.|새 웹사이트는 월요일까지 완전히 정상 작동할 것입니다.
+voluntary|adj.자발적인, 임의의|hr|on a voluntary basis=자율적으로;voluntary retirement=희망퇴직|Attendance at the evening workshop is entirely voluntary.|저녁 워크숍 참석은 전적으로 자율입니다.
+pale|adj.옅은, 창백한|general|pale blue=옅은 파란색|The walls were painted pale yellow to make the room brighter.|방이 더 밝아 보이도록 벽을 연노란색으로 칠했습니다.
+stain|n.얼룩; v.얼룩지게 하다|general|coffee stain=커피 얼룩;stain-resistant=얼룩에 강한|The dry cleaner was able to remove the coffee stain completely.|세탁소는 커피 얼룩을 완전히 제거할 수 있었습니다.
+athlete|n.운동선수|general|professional athlete=프로 선수|A professional athlete will appear in our next commercial.|다음 광고에는 프로 선수가 출연합니다.
+organic|adj.유기농의, 유기의|food|organic produce=유기농 농산물|The supermarket has expanded its section of organic produce.|그 슈퍼마켓은 유기농 농산물 코너를 확장했습니다.
+tongue|n.혀, 언어|general|mother tongue=모국어|Several of our interpreters speak Spanish as their mother tongue.|우리 통역사 중 몇 명은 스페인어가 모국어입니다.
+server|n.(컴퓨터) 서버, (식당) 종업원|tech|web server=웹 서버|The server will be restarted at midnight for an update.|업데이트를 위해 자정에 서버를 다시 시작합니다.
+structural|adj.구조의, 구조적인|facility|structural damage=구조적 손상|An engineer confirmed that there was no structural damage.|기술자는 구조적 손상이 없음을 확인했습니다.
+website|n.웹사이트|tech|company website=회사 웹사이트|The application form can be downloaded from our website.|지원서 양식은 저희 웹사이트에서 내려받을 수 있습니다.
+fool|n.바보; v.속이다|general|make a fool of oneself=웃음거리가 되다|Do not be fooled by emails that ask for your password.|비밀번호를 요구하는 이메일에 속지 마세요.
+alongside|prep.~와 나란히, ~와 함께|function|work alongside=~와 함께 일하다|New hires will work alongside experienced technicians for a month.|신입 사원은 한 달간 숙련 기술자와 함께 일합니다.
+unite|v.연합하다, 통합하다|general|unite to=힘을 합쳐 ~하다|Local businesses united to raise money for the new playground.|지역 업체들이 힘을 합쳐 새 놀이터 기금을 모았습니다.
+gently|adv.부드럽게, 살살|general|gently remind=넌지시 일깨우다|Gently place the glass items at the top of the box.|유리 제품은 상자 맨 위에 살며시 놓으세요.
+compute|v.계산하다, 산출하다|tech|compute the total=총액을 산출하다|The software will compute your total based on the hours entered.|입력한 시간을 바탕으로 소프트웨어가 총액을 계산합니다.
+wipe|v.닦다|facility|wipe down=닦아 내다;wipe out=없애 버리다|Please wipe down the exercise equipment after each use.|운동 기구는 사용 후 매번 닦아 주세요.
+weird|adj.이상한, 기묘한|general|weird noise=이상한 소리|The air conditioner has been making a weird noise since morning.|아침부터 에어컨에서 이상한 소리가 납니다.
+gaze|v.응시하다; n.시선|general|gaze at=~을 바라보다|Tourists stood gazing at the view from the observation deck.|관광객들은 전망대에 서서 경치를 바라보았습니다.
+fade|v.바래다, 서서히 사라지다|general|fade away=서서히 사라지다|The sign has faded and needs to be repainted.|간판의 색이 바래서 다시 칠해야 합니다.
+cough|v.기침하다; n.기침|general|cough medicine=기침약|If you have a bad cough, please consider working from home.|기침이 심하면 재택근무를 고려해 주세요.
+hypothesis|n.가설|advanced|test a hypothesis=가설을 검증하다|The sales data support our hypothesis about weekend shoppers.|판매 자료는 주말 쇼핑객에 관한 우리의 가설을 뒷받침합니다.
+royal|adj.왕실의|general|royal family=왕실|The city tour includes a visit to the former royal palace.|시내 관광에는 옛 왕궁 방문이 포함됩니다.
+theoretical|adj.이론적인|education|theoretical knowledge=이론적 지식|The course combines theoretical knowledge with practical training.|그 과정은 이론 지식과 실무 교육을 결합합니다.
+curtain|n.커튼, (무대의) 막|hotel|draw the curtains=커튼을 치다|The hotel room has thick curtains that block the morning sun.|그 호텔 객실에는 아침 햇살을 가려 주는 두꺼운 커튼이 있습니다.
+mayor|n.시장|general|deputy mayor=부시장|The mayor will cut the ribbon at the library's reopening.|시장이 도서관 재개관식에서 테이프를 자를 것입니다.
+darkness|n.어둠|general|in darkness=어둠 속에|The power failure left the entire floor in darkness.|정전으로 층 전체가 어둠에 잠겼습니다.
+aunt|n.이모, 고모, 숙모|general||Ms. Nair's aunt founded the flower shop thirty years ago.|나이르 씨의 이모가 30년 전에 그 꽃집을 열었습니다.
+tournament|n.토너먼트, 대회|general|golf tournament=골프 대회|Our annual golf tournament raises money for local schools.|연례 골프 대회는 지역 학교를 위한 기금을 모읍니다.
+registration|n.등록|reservation|registration fee=등록비;online registration=온라인 등록|Online registration for the seminar closes on Friday.|세미나 온라인 등록은 금요일에 마감됩니다.
+fragment|n.조각, 파편|general|glass fragments=유리 파편|Carefully remove all glass fragments before using the machine.|기계를 사용하기 전에 유리 파편을 모두 조심해서 제거하세요.
+listener|n.청취자, 듣는 사람|general|a good listener=남의 말을 잘 듣는 사람|A good listener can often prevent small problems from growing.|남의 말을 잘 듣는 사람은 작은 문제가 커지는 것을 막곤 합니다.
+immigration|n.이민, 출입국 심사|travel|immigration office=출입국 관리소;pass through immigration=입국 심사를 통과하다|Please have your passport ready when you reach immigration.|입국 심사대에 도착하면 여권을 준비해 주세요.
+tender|adj.부드러운, 연한; n.입찰|contract|invite tenders=입찰을 공고하다|The city invited tenders for the construction of a new library.|시는 새 도서관 건설 입찰을 공고했습니다.
+density|n.밀도|general|population density=인구 밀도|The area's high population density makes it ideal for a store.|그 지역은 인구 밀도가 높아 매장을 내기에 적합합니다.
+ugly|adj.보기 흉한|general||The new fence hides the ugly view of the parking lot.|새 울타리가 주차장의 보기 흉한 광경을 가려 줍니다.
+module|n.(학습) 단원, 모듈|education|training module=교육 모듈|Employees must complete all four training modules by June.|직원은 6월까지 네 개의 교육 모듈을 모두 이수해야 합니다.
+faithfully|adv.충실히|email|Yours faithfully=(편지 끝 인사) 그럼 이만 줄입니다|She has faithfully served our customers for over twenty years.|그녀는 20년 넘게 충실히 고객을 응대해 왔습니다.
+autumn|n.가을|general|in autumn=가을에|The new clothing collection will arrive in stores this autumn.|새 의류 컬렉션은 올가을 매장에 들어옵니다.
+cheek|n.뺨, 볼|general||The actor kissed his mother on the cheek after the premiere.|그 배우는 시사회 후 어머니의 뺨에 입을 맞췄습니다.
+attachment|n.첨부 파일, 부착물, 애착|email|email attachment=이메일 첨부 파일|Please see the attachment for a detailed price list.|자세한 가격표는 첨부 파일을 확인해 주세요.
+holder|n.소지자, 보유자, 받침대|general|ticket holder=입장권 소지자;cardholder=카드 소지자|Only ticket holders will be allowed into the exhibition hall.|입장권 소지자만 전시장에 입장할 수 있습니다.
+solar|adj.태양의|tech|solar panel=태양광 패널;solar energy=태양 에너지|The factory installed solar panels to lower its electricity costs.|그 공장은 전기 요금을 낮추기 위해 태양광 패널을 설치했습니다.
+grin|v.활짝 웃다; n.함박웃음|general|with a grin=활짝 웃으며|He walked into the office with a big grin after the interview.|그는 면접 후 함박웃음을 지으며 사무실에 들어왔습니다.
+rose|n.장미|general|a bouquet of roses=장미 꽃다발|A bouquet of roses was sent to the retiring receptionist.|퇴직하는 안내 직원에게 장미 꽃다발이 전달되었습니다.
+noun|n.명사|education|proper noun=고유 명사|Every proper noun in the document should begin with a capital letter.|문서의 모든 고유 명사는 대문자로 시작해야 합니다.
+fortunate|adj.운 좋은, 다행인|general|be fortunate to=다행히 ~하다|We are fortunate to have such a talented team.|이렇게 재능 있는 팀이 있어 다행입니다.
+alright|adj.괜찮은; adv.좋아(all right의 비격식 표기)|general||Is it alright if I leave a little early today?|오늘 조금 일찍 퇴근해도 괜찮을까요?
+lazy|adj.게으른, 한가로운|general|a lazy afternoon=나른한 오후|The resort is perfect for a lazy weekend by the pool.|그 리조트는 수영장 옆에서 느긋한 주말을 보내기에 완벽합니다.
+hello|int.안녕하세요, 여보세요|general|say hello to=~에게 안부를 전하다|Hello, this is Minji calling from the accounting department.|안녕하세요, 회계 부서의 민지입니다.
+hunger|n.배고픔, 굶주림|general|world hunger=세계 기아|The food drive aims to reduce hunger in our community.|그 식품 기부 행사는 지역 사회의 굶주림을 줄이는 것이 목표입니다.
+insure|v.보험에 들다|finance|insure A against B=B에 대비해 A를 보험에 들다|You should insure the package if its contents are valuable.|내용물이 귀중하다면 소포에 보험을 드는 것이 좋습니다.
+ashamed|adj.부끄러운|general|be ashamed of=~을 부끄러워하다|There is no reason to be ashamed of asking for help.|도움을 요청하는 것을 부끄러워할 이유는 없습니다.
+found|v.설립하다|general|be founded in=~에 설립되다|The company was founded in 1998 by two college friends.|그 회사는 1998년에 대학 친구 두 명이 설립했습니다.
+blog|n.블로그; v.블로그에 글을 쓰다|tech|company blog=회사 블로그|Read our company blog for tips on saving energy at home.|가정 에너지 절약 요령은 회사 블로그에서 확인하세요.
+thirst|n.갈증, 갈망|general|a thirst for knowledge=지식욕|Her thirst for knowledge led her to take evening courses.|그녀는 배움에 대한 갈망으로 야간 강좌를 들었습니다.
+the|det.그(정관사)|function|the same=같은 것;the more, the better=많을수록 좋다|Please return the key to the front desk when you check out.|체크아웃할 때 열쇠를 프런트에 반납해 주세요.
+be|v.~이다, 있다; aux.~하고 있다, ~되다|function|be able to=~할 수 있다|The store will be closed on Monday for inventory.|매장은 재고 조사를 위해 월요일에 문을 닫습니다.
+and|conj.그리고, ~와|function|both A and B=A와 B 둘 다|Both the manager and the assistant will attend the meeting.|관리자와 보조 직원 모두 회의에 참석합니다.
+of|prep.~의, ~ 중의|function|a list of=~의 목록;be aware of=~을 알고 있다|A copy of the revised contract is attached to this email.|수정된 계약서 사본이 이 이메일에 첨부되어 있습니다.
+to|prep.~로, ~에게; (부정사) ~하기 위해|function|look forward to -ing=~하기를 고대하다|We look forward to hearing from you soon.|곧 연락 주시기를 기대합니다.
+a|det.하나의(부정관사)|function|a few=몇몇;once a week=일주일에 한 번|Ms. Lee ordered a desk and two chairs for the new office.|이 씨는 새 사무실용으로 책상 하나와 의자 두 개를 주문했습니다.
+in|prep.~ 안에, ~에, (시간) ~ 후에|function|in advance=미리;interested in=~에 관심 있는|The manager will return in two hours.|관리자는 두 시간 후에 돌아옵니다.
+have|v.가지다, 먹다; aux.~해 왔다|function|have to=~해야 한다;have yet to=아직 ~하지 않았다|We have received more than fifty applications so far.|지금까지 50건이 넘는 지원서를 받았습니다.
+it|pron.그것, 가주어|function|it takes A to do=~하는 데 A가 걸리다|It takes about an hour to reach the airport by bus.|버스로 공항까지 가는 데 약 한 시간이 걸립니다.
+you|pron.당신(들)|function|thank you for=~해 주셔서 감사합니다|We will contact you as soon as your order is ready.|주문하신 상품이 준비되는 즉시 연락드리겠습니다.
+he|pron.그는|function|he or she=그 사람|Mr. Chen said he would send the figures by noon.|첸 씨는 정오까지 수치를 보내겠다고 말했습니다.
+for|prep.~을 위해, ~ 동안, ~에 대해|function|be responsible for=~을 담당하다;apply for=~에 지원하다|Ms. Lopez has been responsible for training new staff for years.|로페즈 씨는 수년간 신입 직원 교육을 담당해 왔습니다.
+they|pron.그들, 그것들|function||The printers were old, so they were replaced last week.|프린터들이 낡아서 지난주에 교체했습니다.
+not|adv.~않다, 아니다|function|not only A but also B=A뿐 아니라 B도|The offer is not valid after the end of March.|그 할인 혜택은 3월 말 이후에는 유효하지 않습니다.
+that|det.그, 저; pron.그것; conj.~라는 것|function|so that=~할 수 있도록;now that=이제 ~이므로|Please confirm that your address is correct.|주소가 정확한지 확인해 주세요.
+we|pron.우리|function||We are pleased to announce the opening of a new branch.|새 지점 개점을 알려 드리게 되어 기쁩니다.
+on|prep.~ 위에, (요일·날짜)에, ~에 관해|function|on time=제시간에;depend on=~에 달려 있다|The workshop will be held on Thursday in Room 302.|워크숍은 목요일 302호에서 열립니다.
+with|prep.~와 함께, ~을 가진|function|comply with=~을 준수하다;be familiar with=~에 익숙하다|All vendors must comply with our safety regulations.|모든 납품업체는 안전 규정을 준수해야 합니다.
+this|det.이; pron.이것|function|at this time=지금은|This coupon can be used at any of our locations.|이 쿠폰은 모든 지점에서 사용할 수 있습니다.
+I|pron.나는|function||I am writing to inquire about your catering services.|귀사의 출장 뷔페 서비스에 관해 문의드리려고 글을 씁니다.
+do|v.하다; aux.(의문·부정·강조)|function|do business with=~와 거래하다|Do you know when the shipment will arrive?|화물이 언제 도착하는지 아십니까?
+as|prep.~로서; conj.~할 때, ~때문에, ~처럼|function|as well as=~뿐 아니라;as soon as possible=가능한 한 빨리|Ms. Garcia joined the firm as a financial analyst.|가르시아 씨는 재무 분석가로 입사했습니다.
+at|prep.~에(시각·지점), ~의 비율로|function|at no cost=무료로;at least=적어도|The presentation will start at ten o'clock sharp.|발표는 10시 정각에 시작합니다.
+she|pron.그녀는|function||Ms. Kim said she would be late for the meeting.|김 씨는 회의에 늦을 것이라고 말했습니다.
+but|conj.그러나; prep.~을 제외하고|function|not A but B=A가 아니라 B;nothing but=오직|The hotel is small, but its service is excellent.|그 호텔은 작지만 서비스는 훌륭합니다.
+from|prep.~로부터, ~ 출신의|function|from A to B=A부터 B까지;benefit from=~로부터 이익을 얻다|The office is open from nine to six on weekdays.|사무실은 평일 9시부터 6시까지 운영합니다.
+by|prep.~까지, ~에 의해, ~함으로써|function|by the end of=~말까지;increase by=~만큼 증가하다|Please submit your expense report by Friday.|경비 보고서를 금요일까지 제출해 주세요.
+will|aux.~할 것이다; n.의지, 유언장|function|will be -ing=~하고 있을 것이다|The new branch will open in early September.|새 지점은 9월 초에 문을 엽니다.
+or|conj.또는, 그렇지 않으면|function|either A or B=A 또는 B|You may pay either online or at the front desk.|온라인이나 안내 데스크에서 결제할 수 있습니다.
+say|v.말하다, ~라고 쓰여 있다|general|say to=~에게 말하다;it says=~라고 적혀 있다|The sign says that parking is free on weekends.|표지판에는 주말에 주차가 무료라고 적혀 있습니다.
+go|v.가다, 진행되다|general|go ahead=진행하다;go over=검토하다|Let's go over the schedule one more time.|일정을 한 번 더 검토합시다.
+so|adv.그렇게, 매우; conj.그래서|function|so ~ that=너무 ~해서 …하다|The line was so long that many customers left.|줄이 너무 길어서 많은 고객이 그냥 갔습니다.
+all|det.모든; pron.모두|function|all of=~의 전부;at all=전혀|All employees are required to wear identification badges.|모든 직원은 사원증을 착용해야 합니다.
+if|conj.만약 ~라면, ~인지|function|if so=만약 그렇다면;even if=설령 ~라도|If the item is damaged, we will send a replacement.|상품이 파손되었으면 대체품을 보내 드리겠습니다.
+one|num.하나; pron.어떤 것, 사람|function|one of the+복수 명사=~ 중 하나|One of the elevators is currently out of service.|엘리베이터 중 한 대가 현재 운행 중지 상태입니다.
+would|aux.~일 것이다, ~하곤 했다|function|would like to=~하고 싶다;would rather=차라리 ~하겠다|I would like to reserve a table for six.|6인석을 예약하고 싶습니다.
+about|prep.~에 관해; adv.약|function|be concerned about=~을 걱정하다|The notice provides information about the new parking system.|그 공지는 새 주차 시스템에 관한 정보를 안내합니다.
+can|aux.~할 수 있다; n.깡통|function|can afford to=~할 여유가 있다|Members can borrow up to ten books at a time.|회원은 한 번에 책을 10권까지 빌릴 수 있습니다.
+which|pron.어느 것, (관계대명사) ~하는|function|of which=그중에서|The new model, which was released in May, has sold well.|5월에 출시된 새 모델은 잘 팔렸습니다.
+there|adv.거기에; (there is) ~이 있다|function|there is/are=~이 있다|There are several parking spaces behind the building.|건물 뒤에 주차 공간이 몇 개 있습니다.
+know|v.알다|general|let A know=A에게 알려 주다|Please let me know if you cannot attend.|참석할 수 없으면 알려 주세요.
+more|det.더 많은; adv.더|function|more than=~ 이상;no more than=겨우, ~까지만|We need more volunteers for the weekend event.|주말 행사에 자원봉사자가 더 필요합니다.
+get|v.얻다, 받다, ~하게 되다|general|get in touch with=~와 연락하다;get to=~에 도착하다|Did you get the email about the schedule change?|일정 변경에 관한 이메일을 받으셨어요?
+who|pron.누구, (관계대명사) ~하는 사람|function|those who=~하는 사람들|The employee who reported the problem received a gift card.|문제를 신고한 직원은 기프트 카드를 받았습니다.
+like|v.좋아하다; prep.~ 같은, ~처럼|function|would like to=~하고 싶다;feel like -ing=~하고 싶은 기분이다|Services like free delivery attract many new customers.|무료 배송 같은 서비스는 많은 신규 고객을 끌어들입니다.
+when|conj.~할 때; adv.언제|function|when it comes to=~에 관한 한|Please turn off your computer when you leave.|퇴근할 때 컴퓨터를 꺼 주세요.
+think|v.생각하다|general|think of=~을 생각하다;think over=숙고하다|I think we should postpone the launch until June.|출시를 6월까지 미뤄야 한다고 생각합니다.
+make|v.만들다, ~하게 하다|general|make a decision=결정하다;make sure=확실히 하다|We need to make a decision before the end of the day.|오늘 안으로 결정을 내려야 합니다.
+time|n.시간, 때, ~번|general|on time=제시간에;in time for=~에 늦지 않게|The shipment arrived just in time for the sale.|화물이 할인 행사에 딱 맞춰 도착했습니다.
+see|v.보다, 알다, 만나다|general|see if=~인지 알아보다;see attached=첨부 참조|I will see if the conference room is available.|회의실을 쓸 수 있는지 알아보겠습니다.
+what|pron.무엇, ~하는 것; det.무슨|function|what if=~하면 어쩌지|What we need now is a more detailed plan.|지금 우리에게 필요한 것은 더 상세한 계획입니다.
+up|adv.위로; prep.~ 위로|function|up to=~까지;set up=설치하다|Members can save up to thirty percent on rentals.|회원은 대여료를 최대 30퍼센트 절약할 수 있습니다.
+some|det.일부의, 약간의; pron.일부|function|some of=~ 중 일부|Some of the items in your order are out of stock.|주문하신 상품 중 일부가 품절입니다.
+other|adj.다른; pron.다른 것|function|other than=~ 외에;each other=서로|The store is open every day other than national holidays.|그 가게는 국경일 외에는 매일 문을 엽니다.
+out|adv.밖으로, 다 떨어진|function|out of stock=품절된;out of order=고장 난|The vending machine on this floor is out of order.|이 층의 자판기는 고장입니다.
+good|adj.좋은, 유효한; n.이익, (goods) 상품|general|be good at=~을 잘하다;be good for=~ 동안 유효하다|This voucher is good for six months from the date of issue.|이 상품권은 발행일로부터 6개월간 유효합니다.
+people|n.사람들|general|a number of people=많은 사람|More than two hundred people signed up for the race.|200명이 넘는 사람이 경주에 신청했습니다.
+year|n.해, 년|general|fiscal year=회계 연도;all year round=일 년 내내|Profits rose by eight percent compared with last year.|수익이 작년보다 8퍼센트 늘었습니다.
+take|v.가져가다, (시간이) 걸리다, 받다|general|take place=열리다;take part in=~에 참여하다|The orientation will take place in the main auditorium.|오리엔테이션은 대강당에서 열립니다.
+no|det.어떤 ~도 없는; adv.아니요|function|no later than=늦어도 ~까지;no longer=더 이상 ~않다|Applications must be received no later than June 30.|지원서는 늦어도 6월 30일까지 접수되어야 합니다.
+well|adv.잘; adj.건강한; n.우물|general|as well=또한;well in advance=훨씬 미리|Please book your flights well in advance.|항공편은 훨씬 미리 예약해 주세요.
+because|conj.~때문에|function|because of=~ 때문에|The picnic was moved indoors because it was raining.|비가 와서 야유회를 실내로 옮겼습니다.
+very|adv.매우; adj.바로 그|function|the very first=맨 처음의|The new intern is very eager to learn.|새 인턴은 배우려는 의욕이 매우 큽니다.
+just|adv.방금, 단지, 딱; adj.공정한|general|just in case=만일에 대비해|The guests have just arrived at the front desk.|손님들이 방금 안내 데스크에 도착했습니다.
+come|v.오다|general|come up with=~을 생각해 내다;come into effect=시행되다|The new regulations will come into effect next month.|새 규정은 다음 달부터 시행됩니다.
+could|aux.~할 수 있었다, (정중한 요청) ~해 주시겠어요|function|could you please=~해 주시겠어요|Could you please send me an updated price list?|최신 가격표를 보내 주시겠어요?
+work|v.일하다, 작동하다; n.일, 작품|office|work on=~을 작업하다;out of work=실직한|The air conditioner does not work in Room 5.|5호실의 에어컨이 작동하지 않습니다.
+use|v.사용하다; n.사용|general|make use of=~을 활용하다;in use=사용 중인|Guests may use the fitness center at no charge.|투숙객은 피트니스 센터를 무료로 이용할 수 있습니다.
+than|conj.~보다|function|rather than=~보다는;other than=~ 외에|The repairs took longer than we had expected.|수리는 예상보다 오래 걸렸습니다.
+now|adv.지금; conj.~이므로|general|from now on=앞으로는;by now=지금쯤|The museum is now accepting applications for volunteer guides.|박물관은 현재 자원봉사 안내원 지원을 받고 있습니다.
+then|adv.그때, 그다음에, 그러면|function|since then=그 이후로|Fill out the form and then give it to the receptionist.|양식을 작성한 다음 접수 직원에게 주세요.
+also|adv.또한|function|not only ~ but also=~뿐 아니라 …도|The hotel also offers a free airport shuttle.|그 호텔은 무료 공항 셔틀도 제공합니다.
+into|prep.~ 안으로, ~으로(변화)|function|look into=~을 조사하다;turn into=~으로 바뀌다|We will look into the cause of the billing error.|청구 오류의 원인을 조사하겠습니다.
+only|adv.오직; adj.유일한|function|only when=~할 때에만|This entrance is for employees only.|이 출입구는 직원 전용입니다.
+look|v.보다, ~해 보이다; n.모습|general|look forward to=~을 고대하다;look for=~을 찾다|The design team is looking for a new office space.|디자인팀은 새 사무 공간을 찾고 있습니다.
+want|v.원하다|general|want A to do=A가 ~하기를 원하다|The client wants us to change the color of the logo.|고객은 우리가 로고 색을 바꾸기를 원합니다.
+give|v.주다, (발표를) 하다|general|give a presentation=발표하다;give away=무료로 나눠 주다|Ms. Ahmed will give a presentation on market trends.|아메드 씨가 시장 동향에 관해 발표합니다.
+first|adj.첫 번째의; adv.먼저|general|first come, first served=선착순;at first=처음에는|Seats will be assigned on a first-come, first-served basis.|좌석은 선착순으로 배정됩니다.
+new|adj.새로운|general|brand new=완전 새것인;be new to=~이 처음이다|Since I am new to the area, could you recommend a bank?|이 지역이 처음인데 은행을 추천해 주시겠어요?
+way|n.방법, 길|general|on the way=가는 중;by way of=~을 거쳐|Online training is a convenient way to learn new skills.|온라인 교육은 새 기술을 배우는 편리한 방법입니다.
+find|v.찾다, 알게 되다|general|find out=알아내다|You can find the user manual on our website.|사용 설명서는 저희 웹사이트에서 찾을 수 있습니다.
+over|prep.~ 위에, ~ 넘게, ~ 동안; adv.끝난|function|over the past=지난 ~ 동안|Sales have doubled over the past three years.|지난 3년 동안 매출이 두 배가 되었습니다.
+any|det.어떤, 아무; pron.어느 것|function|in any case=어쨌든;if any=만약 있다면|Contact us if you have any questions about your bill.|청구서에 관해 질문이 있으면 연락 주세요.
+after|prep.~ 후에; conj.~한 뒤에|function|after all=결국;shortly after=직후에|A reception will be held immediately after the seminar.|세미나 직후에 리셉션이 열립니다.
+day|n.날, 하루, 낮|general|business day=영업일;the other day=며칠 전|Refunds are processed within three business days.|환불은 영업일 기준 3일 이내에 처리됩니다.
+where|adv.어디; conj.~하는 곳|function|the place where=~하는 장소|This is the room where the interviews will be held.|이곳이 면접이 진행될 방입니다.
+thing|n.것, 일, 물건|general|the first thing in the morning=아침에 가장 먼저|I will call the supplier first thing tomorrow morning.|내일 아침에 가장 먼저 공급업체에 전화하겠습니다.
+most|det.대부분의; adv.가장|function|most of=~의 대부분;at most=많아야|Most of our staff prefer the new work schedule.|직원 대부분이 새 근무 일정을 선호합니다.
+should|aux.~해야 한다, ~일 것이다|function|Should you have any questions=질문이 있으시면|All visitors should check in at the security desk.|모든 방문객은 보안 데스크에서 출입 등록을 해야 합니다.
+need|v.필요로 하다; n.필요|general|in need of=~이 필요한;need to=~해야 한다|The lobby is badly in need of a fresh coat of paint.|로비는 새로 페인트칠하는 것이 절실히 필요합니다.
+much|det.많은(불가산); adv.훨씬, 매우|function|too much=너무 많은;much+비교급=훨씬 더 ~한|The new process is much faster than the old one.|새 공정은 기존 것보다 훨씬 빠릅니다.
+right|adj.옳은, 오른쪽의; n.권리; adv.바로|general|right away=즉시;reserve the right to=~할 권리를 보유하다|We reserve the right to change the program without notice.|저희는 예고 없이 프로그램을 변경할 권리를 보유합니다.
+how|adv.어떻게, 얼마나|function|how to=~하는 방법|The video explains how to assemble the bookshelf.|그 영상은 책장 조립 방법을 설명합니다.
+back|adv.뒤로, 다시; n.뒤, 등; v.후원하다|general|call back=다시 전화하다;back up=백업하다|I will call you back after the meeting.|회의 후에 다시 전화드리겠습니다.
+mean|v.의미하다, 의도하다; adj.못된, 평균의|general|mean to=~할 작정이다|A green light means that the machine is ready.|초록색 불은 기계가 준비되었다는 뜻입니다.
+even|adv.~조차, 훨씬; adj.평평한, 짝수의|function|even though=비록 ~이지만;even if=설령 ~라도|The shop stays busy even during the winter months.|그 가게는 겨울철에도 붐빕니다.
+may|aux.~일지도 모른다, ~해도 된다|function|may well=아마 ~일 것이다|Passengers may board the train fifteen minutes before departure.|승객은 출발 15분 전부터 열차에 탑승할 수 있습니다.
+here|adv.여기에|function|here is=여기 ~이 있다|Here is the schedule for next week's training.|다음 주 교육 일정표입니다.
+many|det.많은(가산); pron.많은 것|function|a great many=대단히 많은;as many as=~만큼이나 많은|As many as five hundred people attended the fair.|박람회에는 500명이나 참석했습니다.
+such|det.그러한, 매우 ~한|function|such as=~와 같은;such a+명사=그렇게 ~한|Office supplies such as pens and paper are kept here.|펜과 종이 같은 사무용품은 이곳에 보관합니다.
+last|adj.지난, 마지막의; v.지속되다|general|at last=마침내;last longer=더 오래가다|The workshop will last approximately two hours.|워크숍은 약 2시간 동안 진행됩니다.
+child|n.아이, 자녀|general|child care=보육|Each child must be accompanied by an adult.|모든 아이는 성인과 동반해야 합니다.
+tell|v.말하다, 알려 주다|general|tell A to do=A에게 ~하라고 하다|Could you tell me where the nearest bank is?|가장 가까운 은행이 어디인지 알려 주시겠어요?
+really|adv.정말로|general||We really appreciate your help with the fundraiser.|모금 행사를 도와주셔서 정말 감사합니다.
+call|v.전화하다, 부르다; n.전화|office|call off=취소하다;on call=대기 중인|The outdoor concert was called off because of the storm.|폭풍 때문에 야외 음악회가 취소되었습니다.
+before|prep.~ 전에; conj.~하기 전에|function|the day before=전날|Please review the contract carefully before you sign it.|서명하기 전에 계약서를 꼼꼼히 검토해 주세요.
+company|n.회사; 동행|office|parent company=모회사;in the company of=~와 함께|Our company has been in business for over forty years.|우리 회사는 40년 넘게 영업해 왔습니다.
+through|prep.~을 통해, ~까지; adv.끝까지|function|Monday through Friday=월요일부터 금요일까지|The office is open Monday through Friday.|사무실은 월요일부터 금요일까지 운영합니다.
+down|adv.아래로; prep.~ 아래로; adj.작동 중지된|function|break down=고장 나다;cut down on=~을 줄이다|The network will be down for one hour tonight.|오늘 밤 한 시간 동안 네트워크가 중단됩니다.
+show|v.보여 주다; n.공연, 전시회|general|show up=나타나다;trade show=무역 박람회|The chart shows a steady rise in online orders.|그 도표는 온라인 주문의 꾸준한 증가를 보여 줍니다.
+life|n.삶, 생명, 수명|general|shelf life=유통 기한;work-life balance=일과 삶의 균형|The new battery has a much longer life.|새 배터리는 수명이 훨씬 깁니다.
+man|n.남자, 사람; v.인력을 배치하다|general||The man at the information desk gave us a map.|안내 데스크의 남자가 우리에게 지도를 주었습니다.
+change|v.바꾸다; n.변화, 잔돈|general|make a change=변경하다;exact change=정확한 잔돈|Please notify us of any change of address.|주소가 변경되면 알려 주세요.
+place|n.장소; v.놓다, (주문을) 하다|general|place an order=주문하다;in place of=~ 대신에|You can place an order by phone or online.|전화나 온라인으로 주문하실 수 있습니다.
+long|adj.긴; adv.오래; v.갈망하다|general|as long as=~하는 한;long-term=장기의|You may keep the sample as long as you return it by May.|5월까지 반납한다면 샘플을 계속 가지고 있어도 됩니다.
+between|prep.~ 사이에|function|between A and B=A와 B 사이에|The bank is located between the pharmacy and the bakery.|은행은 약국과 빵집 사이에 있습니다.
+feel|v.느끼다|general|feel free to=자유롭게 ~하다|Please feel free to ask questions at any time.|언제든지 편하게 질문해 주세요.
+too|adv.너무, 또한|function|too ~ to=너무 ~해서 …할 수 없다|The box is too heavy to carry by yourself.|그 상자는 혼자 옮기기에는 너무 무겁습니다.
+still|adv.여전히; adj.가만히 있는|function|still have to=아직 ~해야 한다|We are still waiting for the final approval.|우리는 아직 최종 승인을 기다리고 있습니다.
+problem|n.문제|general|solve a problem=문제를 해결하다|A technician was sent to solve the problem.|문제를 해결하기 위해 기술자가 파견되었습니다.
+write|v.쓰다|office|write down=적어 두다;in writing=서면으로|All complaints should be submitted in writing, so please write clearly.|모든 불만 사항은 서면으로 제출해야 하니 알아보기 쉽게 써 주세요.
+same|adj.같은; pron.같은 것|function|the same as=~와 같은|Your new password cannot be the same as the old one.|새 비밀번호는 이전 것과 같을 수 없습니다.
+lot|n.많음, 부지, 제품 한 묶음|general|a lot of=많은;parking lot=주차장|The north parking lot will be closed for repaving.|북쪽 주차장은 재포장 공사로 폐쇄됩니다.
+great|adj.큰, 훌륭한|general|a great deal of=많은 양의|The volunteers put a great deal of effort into the event.|자원봉사자들은 행사에 많은 노력을 기울였습니다.
+try|v.노력하다, 시도하다; n.시도|general|try to=~하려고 노력하다;try on=입어 보다|Customers may try on the shoes before purchasing them.|고객은 구매 전에 신발을 신어 볼 수 있습니다.
+leave|v.떠나다, 남기다; n.휴가|hr|sick leave=병가;on leave=휴가 중인|Ms. Ito is on leave until the end of the month.|이토 씨는 이달 말까지 휴가 중입니다.
+number|n.수, 번호; v.번호를 매기다|general|a number of=여러, 많은;the number of=~의 수|A number of employees have requested flexible hours.|여러 직원이 유연 근무를 신청했습니다.
+both|det.둘 다의; pron.둘 다|function|both A and B=A와 B 둘 다|Both candidates have experience in hotel management.|두 지원자 모두 호텔 관리 경력이 있습니다.
+own|adj.자신의; v.소유하다|general|on one's own=혼자 힘으로|Trainees will soon be able to handle calls on their own.|교육생들은 곧 혼자서 전화를 처리할 수 있을 것입니다.
+part|n.부분, 부품|general|take part in=~에 참여하다;spare parts=예비 부품|The replacement part will arrive on Thursday.|교체 부품은 목요일에 도착합니다.
+point|n.요점, 점, 시점; v.가리키다|general|point out=지적하다;point of view=관점|The auditor pointed out several errors in the records.|감사인은 기록에서 여러 오류를 지적했습니다.
+little|adj.작은, 거의 없는; adv.거의 ~않다|function|a little=약간;little by little=조금씩|There is little time left before the deadline.|마감까지 남은 시간이 거의 없습니다.
+help|v.돕다; n.도움|general|help A (to) do=A가 ~하도록 돕다;cannot help -ing=~하지 않을 수 없다|This guide will help you set up your new printer.|이 안내서는 새 프린터 설치에 도움이 됩니다.
+ask|v.묻다, 요청하다|general|ask for=~을 요청하다;ask A to do=A에게 ~해 달라고 하다|Passengers are asked to remain seated until the bus stops.|승객은 버스가 멈출 때까지 자리에 앉아 계시기 바랍니다.
+meet|v.만나다, (요건·기한을) 충족하다|office|meet a deadline=마감을 지키다;meet requirements=요건을 충족하다|We worked late to meet the deadline.|우리는 마감을 지키려고 늦게까지 일했습니다.
+start|v.시작하다; n.시작|general|start up=창업하다;from the start=처음부터|The new manager will start work on Monday.|새 관리자는 월요일부터 근무를 시작합니다.
+talk|v.이야기하다; n.대화, 강연|meeting|talk about=~에 관해 이야기하다;give a talk=강연하다|Let's talk about the budget after lunch.|점심 후에 예산에 관해 이야기합시다.
+something|pron.어떤 것, 무언가|function|something like=~ 비슷한 것|Is there something I can do to help?|제가 도울 일이 있을까요?
+put|v.놓다, 두다|general|put off=연기하다;put together=준비하다, 조립하다|The meeting was put off until next Wednesday.|회의가 다음 주 수요일로 연기되었습니다.
+another|det.또 다른; pron.또 하나|function|one another=서로;another+기간=~ 더|We will need another two weeks to finish the report.|보고서를 끝내려면 2주가 더 필요합니다.
+become|v.~이 되다, 어울리다|general|become aware of=~을 알게 되다|Ms. Shah has become one of our most successful agents.|샤 씨는 우리의 가장 성공적인 중개인 중 한 명이 되었습니다.
+interest|n.관심, 이자, 이익; v.흥미를 끌다|bank|interest rate=이자율;be interested in=~에 관심 있다|The bank has lowered its interest rate on car loans.|그 은행은 자동차 대출 이자율을 낮췄습니다.
+country|n.나라, 시골|general|across the country=전국에서|The retailer has over ninety stores across the country.|그 소매업체는 전국에 90개가 넘는 매장이 있습니다.
+old|adj.오래된, 나이 든, ~살의|general|five-year-old=다섯 살의, 5년 된|The old equipment will be donated to a local school.|낡은 장비는 지역 학교에 기증합니다.
+each|det.각각의; pron.각자|function|each other=서로;each of=~ 각각|Each participant will receive a certificate of completion.|참가자마다 수료증을 받습니다.
+school|n.학교|education|business school=경영 대학원|The company sponsors a cooking class at a local school.|회사는 지역 학교의 요리 수업을 후원합니다.
+late|adj.늦은; adv.늦게|general|late fee=연체료;no later than=늦어도 ~까지|A late fee will be added to overdue accounts.|연체 계정에는 연체료가 부과됩니다.
+high|adj.높은; adv.높이|general|high demand=많은 수요;highly recommend=적극 추천하다|Our rental bikes are in high demand during the summer.|우리 대여 자전거는 여름에 수요가 많습니다.
+different|adj.다른, 다양한|general|be different from=~와 다르다|The final design is quite different from the first draft.|최종 디자인은 초안과 상당히 다릅니다.
+off|adv.떨어져, 꺼진; prep.~에서 벗어나|function|day off=쉬는 날;take off=이륙하다|Members get fifteen percent off all purchases.|회원은 모든 구매에서 15퍼센트를 할인받습니다.
+next|adj.다음의; adv.다음에|general|next to=~ 옆에|The supply closet is next to the copy room.|비품 창고는 복사실 옆에 있습니다.
+end|n.끝; v.끝나다|general|end up -ing=결국 ~하게 되다;at the end of=~ 말에|The promotion ends at midnight on Sunday.|판촉 행사는 일요일 자정에 끝납니다.
+live|v.살다; adj.생방송의; adv.생중계로|general|live music=라이브 음악;live up to=~에 부응하다|The restaurant offers live music on weekends.|그 식당은 주말에 라이브 음악을 제공합니다.
+why|adv.왜|function|the reason why=~한 이유|Can you explain why the order was canceled?|주문이 왜 취소되었는지 설명해 주시겠어요?
+while|conj.~하는 동안, 반면에; n.잠시|function|for a while=잠시 동안;while -ing=~하면서|Please do not use your phone while driving.|운전 중에는 휴대전화를 사용하지 마세요.
+world|n.세계|general|around the world=전 세계에서|Our products are sold in over thirty countries around the world.|우리 제품은 전 세계 30여 개국에서 판매됩니다.
+week|n.주, 1주일|general|weekdays=평일|The training session will be held twice a week.|교육은 일주일에 두 번 진행됩니다.
+play|v.놀다, 연주하다, (역할을) 하다; n.연극|general|play a role in=~에서 역할을 하다|Social media plays a key role in our marketing strategy.|소셜 미디어는 우리 마케팅 전략에서 핵심적인 역할을 합니다.
+might|aux.~일지도 모른다|function|might want to=~하는 것이 좋을 것이다|You might want to arrive early to get a good seat.|좋은 자리를 잡으려면 일찍 오시는 것이 좋습니다.
+must|aux.~해야 한다, ~임에 틀림없다; n.필수품|function|must have p.p.=~했음에 틀림없다|All drivers must hold a valid license.|모든 운전자는 유효한 면허를 소지해야 합니다.
+home|n.집; adv.집으로|general|work from home=재택근무하다|Many employees work from home on Fridays.|많은 직원이 금요일에는 재택근무를 합니다.
+never|adv.결코 ~않다|general||Never leave your bags unattended at the station.|역에서는 절대 가방을 방치하지 마세요.
+include|v.포함하다|general|including=~을 포함하여|The room rate includes breakfast and internet access.|객실 요금에는 조식과 인터넷 이용이 포함됩니다.
+course|n.강좌, 과정, 진로|education|of course=물론;in the course of=~ 동안에|She is taking an online course in accounting.|그녀는 온라인 회계 강좌를 듣고 있습니다.
+house|n.집; v.수용하다|general|in-house=사내의|The new building will house the research department.|새 건물에는 연구 부서가 입주합니다.
+report|n.보고서; v.보고하다, 출근 보고하다|office|report to=~에게 보고하다;annual report=연례 보고서|New employees should report to the front desk at nine.|신입 사원은 9시에 안내 데스크로 오시기 바랍니다.
+group|n.집단, 단체; v.분류하다|general|a group of=한 무리의|A group of investors will tour the plant on Friday.|투자자 일행이 금요일에 공장을 견학합니다.
+case|n.경우, 사례, 상자, 소송|general|in case of=~의 경우에;just in case=만일에 대비해|Take an umbrella just in case it rains.|비가 올지 모르니 우산을 챙기세요.
+woman|n.여자|general|businesswoman=여성 사업가|The woman at the counter is waiting for a receipt.|계산대의 여자는 영수증을 기다리고 있습니다.
+around|prep.~ 주위에; adv.약, 여기저기|function|around the corner=코앞에 다가온|The holiday shopping season is just around the corner.|연휴 쇼핑철이 코앞에 다가왔습니다.
+book|n.책; v.예약하다|reservation|book a flight=항공편을 예약하다;fully booked=예약이 꽉 찬|The hotel is fully booked for the weekend of the festival.|그 호텔은 축제 주말에 예약이 모두 찼습니다.
+family|n.가족|general|family-owned=가족이 운영하는|This family-owned bakery has been open since 1975.|이 가족 경영 빵집은 1975년부터 영업해 왔습니다.
+seem|v.~인 것 같다|general|seem to=~인 것 같다|The new software seems to be working properly.|새 소프트웨어는 제대로 작동하는 것 같습니다.
+let|v.~하게 하다|general|let A do=A가 ~하게 하다;let alone=~은커녕|Let me show you where the meeting rooms are.|회의실이 어디에 있는지 보여 드리겠습니다.
+again|adv.다시|general|once again=다시 한번;again and again=몇 번이고|Thank you once again for choosing our services.|저희 서비스를 선택해 주셔서 다시 한번 감사드립니다.
+kind|n.종류; adj.친절한|general|a kind of=일종의;all kinds of=온갖 종류의|The shop sells all kinds of gardening tools.|그 가게는 온갖 종류의 원예 도구를 판매합니다.
+keep|v.유지하다, 보관하다, 계속하다|general|keep in mind=명심하다;keep -ing=계속 ~하다|Please keep your receipt as proof of purchase.|구매 증빙으로 영수증을 보관해 주세요.
+hear|v.듣다|general|hear from=~에게서 연락을 받다;hear of=~에 대해 듣다|We were pleased to hear from our former colleague.|예전 동료에게서 소식을 들어 기뻤습니다.
+system|n.체계, 시스템|tech|security system=보안 시스템|The new security system requires a key card.|새 보안 시스템은 출입 카드가 필요합니다.
+every|det.모든, ~마다|function|every other day=격일로;every+수+기간=~마다|The shuttle departs every fifteen minutes.|셔틀은 15분마다 출발합니다.
+question|n.질문, 문제; v.의문을 제기하다|general|out of the question=불가능한;in question=해당하는|There will be time for a question and answer session.|질의응답 시간이 있습니다.
+during|prep.~ 동안에|function|during business hours=영업시간 중에|No photographs may be taken during the performance.|공연 중에는 사진 촬영을 할 수 없습니다.
+always|adv.항상|general||Our staff are always happy to answer your questions.|저희 직원은 언제나 기꺼이 질문에 답해 드립니다.
+big|adj.큰, 중요한|general|a big deal=큰일|The store is planning a big sale for its anniversary.|그 가게는 개점 기념 대규모 할인을 계획하고 있습니다.
+set|v.놓다, 정하다; n.한 벌, 세트|general|set up=설치하다;set a date=날짜를 정하다|Have you set a date for the next board meeting?|다음 이사회 날짜를 정하셨나요?
+small|adj.작은, 소규모의|general|small business=소기업|The workshop is designed for small business owners.|그 워크숍은 소상공인을 위해 마련되었습니다.
+study|v.공부하다, 연구하다; n.연구|education|case study=사례 연구;feasibility study=타당성 조사|A recent study shows that short breaks improve concentration.|최근 연구는 짧은 휴식이 집중력을 높인다는 것을 보여 줍니다.
+follow|v.따르다, 뒤따르다|general|follow up on=후속 조치를 하다;as follows=다음과 같이|Please follow the instructions on the screen.|화면의 지시를 따라 주세요.
+begin|v.시작하다|general|to begin with=우선;begin -ing=~하기 시작하다|Construction of the new terminal will begin in the spring.|새 터미널 공사는 봄에 시작됩니다.
+important|adj.중요한|general|it is important to=~하는 것이 중요하다|It is important to save your work frequently.|작업 내용을 자주 저장하는 것이 중요합니다.
+since|prep.~ 이후로; conj.~한 이후, ~때문에|function|ever since=그 이후 줄곧|She has worked at the firm since 2019.|그녀는 2019년부터 그 회사에서 근무해 왔습니다.
+run|v.달리다, 운영하다, 작동하다|general|run out of=~이 다 떨어지다;run a business=사업을 운영하다|We are running out of paper for the copier.|복사기 용지가 다 떨어져 가고 있습니다.
+under|prep.~ 아래에, ~ 중인, ~ 미만의|function|under construction=공사 중;under new management=새 경영진 아래|The east entrance is currently under construction.|동쪽 출입구는 현재 공사 중입니다.
+turn|v.돌리다, ~이 되다; n.차례|general|turn in=제출하다;turn down=거절하다|Please turn in your time sheet by the end of the day.|근무 시간 기록표를 오늘 중으로 제출해 주세요.
+few|det.거의 없는, 몇몇의; pron.소수|function|a few=몇몇;quite a few=상당수|A few seats are still available for the Friday show.|금요일 공연에는 아직 좌석이 몇 개 남아 있습니다.
+bring|v.가져오다, 데려오다|general|bring up=(화제를) 꺼내다;bring about=초래하다|Remember to bring a photo ID to the interview.|면접에 사진이 있는 신분증을 가져오는 것을 잊지 마세요.
+early|adj.이른; adv.일찍|general|at your earliest convenience=가급적 빨리|Please reply at your earliest convenience.|가급적 빨리 답장해 주시기 바랍니다.
+hand|n.손, 도움; v.건네다|general|on hand=대기하여, 보유하여;hand in=제출하다|Extra staff will be on hand to assist visitors.|방문객을 돕기 위해 추가 직원이 대기할 것입니다.
+state|n.상태, 주, 국가; v.명시하다|contract|as stated in=~에 명시된 대로;state of the art=최첨단|As stated in the contract, payment is due within thirty days.|계약서에 명시된 대로 대금은 30일 이내에 지급해야 합니다.
+move|v.옮기다, 이사하다; n.조치|general|move forward with=~을 추진하다;move into=~으로 이사하다|Our department will move to the fourth floor next week.|우리 부서는 다음 주에 4층으로 이전합니다.
+money|n.돈|finance|save money=돈을 절약하다;money back=환불|Buying in bulk will save the office a lot of money.|대량으로 구매하면 사무실 비용을 크게 절약할 수 있습니다.
+fact|n.사실|general|in fact=사실은;due to the fact that=~라는 사실 때문에|In fact, our sales were higher than last quarter.|사실 우리 매출은 지난 분기보다 높았습니다.
+however|adv.그러나, 아무리 ~해도|function|however much=아무리 ~해도|The plan is promising; however, it is very expensive.|그 계획은 유망합니다. 하지만 비용이 매우 많이 듭니다.
+area|n.지역, 구역, 분야|general|seating area=좌석 구역;area code=지역 번호|Food and drinks are not permitted in the reading area.|열람 구역에는 음식물을 반입할 수 없습니다.
+provide|v.제공하다|service|provide A with B=A에게 B를 제공하다;provided that=만약 ~라면|The company provides new hires with a laptop.|회사는 신입 사원에게 노트북을 제공합니다.
+name|n.이름; v.임명하다, 이름 짓다|general|in the name of=~의 이름으로;be named (as)=~으로 임명되다|Mr. Adeyemi has been named director of operations.|아데예미 씨가 운영 이사로 임명되었습니다.
+read|v.읽다|general|read over=훑어 읽다|Please read the safety manual before using the equipment.|장비를 사용하기 전에 안전 설명서를 읽어 주세요.
+friend|n.친구|general|refer a friend=친구를 추천하다|Refer a friend and you will both receive a discount.|친구를 추천하면 두 분 모두 할인을 받습니다.
+month|n.달, 월|general|a month in advance=한 달 전에|The lease can be renewed on a month-to-month basis.|그 임대 계약은 월 단위로 갱신할 수 있습니다.
+large|adj.큰, 많은|general|at large=전반적으로, 전체의;a large number of=많은 수의|We received a large number of applications this spring.|올봄에 많은 지원서를 받았습니다.
+business|n.사업, 업무, 업체|office|on business=업무차;business hours=영업시간|Mr. Tan is away on business until Thursday.|탄 씨는 목요일까지 출장 중입니다.
+without|prep.~ 없이|function|without notice=예고 없이;go without saying=말할 것도 없다|Prices are subject to change without notice.|가격은 예고 없이 변경될 수 있습니다.
+information|n.정보(불가산)|general|for further information=자세한 사항은|For further information, please visit our help center.|자세한 사항은 고객 지원 센터를 방문해 주세요.
+open|adj.열린, 영업 중인, 공석의; v.열다|general|be open to=~에게 개방되다;job opening=일자리 공석|The workshop is open to all employees.|그 워크숍은 모든 직원이 참가할 수 있습니다.
+order|n.주문, 순서, 명령; v.주문하다|sales|in order to=~하기 위해;out of order=고장 난|We ordered twenty additional chairs for the seminar.|세미나용으로 의자 20개를 추가 주문했습니다.
+government|n.정부|general|government agency=정부 기관;local government=지방 정부|The local government offers grants to new businesses.|지방 정부는 신규 사업체에 보조금을 지급합니다.
+word|n.단어, 말, 소식|general|in other words=다시 말해;word of mouth=입소문|Most of our new clients come to us through word of mouth.|신규 고객 대부분은 입소문을 통해 찾아옵니다.
+issue|n.문제, (간행물의) 호; v.발행하다|office|issue a refund=환불해 주다;latest issue=최신 호|The store will issue a refund within one week.|매장은 일주일 이내에 환불해 드립니다.
+market|n.시장; v.판매하다, 홍보하다|marketing|market research=시장 조사;on the market=시판 중인|The new phone will be on the market in October.|새 휴대전화는 10월에 시판됩니다.
+pay|v.지불하다; n.급여|finance|pay for=~의 대금을 내다;pay raise=급여 인상|You can pay your bill online or at any branch.|청구 요금은 온라인이나 모든 지점에서 낼 수 있습니다.
+build|v.짓다, 구축하다|general|build up=쌓아 올리다;build a relationship=관계를 쌓다|The company plans to build a new warehouse near the port.|회사는 항구 근처에 새 창고를 지을 계획입니다.
+hold|v.개최하다, 잡고 있다, 보유하다|meeting|be held=열리다;on hold=보류된, 통화 대기 중인|The annual meeting will be held on March 15.|연례 회의는 3월 15일에 열립니다.
+service|n.서비스, 근무, 운행; v.정비하다|service|customer service=고객 서비스;out of service=운행 중지|This elevator is temporarily out of service.|이 엘리베이터는 일시적으로 운행이 중지되었습니다.
+against|prep.~에 반대하여, ~에 기대어, ~에 대비해|function|against the wall=벽에 기대어;against the law=불법인|Only two board members voted against the proposal.|이사 두 명만 그 제안에 반대표를 던졌습니다.
+believe|v.믿다, 생각하다|general|believe in=~의 가치를 믿다|We believe that good training leads to better service.|우리는 좋은 교육이 더 나은 서비스로 이어진다고 믿습니다.
+second|adj.두 번째의; n.초; v.재청하다|general|second to none=최고의;second floor=2층|The accounting office is on the second floor.|회계 사무실은 2층에 있습니다.
+though|conj.비록 ~이지만; adv.그렇지만|function|even though=비록 ~이지만;as though=마치 ~인 것처럼|Though the venue is small, it is very comfortable.|행사장은 작지만 아주 편안합니다.
+yes|int.네, 예|general||Yes, we do offer free delivery within the city.|네, 시내는 무료로 배달해 드립니다.
+love|v.아주 좋아하다; n.사랑|general|would love to=꼭 ~하고 싶다|We would love to have you join us for dinner.|저녁 식사에 꼭 함께해 주셨으면 합니다.
+increase|v.증가하다, 늘리다; n.증가|finance|an increase in=~의 증가;on the increase=증가하는 중|The store reported a sharp increase in holiday sales.|그 가게는 연휴 매출이 급증했다고 발표했습니다.
+job|n.일, 직업, 작업|hr|job opening=채용 공석;do a good job=일을 잘하다|Several job openings are posted on the company website.|회사 웹사이트에 몇 개의 채용 공고가 올라와 있습니다.
+plan|n.계획, 요금제; v.계획하다|general|plan to=~할 계획이다;floor plan=평면도|We plan to open a second location next year.|내년에 2호점을 열 계획입니다.
+result|n.결과; v.결과를 낳다|general|as a result=그 결과;result in=~을 초래하다;result from=~에서 비롯되다|The changes resulted in a significant drop in costs.|그 변화로 비용이 크게 줄었습니다.
+away|adv.떨어져, 부재중인|general|right away=즉시;give away=나눠 주다|The hotel is just five minutes away from the station.|그 호텔은 역에서 불과 5분 거리에 있습니다.
+example|n.예, 본보기|general|for example=예를 들어;set an example=모범을 보이다|For example, you could offer a discount to first-time visitors.|예를 들어 첫 방문객에게 할인을 제공할 수 있습니다.
+happen|v.일어나다, 우연히 ~하다|general|happen to=우연히 ~하다|Do you happen to know when the store closes?|혹시 가게가 언제 문을 닫는지 아세요?
+offer|v.제공하다, 제안하다; n.제의, 할인|sales|job offer=일자리 제의;special offer=특가|This special offer is available only until Sunday.|이 특별 할인은 일요일까지만 제공됩니다.
+young|adj.젊은, 어린|general|young professionals=젊은 직장인|The program helps young entrepreneurs start their own businesses.|그 프로그램은 젊은 창업가의 창업을 돕습니다.
+close|v.닫다, 마감하다; adj.가까운; adv.가까이|general|close to=~에 가까운;closely=면밀히|The library closes at eight on weekdays.|도서관은 평일 8시에 문을 닫습니다.
+program|n.프로그램, 계획; v.프로그램을 짜다|education|training program=교육 프로그램|The training program lasts six weeks.|그 교육 프로그램은 6주 동안 진행됩니다.
+lead|v.이끌다, ~으로 이어지다; n.선두, 납|general|lead to=~으로 이어지다;lead time=준비 기간|Ms. Sato will lead the new product development team.|사토 씨가 신제품 개발팀을 이끕니다.
+buy|v.사다; n.구매|sales|buy one, get one free=하나 사면 하나 무료|You can buy tickets at the door or online.|입장권은 현장이나 온라인에서 살 수 있습니다.
+understand|v.이해하다, ~라고 알고 있다|general|make oneself understood=의사를 전달하다|I understand that you would like to change your reservation.|예약을 변경하고 싶으신 것으로 알고 있습니다.
+thank|v.감사하다; n.(thanks) 감사|general|thanks to=~ 덕분에;thank A for B=B에 대해 A에게 감사하다|Thanks to your efforts, the event was a great success.|여러분의 노력 덕분에 행사가 대성공이었습니다.
+far|adv.멀리, 훨씬; adj.먼|general|so far=지금까지;far from=~과는 거리가 먼|So far, we have sold over three hundred tickets.|지금까지 300장이 넘는 표를 팔았습니다.
+today|n.오늘; adv.오늘, 오늘날|general|as of today=오늘부로|Please submit your meal choice by the end of today.|오늘 중으로 식사 선택 사항을 제출해 주세요.
+hour|n.시간|general|office hours=근무 시간;rush hour=출퇴근 혼잡 시간|The store has extended its hours during the holidays.|그 가게는 연휴 동안 영업시간을 연장했습니다.
+student|n.학생|education|student discount=학생 할인|The museum offers a student discount with a valid card.|박물관은 유효한 학생증이 있으면 학생 할인을 해 줍니다.
+face|n.얼굴; v.직면하다, 향하다|general|face to face=대면하여;be faced with=~에 직면하다|The company is facing strong competition from online retailers.|그 회사는 온라인 소매업체와의 치열한 경쟁에 직면해 있습니다.
+hope|v.바라다; n.희망|general|hope to=~하기를 바라다|We hope to see you again soon.|곧 다시 뵙기를 바랍니다.
+idea|n.생각, 아이디어|general|have no idea=전혀 모르다;come up with an idea=아이디어를 내다|Does anyone have an idea for this year's company retreat?|올해 회사 수련회에 대한 아이디어가 있는 분 계신가요?
+cost|n.비용; v.(비용이) 들다|finance|at no cost=무료로;cost-effective=비용 효율이 높은|The software upgrade is available at no additional cost.|소프트웨어 업그레이드는 추가 비용 없이 이용할 수 있습니다.
+less|det.더 적은(불가산); adv.덜|function|less than=~보다 적은|The new model uses less electricity than the old one.|새 모델은 구형보다 전기를 덜 씁니다.
+room|n.방, 공간, 여지|hotel|room for improvement=개선의 여지;room service=룸서비스|There is still room for improvement in our delivery times.|우리 배송 시간에는 아직 개선의 여지가 있습니다.
+until|prep.~까지(계속); conj.~할 때까지|function|not ~ until=~이 되어서야 …하다|The sale will continue until the end of the month.|할인 행사는 이달 말까지 계속됩니다.
+reason|n.이유, 이성; v.추론하다|general|for this reason=이런 이유로;the reason for=~의 이유|The main reason for the delay was a parts shortage.|지연의 주된 이유는 부품 부족이었습니다.
+form|n.양식, 형태; v.형성하다|office|fill out a form=양식을 작성하다;in the form of=~의 형태로|Please fill out this form and return it to the desk.|이 양식을 작성해 데스크에 제출해 주세요.
+spend|v.(돈·시간을) 쓰다|finance|spend A on B=B에 A를 쓰다;spend time -ing=~하며 시간을 보내다|We spent two days preparing for the inspection.|우리는 이틀 동안 점검을 준비했습니다.
+head|n.머리, 책임자; v.향하다, 이끌다|general|head office=본사;head for=~으로 향하다|The head of marketing will join the conference call.|마케팅 책임자가 전화 회의에 참여합니다.
+car|n.자동차, (열차) 칸|transport|car rental=자동차 대여;dining car=식당 칸|The rental car must be returned with a full tank.|렌터카는 연료를 가득 채워 반납해야 합니다.
+learn|v.배우다, 알게 되다|education|learn about=~에 대해 알게 되다|Visit our booth to learn about our latest products.|최신 제품에 대해 알아보시려면 저희 부스를 방문하세요.
+level|n.수준, 층; adj.평평한|general|entry-level=초급의;stock level=재고 수준|The job posting is for an entry-level position.|그 채용 공고는 신입 직급을 모집합니다.
+person|n.사람|general|in person=직접;contact person=담당자|Applications must be submitted in person at our office.|지원서는 저희 사무실에 직접 제출해야 합니다.
+experience|n.경험, 경력; v.겪다|hr|work experience=업무 경력;experience in=~ 분야의 경험|Applicants need at least three years of experience in sales.|지원자는 최소 3년의 영업 경력이 필요합니다.
+once|adv.한 번, 한때; conj.일단 ~하면|function|at once=즉시;once in a while=가끔|Once you register, you will receive a confirmation email.|등록을 마치면 확인 이메일을 받게 됩니다.
+member|n.회원, 구성원|general|staff member=직원;board member=이사|Members of the rewards program receive early access to sales.|보상 프로그램 회원은 할인 행사에 먼저 참여할 수 있습니다.
+enough|adj.충분한; adv.충분히|function|enough to=~하기에 충분히|The room is large enough to hold fifty people.|그 방은 50명을 수용할 만큼 넓습니다.
+bad|adj.나쁜, 상한, 심한|general|bad weather=악천후;too bad=안타까운|The game was postponed because of bad weather.|악천후로 경기가 연기되었습니다.
+city|n.도시, 시|general|city hall=시청|The city will add more bike lanes downtown.|시는 도심에 자전거 도로를 더 만들 것입니다.
+night|n.밤|general|overnight delivery=익일 배송;night shift=야간 근무|Security guards check every floor of the building each night.|보안 요원이 매일 밤 건물의 모든 층을 점검합니다.
+able|adj.~할 수 있는, 유능한|general|be able to=~할 수 있다|We will be able to ship your order tomorrow.|주문하신 상품은 내일 발송할 수 있습니다.
+support|v.지원하다, 지지하다; n.지원|service|technical support=기술 지원;in support of=~을 지지하여|Our technical support team is available around the clock.|저희 기술 지원팀은 24시간 이용할 수 있습니다.
+whether|conj.~인지, ~이든 아니든|function|whether or not=~인지 아닌지;whether A or B=A든 B든|Please let us know whether you will attend.|참석 여부를 알려 주세요.
+line|n.선, 줄, 제품군, 전화선|general|in line=줄을 서서;product line=제품군|Customers waited in line for over an hour.|고객들은 한 시간 넘게 줄을 서서 기다렸습니다.
+present|adj.참석한, 현재의; n.선물; v.발표하다, 제시하다|meeting|at present=현재;present an award=상을 수여하다|You must present your ticket at the entrance.|입구에서 입장권을 제시해야 합니다.
+side|n.쪽, 측면|general|side effect=부작용;side by side=나란히|The visitor parking is on the east side of the building.|방문객 주차장은 건물 동쪽에 있습니다.
+quite|adv.꽤, 상당히|general|quite a few=상당수;not quite=완전히 ~한 것은 아닌|The seminar was quite useful for our new staff.|그 세미나는 우리 신입 직원에게 꽤 유용했습니다.
+although|conj.비록 ~이지만|function|although + 주어+동사=비록 ~이지만|Although the store was busy, the service was very quick.|가게가 붐볐지만 서비스는 매우 빨랐습니다.
+sure|adj.확신하는; adv.물론|general|make sure=반드시 ~하다;be sure to=꼭 ~하다|Be sure to lock the door when you leave.|나갈 때 문을 꼭 잠그세요.
+term|n.용어, 기간, (terms) 조건|contract|terms and conditions=약관;in terms of=~ 면에서|Please read the terms of the agreement carefully.|계약 조건을 주의 깊게 읽어 주세요.
+least|adv.가장 덜; det.가장 적은|function|at least=최소한;not in the least=조금도 ~않다|Please arrive at least twenty minutes before boarding.|탑승 최소 20분 전에 도착해 주세요.
+age|n.나이, 시대; v.숙성시키다|general|the age of=~의 나이, ~ 시대;age limit=연령 제한|Children under the age of six are admitted free.|6세 미만 어린이는 무료로 입장합니다.
+low|adj.낮은, 적은|general|low in stock=재고가 적은;low-cost=저비용의|We are running low on toner cartridges.|토너 카트리지가 얼마 남지 않았습니다.
+speak|v.말하다, 연설하다|general|speak to=~와 이야기하다;speaking of=~ 말이 나왔으니|May I speak to someone in the billing department?|청구 부서 담당자와 통화할 수 있을까요?
+within|prep.~ 이내에, ~ 안에|function|within walking distance=걸어갈 수 있는 거리에|The hotel is within walking distance of the station.|그 호텔은 역에서 걸어갈 수 있는 거리에 있습니다.
+process|n.과정, 절차; v.처리하다|office|in the process of=~하는 중;process an order=주문을 처리하다|It takes two days to process your application.|지원서를 처리하는 데 이틀이 걸립니다.
+public|adj.공공의; n.대중|general|open to the public=일반에 공개된;in public=공개적으로|The exhibition is free and open to the public.|전시회는 무료이며 누구나 관람할 수 있습니다.
+often|adv.자주|general|how often=얼마나 자주|The bus is often delayed during rush hour.|그 버스는 출퇴근 시간에 자주 지연됩니다.
+train|n.열차; v.교육하다, 훈련하다|transport|by train=기차로;train A to do=A가 ~하도록 교육하다|All cashiers are trained to handle customer complaints.|모든 계산원은 고객 불만 처리 교육을 받습니다.
+possible|adj.가능한|general|as soon as possible=가능한 한 빨리;if possible=가능하다면|Please respond to this message as soon as possible.|이 메시지에 가능한 한 빨리 답해 주세요.
+actually|adv.실제로, 사실은|general||The meeting actually starts at two, not three.|회의는 사실 3시가 아니라 2시에 시작합니다.
+rather|adv.오히려, 꽤|function|rather than=~보다는;would rather=차라리 ~하겠다|We decided to repair the machine rather than replace it.|우리는 기계를 교체하기보다 수리하기로 했습니다.
+view|n.경치, 견해; v.보다, 간주하다|general|in view of=~을 고려하여;point of view=관점|You can view your order history on your account page.|주문 내역은 계정 페이지에서 볼 수 있습니다.
+together|adv.함께|general|together with=~와 함께;get together=모이다|The two departments worked together on the campaign.|두 부서는 그 캠페인을 함께 진행했습니다.
+consider|v.고려하다, 여기다|general|consider -ing=~하는 것을 고려하다;be considered for=~의 후보로 검토되다|We are considering moving to a larger office.|우리는 더 큰 사무실로 옮기는 것을 고려하고 있습니다.
+price|n.가격; v.가격을 매기다|sales|price list=가격표;at a reasonable price=적당한 가격에|The price includes installation and a one-year warranty.|가격에는 설치비와 1년 보증이 포함됩니다.
+parent|n.부모|general|parent company=모회사|Each parent must sign a permission form for the tour.|견학을 하려면 부모가 동의서에 서명해야 합니다.
+hard|adj.어려운, 단단한; adv.열심히|general|hard copy=인쇄본;work hard=열심히 일하다|Please send a hard copy of the signed contract.|서명한 계약서의 인쇄본을 보내 주세요.
+party|n.파티, 당사자, 일행|general|third party=제삼자;both parties=양 당사자|Both parties must agree to any changes in writing.|모든 변경 사항은 양 당사자가 서면으로 동의해야 합니다.
+local|adj.지역의, 현지의|general|local business=지역 업체;local time=현지 시간|The café buys its coffee beans from a local roaster.|그 카페는 지역 로스터리에서 원두를 구입합니다.
+control|n.통제, 관리; v.통제하다|manufacturing|quality control=품질 관리;under control=통제되는|Every product passes through quality control before shipping.|모든 제품은 출하 전에 품질 관리를 거칩니다.
+already|adv.이미|general||The tickets for the concert have already sold out.|그 음악회 입장권은 이미 매진되었습니다.
+concern|n.우려, 관심사; v.관련되다, 걱정시키다|general|be concerned about=~을 걱정하다;to whom it may concern=관계자 귀하|Please share any concerns you have with your supervisor.|우려되는 점이 있으면 상사에게 말씀해 주세요.
+product|n.제품|sales|new product=신제품;product launch=제품 출시|The product comes with a detailed instruction booklet.|그 제품에는 상세한 설명서가 들어 있습니다.
+lose|v.잃다, 지다|general|lose track of=~을 놓치다|If you lose your key card, report it immediately.|출입 카드를 분실하면 즉시 신고하세요.
+story|n.이야기, 기사, (건물의) 층|general|success story=성공 사례;cover story=표지 기사|The newspaper ran a story about our charity event.|신문에 우리 자선 행사 기사가 실렸습니다.
+almost|adv.거의|general|almost all=거의 모든|The renovation of the lobby is almost finished.|로비 개보수가 거의 끝났습니다.
+continue|v.계속하다, 계속되다|general|continue to=계속 ~하다|The store will continue to offer free parking.|그 가게는 계속 무료 주차를 제공할 것입니다.
+stand|v.서다, 견디다; n.가판대|general|stand out=눈에 띄다;stand for=~을 나타내다|The bright packaging makes our product stand out.|밝은 포장 덕분에 우리 제품이 눈에 띕니다.
+whole|adj.전체의; n.전부|general|as a whole=전체적으로;on the whole=대체로|The whole team contributed to the project.|팀 전체가 그 프로젝트에 기여했습니다.
+yet|adv.아직, 벌써; conj.그러나|function|have yet to=아직 ~하지 않았다;not yet=아직|We have yet to receive a reply from the vendor.|납품업체의 답장을 아직 받지 못했습니다.
+rate|n.요금, 비율, 속도; v.평가하다|finance|interest rate=이자율;at this rate=이런 속도라면|The hotel offers a discounted rate for long stays.|그 호텔은 장기 투숙에 할인 요금을 제공합니다.
+care|n.돌봄, 주의; v.상관하다|general|take care of=~을 처리하다, 돌보다;with care=조심해서|I will take care of the travel arrangements.|출장 준비는 제가 처리하겠습니다.
+expect|v.예상하다, 기대하다|general|be expected to=~할 것으로 예상되다|The shipment is expected to arrive on Tuesday.|화물은 화요일에 도착할 것으로 예상됩니다.
+effect|n.효과, 영향, 시행|general|take effect=시행되다;have an effect on=~에 영향을 미치다|The new dress code takes effect on January 1.|새 복장 규정은 1월 1일부터 시행됩니다.
+sort|n.종류; v.분류하다|office|sort out=해결하다, 정리하다;all sorts of=온갖|Please sort the mail by department.|우편물을 부서별로 분류해 주세요.
+ever|adv.지금까지, 언젠가, 늘|general|than ever=그 어느 때보다|Demand for our service is higher than ever.|저희 서비스에 대한 수요가 그 어느 때보다 높습니다.
+anything|pron.무엇이든, 아무것|function|anything but=결코 ~이 아닌|Please let me know if there is anything else you need.|더 필요한 것이 있으면 알려 주세요.
+cause|n.원인, 대의; v.야기하다|general|cause A to do=A가 ~하게 하다;the cause of=~의 원인|Heavy traffic caused the shuttle to arrive late.|교통 체증으로 셔틀이 늦게 도착했습니다.
+fall|v.떨어지다, 감소하다; n.가을, 하락|finance|fall behind=뒤처지다;a fall in=~의 하락|Fuel prices are expected to fall next month.|연료 가격은 다음 달에 떨어질 것으로 예상됩니다.
+deal|n.거래, 합의, 특가; v.다루다|sales|deal with=~을 처리하다;a great deal of=많은|Our staff are trained to deal with difficult situations.|우리 직원은 어려운 상황에 대처하는 교육을 받습니다.
+water|n.물; v.물을 주다|general|water supply=급수;running water=수돗물|The water supply will be shut off for two hours.|2시간 동안 급수가 중단됩니다.
+send|v.보내다|email|send out=발송하다;send A B=A에게 B를 보내다|We will send you a confirmation by email.|확인서를 이메일로 보내 드리겠습니다.
+allow|v.허락하다, ~할 수 있게 하다|general|allow A to do=A가 ~하게 하다;allow for=~을 감안하다|The app allows users to track their deliveries.|그 앱은 사용자가 배송을 추적할 수 있게 해 줍니다.
+soon|adv.곧|general|as soon as=~하자마자|I will forward the file as soon as I receive it.|파일을 받는 즉시 전달해 드리겠습니다.
+watch|v.지켜보다, 조심하다; n.손목시계|general|watch out for=~을 조심하다|Watch out for the wet floor near the entrance.|입구 근처의 젖은 바닥을 조심하세요.
+base|n.기반, 본거지; v.~에 근거를 두다|general|be based on=~에 근거하다;customer base=고객층|The firm is based in Singapore.|그 회사는 싱가포르에 본사를 두고 있습니다.
+probably|adv.아마|general||We will probably need more chairs for the event.|행사에 의자가 더 필요할 것 같습니다.
+suggest|v.제안하다, 시사하다|meeting|suggest -ing=~할 것을 제안하다;suggest that A (should) do=A가 ~하자고 제안하다|I suggest that we meet again on Friday.|금요일에 다시 만날 것을 제안합니다.
+past|adj.지난; prep.~을 지나; n.과거|general|in the past=과거에;past due=기한이 지난|Your account is thirty days past due.|귀하의 계정은 납부 기한이 30일 지났습니다.
+power|n.전력, 힘, 권한; v.동력을 공급하다|facility|power outage=정전;power plant=발전소|A power outage forced the factory to stop production.|정전으로 공장은 생산을 중단해야 했습니다.
+test|n.시험, 검사; v.시험하다|tech|test drive=시승;put A to the test=A를 시험해 보다|Engineers will test the new system this weekend.|기술자들이 이번 주말에 새 시스템을 시험합니다.
+visit|v.방문하다; n.방문|general|pay a visit=방문하다|Please visit our showroom to see the latest models.|최신 모델을 보시려면 저희 전시장을 방문해 주세요.
+center|n.중심, 센터; v.중심에 두다|facility|shopping center=쇼핑센터;fitness center=피트니스 센터|The new community center will open next spring.|새 주민 센터는 내년 봄에 문을 엽니다.
+grow|v.성장하다, 늘다, 재배하다|general|grow by=~만큼 성장하다;grow into=~으로 성장하다|The number of subscribers has grown by twenty percent.|구독자 수가 20퍼센트 늘었습니다.
+nothing|pron.아무것도 ~아니다|function|nothing but=오직 ~뿐;for nothing=공짜로|There is nothing on the schedule for Thursday afternoon.|목요일 오후에는 일정이 아무것도 없습니다.
+return|v.돌아오다, 반품하다; n.반품, 수익|sales|in return for=~의 대가로;return on investment=투자 수익|Items may be returned within thirty days of purchase.|상품은 구매 후 30일 이내에 반품할 수 있습니다.
+mother|n.어머니|general|Mother's Day=어머니날|The store was started by my mother and her sister.|그 가게는 어머니와 이모가 시작했습니다.
+walk|v.걷다; n.산책, 도보 거리|general|walking distance=도보 거리;walk-in=예약 없이 온|The museum is a ten-minute walk from here.|박물관은 여기서 걸어서 10분 거리입니다.
+matter|n.문제, 사안; v.중요하다|general|as a matter of fact=사실은;no matter=~에 상관없이|We will discuss this matter at the next meeting.|이 사안은 다음 회의에서 논의하겠습니다.
+mind|n.마음, 생각; v.꺼리다|general|keep in mind=명심하다;mind -ing=~하기를 꺼리다|Would you mind closing the window?|창문을 닫아 주시겠어요?
+value|n.가치; v.소중히 여기다, 가치를 평가하다|finance|good value=가성비 좋음;be valued at=~으로 평가되다|We value your feedback and read every comment.|저희는 고객 의견을 소중히 여기며 모든 의견을 읽습니다.
+office|n.사무실, 직책|office|head office=본사;office supplies=사무용품|The office will be closed for the holiday.|사무실은 휴일에 문을 닫습니다.
+record|n.기록; v.기록하다, 녹음하다; adj.기록적인|office|keep a record of=~을 기록해 두다;record sales=기록적인 매출|Please keep a record of all business expenses.|모든 업무 경비를 기록해 두세요.
+stay|v.머물다, ~인 채로 있다; n.숙박|hotel|stay tuned=계속 지켜보다;stay up late=늦게까지 깨어 있다|We hope you enjoyed your stay with us.|저희 호텔에서의 숙박이 즐거우셨기를 바랍니다.
+force|n.힘, 인력; v.강요하다|general|workforce=노동력;be forced to=~할 수밖에 없다|The storm forced the airline to cancel several flights.|폭풍으로 항공사는 여러 항공편을 취소해야 했습니다.

@@ -1,0 +1,3961 @@
+[
+{
+ "id": "p7-e3-01",
+ "set": "single",
+ "lv": 3,
+ "title": "통관 검사에 걸린 컨테이너",
+ "docs": [
+  {
+   "kind": "chat",
+   "s": [
+    [
+     "Morning, Ingrid.",
+     "안녕하세요, 잉그리드.",
+     "Tobias Nwosu (8:14 A.M.)"
+    ],
+    [
+     "The Marisol Bay has docked, but only 61 of our 64 containers have been released.",
+     "마리솔 베이호가 입항했는데, 우리 컨테이너 64개 중 61개만 반출 허가가 났어요.",
+     "Tobias Nwosu (8:14 A.M.)"
+    ],
+    [
+     "What's holding up the rest?",
+     "나머지는 왜 지연되고 있나요?",
+     "Ingrid Vasquez (8:16 A.M.)"
+    ],
+    [
+     "Customs has flagged them for inspection.",
+     "세관에서 검사 대상으로 지정했어요.",
+     "Tobias Nwosu (8:17 A.M.)"
+    ],
+    [
+     "They're the three carrying ceramic tile.",
+     "세라믹 타일이 실린 세 개예요.",
+     "Tobias Nwosu (8:17 A.M.)"
+    ],
+    [
+     "The tile isn't needed at the Fairmont site until the 22nd.",
+     "타일은 22일이나 되어야 페어몬트 현장에서 필요해요.",
+     "Ingrid Vasquez (8:19 A.M.)"
+    ],
+    [
+     "The lighting fixtures are what the electricians are waiting for.",
+     "전기 기사들이 기다리는 건 조명 기구예요.",
+     "Ingrid Vasquez (8:19 A.M.)"
+    ],
+    [
+     "Those are already on the trucks. It's the tile that worries me.",
+     "그건 이미 트럭에 실었어요. 걱정되는 건 타일이에요.",
+     "Tobias Nwosu (8:21 A.M.)"
+    ],
+    [
+     "The terminal gives us four free days, and after that it charges $140 a day per container.",
+     "터미널에서 4일은 무료로 보관해 주지만, 그 뒤로는 컨테이너당 하루 140달러를 받거든요.",
+     "Tobias Nwosu (8:21 A.M.)"
+    ],
+    [
+     "Inspections there rarely take more than two.",
+     "거기 검사는 이틀 넘게 걸리는 일이 거의 없잖아요.",
+     "Ingrid Vasquez (8:23 A.M.)"
+    ],
+    [
+     "True, but the scanner has been down since Monday, so they're opening everything by hand.",
+     "맞아요. 그런데 월요일부터 스캐너가 고장이라 전부 손으로 열어 보고 있어요.",
+     "Tobias Nwosu (8:24 A.M.)"
+    ],
+    [
+     "Then let's not count on it.",
+     "그럼 그건 기대하지 말죠.",
+     "Ingrid Vasquez (8:26 A.M.)"
+    ],
+    [
+     "I'll ask the terminal for an extension, but please list the storage fees as a possible cost in this week's report.",
+     "터미널에 기한 연장을 요청해 볼게요. 그래도 이번 주 보고서에 보관료를 발생 가능한 비용으로 적어 주세요.",
+     "Ingrid Vasquez (8:26 A.M.)"
+    ],
+    [
+     "Will do. Should the trucks wait for the tile?",
+     "그럴게요. 트럭은 타일이 나올 때까지 기다리게 할까요?",
+     "Tobias Nwosu (8:28 A.M.)"
+    ],
+    [
+     "No, there's no sense in having drivers sit idle. We can book a separate run.",
+     "아니요, 기사들을 놀릴 이유가 없어요. 운송은 따로 한 번 더 잡으면 돼요.",
+     "Ingrid Vasquez (8:29 A.M.)"
+    ]
+   ]
+  }
+ ],
+ "qs": [
+  {
+   "t": "intent",
+   "q": "At 8:26 A.M., what does Ms. Vasquez most likely mean when she writes, \"Then let's not count on it\"?",
+   "qko": "오전 8시 26분에 바스케스 씨가 \"Then let's not count on it\"이라고 쓴 의도는 무엇이겠는가?",
+   "c": [
+    "She doubts that the inspection will be completed quickly.",
+    "She thinks that the number of containers was recorded incorrectly.",
+    "She expects the terminal to turn down a request.",
+    "She believes that the tile will not be needed after all."
+   ],
+   "cko": [
+    "검사가 빨리 끝날 것이라고 보지 않는다.",
+    "컨테이너 수가 잘못 기록되었다고 생각한다.",
+    "터미널이 요청을 거절할 것으로 예상한다.",
+    "결국 타일이 필요하지 않을 것이라고 믿는다."
+   ],
+   "why": "검사는 보통 이틀을 넘기지 않는다고 했다가, 스캐너 고장으로 전부 손으로 열어 본다는 말을 듣고 한 답입니다. 따라서 평소처럼 빨리 끝나기를 기대하지 말자는 뜻입니다.",
+   "x": [
+    "count on은 '기대하다, 의지하다'라는 뜻이며 개수를 세는 것과 관계가 없습니다.",
+    "연장 요청은 이 말 다음에 처음 나오며, 거절될 것이라는 예상은 드러나지 않습니다.",
+    "타일은 22일에 현장에서 필요하다고 했으므로 필요 없다는 내용은 맞지 않습니다."
+   ],
+   "ev": [
+    [
+     0,
+     9
+    ],
+    [
+     0,
+     10
+    ],
+    [
+     0,
+     11
+    ]
+   ]
+  },
+  {
+   "t": "infer",
+   "q": "What is suggested about the lighting fixtures?",
+   "qko": "조명 기구에 대해 암시된 것은 무엇인가?",
+   "c": [
+    "They will leave the port ahead of the tile.",
+    "They are being examined by customs officers.",
+    "They are not needed until the 22nd.",
+    "They may be subject to daily storage fees."
+   ],
+   "cko": [
+    "타일보다 먼저 항구를 떠날 것이다.",
+    "세관 직원이 검사하고 있다.",
+    "22일이 되어야 필요하다.",
+    "일일 보관료가 부과될 수 있다."
+   ],
+   "why": "조명 기구는 이미 트럭에 실려 있고, 트럭은 타일을 기다리지 않으며 타일은 별도 운송으로 보내기로 했습니다. 따라서 조명 기구가 타일보다 먼저 항구를 떠납니다.",
+   "x": [
+    "검사 대상은 세라믹 타일이 실린 컨테이너 세 개뿐입니다.",
+    "22일에 필요한 것은 타일이며, 조명 기구는 전기 기사들이 지금 기다리고 있습니다.",
+    "보관료는 터미널에 묶여 있는 타일 컨테이너에 대한 걱정이며, 조명 기구는 이미 트럭에 실렸습니다."
+   ],
+   "ev": [
+    [
+     0,
+     7
+    ],
+    [
+     0,
+     13
+    ],
+    [
+     0,
+     14
+    ]
+   ]
+  }
+ ],
+ "w": [
+  "flag=(검사 대상 등으로) 표시하다, 지정하다",
+  "hold up=지연시키다",
+  "fixture=(고정된) 설비, 기구",
+  "sit idle=일 없이 놀다",
+  "extension=연장"
+ ]
+},
+{
+ "id": "p7-e3-02",
+ "set": "single",
+ "lv": 4,
+ "title": "건물 관리 회사 변경 안내",
+ "docs": [
+  {
+   "kind": "notice",
+   "head": [
+    [
+     "To",
+     "All tenants of Harcourt Exchange"
+    ],
+    [
+     "From",
+     "Pellworth Property Group"
+    ],
+    [
+     "Date",
+     "Monday, March 8"
+    ]
+   ],
+   "s": [
+    [
+     "On April 1, Pellworth Property Group will take over the management of Harcourt Exchange from Dunmore Realty.",
+     "4월 1일부터 펠워스 부동산 그룹이 던모어 부동산으로부터 하코트 익스체인지의 관리를 넘겨받습니다."
+    ],
+    [
+     "The terms of your lease, including rent and renewal options, will not change.",
+     "임대료와 갱신 선택권을 포함한 임대차 계약 조건은 바뀌지 않습니다."
+    ],
+    [
+     "¶",
+     ""
+    ],
+    [
+     "What will change is where payments are sent.",
+     "달라지는 것은 임대료를 보내는 곳입니다."
+    ],
+    [
+     "Rent for March, even if it is paid late, should still go to Dunmore.",
+     "3월분 임대료는 늦게 내더라도 여전히 던모어로 보내셔야 합니다."
+    ],
+    [
+     "Rent for April and all later months is payable to Pellworth through our tenant portal; login details will be mailed to each suite by March 19.",
+     "4월분과 그 이후의 임대료는 저희 세입자 포털을 통해 펠워스에 납부하시면 되며, 로그인 정보는 3월 19일까지 각 사무실로 우송됩니다."
+    ],
+    [
+     "Dunmore will forward misdirected payments until June 30.",
+     "던모어는 잘못 보내진 임대료를 6월 30일까지 저희에게 전달해 줄 예정입니다."
+    ],
+    [
+     "However, this can take up to ten business days, and we will not waive late charges that result.",
+     "다만 최대 영업일 10일이 걸릴 수 있으며, 그로 인해 발생한 연체료는 면제해 드리지 않습니다."
+    ],
+    [
+     "¶",
+     ""
+    ],
+    [
+     "Security deposits will be transferred automatically.",
+     "임대 보증금은 자동으로 이전됩니다."
+    ],
+    [
+     "If Dunmore gave you permission to alter your suite, however, please send us a copy of the written approval by March 26.",
+     "그러나 던모어로부터 사무실 변경 허가를 받으셨다면, 서면 승인서 사본을 3월 26일까지 저희에게 보내 주시기 바랍니다."
+    ],
+    [
+     "Without it, we cannot exempt the work from the clause in your lease requiring that suites be returned to their original layout when tenants leave.",
+     "승인서가 없으면, 퇴거 시 사무실을 원래 구조로 되돌려야 한다는 임대차 계약 조항에서 해당 공사를 제외해 드릴 수 없습니다."
+    ]
+   ]
+  }
+ ],
+ "qs": [
+  {
+   "t": "detail",
+   "q": "What are tenants warned about?",
+   "qko": "세입자들은 무엇에 대해 주의를 받고 있는가?",
+   "c": [
+    "Being charged a fee after paying the wrong company",
+    "Losing the option to renew their leases after June 30",
+    "Having to pay a second security deposit",
+    "Receiving their login details later than expected"
+   ],
+   "cko": [
+    "엉뚱한 회사에 납부한 뒤 요금이 부과되는 것",
+    "6월 30일 이후 계약 갱신 선택권을 잃는 것",
+    "보증금을 한 번 더 내야 하는 것",
+    "로그인 정보를 예상보다 늦게 받는 것"
+   ],
+   "why": "던모어로 잘못 보낸 임대료는 전달되는 데 최대 영업일 10일이 걸리고, 그로 인한 연체료는 면제되지 않는다고 했습니다. 즉 잘못 납부하면 연체료가 붙을 수 있다는 주의입니다.",
+   "x": [
+    "갱신 선택권은 바뀌지 않으며, 6월 30일은 잘못 보낸 임대료를 전달해 주는 마지막 날입니다.",
+    "보증금은 자동으로 이전되므로 다시 낼 필요가 없습니다.",
+    "로그인 정보는 3월 19일까지 우송된다고 했을 뿐, 늦어진다는 경고는 없습니다."
+   ],
+   "ev": [
+    [
+     0,
+     6
+    ],
+    [
+     0,
+     7
+    ]
+   ],
+   "pp": [
+    "misdirected payments / late charges",
+    "paying the wrong company / a fee"
+   ]
+  },
+  {
+   "t": "infer",
+   "q": "Who most likely should contact Pellworth by March 26?",
+   "qko": "3월 26일까지 펠워스에 연락해야 할 사람은 누구이겠는가?",
+   "c": [
+    "A tenant who removed a wall with Dunmore's consent",
+    "A tenant who has not yet paid the rent for March",
+    "A tenant who would like a security deposit returned",
+    "A tenant who intends to move out before April"
+   ],
+   "cko": [
+    "던모어의 동의를 받아 벽을 없앤 세입자",
+    "3월분 임대료를 아직 내지 않은 세입자",
+    "보증금을 돌려받고 싶은 세입자",
+    "4월 이전에 이사할 계획인 세입자"
+   ],
+   "why": "사무실을 변경해도 된다는 허가를 던모어에서 받은 세입자는 승인서 사본을 3월 26일까지 보내야 합니다. 벽을 없앤 것은 사무실 구조 변경의 구체적인 예입니다.",
+   "x": [
+    "3월분 임대료는 늦더라도 던모어로 보내라고 했으므로 펠워스에 연락할 일이 아닙니다.",
+    "보증금은 자동으로 이전된다고만 했고, 반환 신청 기한은 나오지 않습니다.",
+    "퇴거 시 원상 복구 조항이 언급되었을 뿐, 퇴거 예정자가 이 날짜까지 연락하라는 내용은 없습니다."
+   ],
+   "ev": [
+    [
+     0,
+     10
+    ],
+    [
+     0,
+     11
+    ]
+   ],
+   "pp": [
+    "gave you permission to alter your suite",
+    "removed a wall with Dunmore's consent"
+   ]
+  }
+ ],
+ "w": [
+  "misdirected=잘못 보내진",
+  "waive=(요금 등을) 면제하다",
+  "exempt A from B=A를 B에서 면제하다",
+  "clause=(계약서의) 조항",
+  "alter=변경하다"
+ ]
+},
+{
+ "id": "p7-e3-03",
+ "set": "single",
+ "lv": 4,
+ "title": "번역 회사 청구서",
+ "docs": [
+  {
+   "kind": "invoice",
+   "head": [
+    [
+     "Lexora Translation Partners",
+     "Invoice No. 4471"
+    ],
+    [
+     "Client",
+     "Stellan Medical Devices"
+    ],
+    [
+     "Issued",
+     "May 14"
+    ],
+    [
+     "Payment due",
+     "June 13"
+    ]
+   ],
+   "table": {
+    "cols": [
+     "Service (patient monitor manual, English to German)",
+     "Quantity",
+     "Rate",
+     "Amount"
+    ],
+    "rows": [
+     [
+      "Translation, new text",
+      "12,000 words",
+      "$0.16",
+      "$1,920.00"
+     ],
+     [
+      "Translation, repeated text",
+      "5,000 words",
+      "$0.04",
+      "$200.00"
+     ],
+     [
+      "Review by a second linguist",
+      "17,000 words",
+      "$0.03",
+      "$510.00"
+     ],
+     [
+      "Page layout",
+      "6 hours",
+      "$45.00",
+      "$270.00"
+     ],
+     [
+      "Subtotal",
+      "",
+      "",
+      "$2,900.00"
+     ],
+     [
+      "Rush surcharge (20% of new text)",
+      "",
+      "",
+      "$384.00"
+     ],
+     [
+      "Credit from invoice no. 4398",
+      "",
+      "",
+      "-$150.00"
+     ],
+     [
+      "Total due",
+      "",
+      "",
+      "$3,134.00"
+     ]
+    ]
+   },
+   "s": [
+    [
+     "Text that matches material we have already translated for you is billed at the lower, repeated-text rate.",
+     "저희가 이미 번역해 드린 자료와 일치하는 글은 더 낮은 반복 텍스트 요율로 청구됩니다."
+    ],
+    [
+     "Review by a second linguist is optional for most projects but is always included for medical and legal documents.",
+     "두 번째 언어 전문가의 검토는 대부분의 작업에서 선택 사항이지만, 의료 및 법률 문서에는 항상 포함됩니다."
+    ],
+    [
+     "The rush surcharge applies to orders that must be completed within five business days.",
+     "긴급 할증료는 영업일 5일 이내에 완료해야 하는 주문에 적용됩니다."
+    ],
+    [
+     "For orders placed on or after July 1, it will be calculated on the entire subtotal.",
+     "7월 1일 이후에 접수된 주문에 대해서는 소계 전체를 기준으로 계산됩니다."
+    ],
+    [
+     "The credit corrects invoice no. 4398, on which one item was mistakenly listed twice.",
+     "공제액은 한 항목이 실수로 두 번 기재되었던 청구서 4398번을 바로잡은 것입니다."
+    ]
+   ]
+  }
+ ],
+ "qs": [
+  {
+   "t": "infer",
+   "q": "What is implied about the review by a second linguist?",
+   "qko": "두 번째 언어 전문가의 검토에 대해 암시된 것은 무엇인가?",
+   "c": [
+    "The client could not have declined it.",
+    "The client was charged for it twice.",
+    "It covered only the new text.",
+    "It took six hours to complete."
+   ],
+   "cko": [
+    "고객이 거절할 수 없었다.",
+    "고객에게 두 번 청구되었다.",
+    "새로운 텍스트만 대상으로 했다.",
+    "완료하는 데 여섯 시간이 걸렸다."
+   ],
+   "why": "이 검토는 의료 문서에는 항상 포함된다고 했고, 작업물은 의료 기기 회사의 환자 모니터 설명서입니다. 따라서 고객이 뺄 수 있는 항목이 아니었습니다.",
+   "x": [
+    "두 번 기재된 항목은 이전 청구서 4398번에 있었으며 어떤 항목인지는 나오지 않습니다.",
+    "검토 분량은 17,000단어로, 새 텍스트 12,000단어와 반복 텍스트 5,000단어를 합한 수치입니다.",
+    "여섯 시간은 페이지 편집 작업의 수량입니다."
+   ],
+   "ev": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     "r2"
+    ]
+   ],
+   "pp": [
+    "always included",
+    "could not have declined it"
+   ]
+  },
+  {
+   "t": "detail",
+   "q": "According to the invoice, how will the rush surcharge change in July?",
+   "qko": "청구서에 따르면 긴급 할증료는 7월에 어떻게 바뀌는가?",
+   "c": [
+    "It will be based on more of the charges in an order.",
+    "It will no longer be applied to medical documents.",
+    "It will be raised to a higher percentage.",
+    "It will apply to orders due within five business days."
+   ],
+   "cko": [
+    "주문의 더 많은 요금 항목을 기준으로 계산될 것이다.",
+    "의료 문서에는 더 이상 적용되지 않을 것이다.",
+    "더 높은 비율로 인상될 것이다.",
+    "영업일 5일 이내에 완료해야 하는 주문에 적용될 것이다."
+   ],
+   "why": "현재는 새 텍스트 금액의 20%이지만, 7월 1일부터는 소계 전체를 기준으로 계산됩니다. 즉 할증의 기준이 되는 요금 항목이 늘어납니다.",
+   "x": [
+    "의료 문서에 관한 설명은 두 번째 검토에 대한 것이며 할증료 면제와는 관계가 없습니다.",
+    "바뀌는 것은 계산 기준 금액이며, 비율이 오른다는 말은 없습니다.",
+    "5일 이내 주문에 적용된다는 것은 이미 시행 중인 조건이므로 변경 사항이 아닙니다."
+   ],
+   "ev": [
+    [
+     0,
+     3
+    ],
+    [
+     0,
+     "r5"
+    ]
+   ],
+   "pp": [
+    "calculated on the entire subtotal",
+    "based on more of the charges"
+   ]
+  }
+ ],
+ "w": [
+  "surcharge=추가 요금, 할증료",
+  "subtotal=소계",
+  "linguist=언어 전문가",
+  "credit=(청구서의) 공제액",
+  "optional=선택적인"
+ ]
+},
+{
+ "id": "p7-e3-04",
+ "set": "single",
+ "lv": 3,
+ "title": "공예 협동조합 회원 모집",
+ "docs": [
+  {
+   "kind": "ad",
+   "head": [
+    [
+     "Tannery Row Craft Cooperative",
+     "Sell More, Share the Load"
+    ]
+   ],
+   "s": [
+    [
+     "For 19 years, our cooperative has given independent potters, weavers, and woodworkers a storefront that none of them could afford alone.",
+     "19년 동안 저희 협동조합은 독립 도예가, 직조공, 목공예가에게 혼자서는 감당할 수 없는 매장을 제공해 왔습니다."
+    ],
+    [
+     "This fall, four places will open up.",
+     "올가을에 네 자리가 비게 됩니다."
+    ],
+    [
+     "¶",
+     ""
+    ],
+    [
+     "Members keep 85 percent of every sale, compared with about half at a typical gallery.",
+     "회원은 판매액의 85퍼센트를 가져가는데, 일반 화랑에서는 약 절반에 그칩니다."
+    ],
+    [
+     "In return, they pay $60 a month and spend two days a month behind the counter.",
+     "그 대신 매달 60달러를 내고 한 달에 이틀은 매장에서 근무합니다."
+    ],
+    [
+     "We take care of card processing, window displays, and our online shop, though members supply their own photographs for the site.",
+     "카드 결제 처리, 진열창 장식, 온라인 상점은 저희가 맡지만, 사이트에 올릴 사진은 회원이 직접 제공합니다."
+    ],
+    [
+     "¶",
+     ""
+    ],
+    [
+     "No sales experience is necessary, but every item must be made by hand by the applicant.",
+     "판매 경험은 필요하지 않지만, 모든 물건은 지원자가 손으로 직접 만든 것이어야 합니다."
+    ],
+    [
+     "Pieces assembled from purchased kits will not be considered.",
+     "구입한 키트를 조립한 작품은 심사하지 않습니다."
+    ],
+    [
+     "Current members will judge applications on the basis of five samples.",
+     "현 회원들이 견본 다섯 점을 바탕으로 지원서를 심사합니다."
+    ],
+    [
+     "Because we avoid admitting several people who work in the same material, even a strong candidate may be asked to wait for a later round.",
+     "같은 재료를 쓰는 사람을 여러 명 받지는 않기 때문에, 우수한 지원자라도 다음 모집까지 기다려 달라는 요청을 받을 수 있습니다."
+    ],
+    [
+     "¶",
+     ""
+    ],
+    [
+     "Samples must reach us by September 17, and decisions will be announced on October 4.",
+     "견본은 9월 17일까지 도착해야 하며, 결과는 10월 4일에 발표됩니다."
+    ]
+   ]
+  }
+ ],
+ "qs": [
+  {
+   "t": "not",
+   "q": "What is NOT mentioned as a responsibility of members?",
+   "qko": "회원의 의무로 언급되지 않은 것은 무엇인가?",
+   "c": [
+    "Arranging items in the shop window",
+    "Making a regular payment",
+    "Taking shifts in the store",
+    "Providing pictures of their work"
+   ],
+   "cko": [
+    "매장 진열창에 물건을 배치하는 것",
+    "정기적으로 돈을 내는 것",
+    "매장에서 교대로 근무하는 것",
+    "작품 사진을 제공하는 것"
+   ],
+   "why": "진열창 장식(window displays)은 카드 결제 처리와 함께 협동조합이 맡는다고 했으므로 회원의 의무가 아닙니다.",
+   "x": [
+    "매달 60달러를 낸다는 내용이 있습니다.",
+    "한 달에 이틀은 매장 계산대에서 근무한다는 내용이 있습니다.",
+    "사이트에 올릴 사진은 회원이 직접 제공한다는 내용이 있습니다."
+   ],
+   "ev": [
+    [
+     0,
+     4
+    ],
+    [
+     0,
+     5
+    ]
+   ],
+   "pp": [
+    "spend two days a month behind the counter",
+    "taking shifts in the store"
+   ]
+  },
+  {
+   "t": "detail",
+   "q": "Why might a skilled applicant be asked to wait?",
+   "qko": "실력 있는 지원자가 기다려 달라는 요청을 받을 수 있는 이유는 무엇인가?",
+   "c": [
+    "To keep a variety of crafts among the members",
+    "To give judges time to examine more samples",
+    "To let the applicant gain experience in sales",
+    "To confirm that no purchased kits were used"
+   ],
+   "cko": [
+    "회원들의 공예 분야를 다양하게 유지하려고",
+    "심사자들이 더 많은 견본을 살펴볼 시간을 주려고",
+    "지원자가 판매 경험을 쌓게 하려고",
+    "구입한 키트를 쓰지 않았는지 확인하려고"
+   ],
+   "why": "같은 재료를 쓰는 사람을 여러 명 받지 않으려 하기 때문에 우수한 지원자도 기다릴 수 있다고 했습니다. 이는 회원들의 분야가 겹치지 않게 다양성을 유지하려는 것입니다.",
+   "x": [
+    "견본은 다섯 점을 심사한다고만 했고, 심사 시간이 부족하다는 말은 없습니다.",
+    "판매 경험은 필요하지 않다고 했습니다.",
+    "키트 조립품은 심사하지 않는다는 규정은 있지만, 기다리게 하는 이유로 제시되지 않았습니다."
+   ],
+   "ev": [
+    [
+     0,
+     10
+    ]
+   ],
+   "pp": [
+    "avoid admitting several people who work in the same material",
+    "keep a variety of crafts"
+   ]
+  }
+ ],
+ "w": [
+  "cooperative=협동조합",
+  "weaver=직조공",
+  "storefront=(거리에 면한) 매장",
+  "assemble=조립하다",
+  "on the basis of=~을 바탕으로"
+ ]
+},
+{
+ "id": "p7-e3-05",
+ "set": "single",
+ "lv": 4,
+ "title": "기내식 온도 문제와 해결책",
+ "docs": [
+  {
+   "kind": "email",
+   "head": [
+    [
+     "To",
+     "Priya Raghunathan, Corvane Air"
+    ],
+    [
+     "From",
+     "Matthias Oyelaran, Altura Inflight Kitchens"
+    ],
+    [
+     "Date",
+     "Tuesday, April 20"
+    ],
+    [
+     "Subject",
+     "Evening meals"
+    ]
+   ],
+   "s": [
+    [
+     "Dear Ms. Raghunathan,",
+     "라구나탄 씨께,"
+    ],
+    [
+     "¶",
+     ""
+    ],
+    [
+     "Thank you for forwarding the passenger comments about lukewarm meals on flights 318 and 322.",
+     "318편과 322편의 미지근한 기내식에 관한 승객 의견을 전달해 주셔서 감사합니다."
+    ],
+    [
+     "We have traced them to a single cause.",
+     "저희는 그 원인이 하나라는 것을 알아냈습니다."
+    ],
+    [
+     "¶",
+     ""
+    ],
+    [
+     "Since the airport moved both flights to Concourse D in March, our trucks have had to pass through an additional security gate, which adds about 25 minutes to each trip.",
+     "3월에 공항에서 두 항공편을 D 탑승동으로 옮긴 뒤로 저희 트럭은 보안 검문소를 한 곳 더 통과해야 하며, 이 때문에 운행할 때마다 약 25분이 더 걸립니다."
+    ],
+    [
+     "Your morning flights, which still leave from Concourse A, have not been affected.",
+     "여전히 A 탑승동에서 출발하는 귀사의 아침 항공편은 영향을 받지 않았습니다."
+    ],
+    [
+     "¶",
+     ""
+    ],
+    [
+     "Preparing the evening meals later is not an option, as our kitchen is at capacity between four and six o'clock.",
+     "4시에서 6시 사이에는 저희 주방이 최대로 가동되기 때문에 저녁 기내식을 더 늦게 준비하는 것은 불가능합니다."
+    ],
+    [
+     "A better answer is insulated carts, which keep food hot for 90 minutes rather than 50.",
+     "더 나은 해결책은 단열 카트인데, 음식을 50분이 아니라 90분 동안 뜨겁게 유지해 줍니다."
+    ],
+    [
+     "Another client has agreed to lend us 12 of them until yours arrive, so they could be in use by Monday, April 26.",
+     "귀사의 카트가 도착할 때까지 다른 고객사가 12대를 빌려주기로 해서, 4월 26일 월요일까지는 사용을 시작할 수 있습니다."
+    ],
+    [
+     "You would pay nothing extra for the rest of the contract year.",
+     "남은 계약 연도 동안 추가로 내실 비용은 없습니다."
+    ],
+    [
+     "¶",
+     ""
+    ],
+    [
+     "The carts are four centimeters wider than the ones you have now.",
+     "이 카트는 지금 쓰시는 것보다 폭이 4센티미터 더 넓습니다."
+    ],
+    [
+     "Before we go any further, could you have your cabin team make sure that they will go into the galleys on both aircraft?",
+     "더 진행하기 전에, 두 항공기의 조리실에 이 카트가 들어가는지 객실 팀이 확인하게 해 주시겠습니까?"
+    ],
+    [
+     "Under our contract, we also need your written consent to any change of this kind; a brief reply to this message will do.",
+     "계약에 따라 이런 변경에는 귀사의 서면 동의도 필요한데, 이 메일에 간단히 답장해 주시면 충분합니다."
+    ],
+    [
+     "¶",
+     ""
+    ],
+    [
+     "Matthias Oyelaran",
+     "마티아스 오옐라란 드림"
+    ]
+   ]
+  }
+ ],
+ "qs": [
+  {
+   "t": "purpose",
+   "q": "Why was the e-mail written?",
+   "qko": "이메일을 쓴 이유는 무엇인가?",
+   "c": [
+    "To seek approval for new equipment",
+    "To propose a later preparation time",
+    "To announce that some flights have been moved",
+    "To ask for details about a complaint"
+   ],
+   "cko": [
+    "새 장비에 대한 승인을 구하려고",
+    "더 늦은 준비 시간을 제안하려고",
+    "일부 항공편이 옮겨졌음을 알리려고",
+    "불만 사항의 세부 내용을 물으려고"
+   ],
+   "why": "원인을 설명한 뒤 단열 카트를 해결책으로 제시하고, 카트가 들어가는지 확인과 서면 동의를 요청합니다. 글 전체가 새 장비 도입 승인을 얻는 데 초점을 둡니다.",
+   "x": [
+    "더 늦게 준비하는 방법은 불가능하다고 직접 밝혔습니다.",
+    "항공편의 탑승동 이동은 공항이 3월에 한 일로, 원인을 설명하기 위한 배경 정보입니다.",
+    "승객 의견은 이미 전달받아 원인까지 파악한 상태입니다."
+   ],
+   "ev": [
+    [
+     0,
+     9
+    ],
+    [
+     0,
+     15
+    ]
+   ],
+   "pp": [
+    "need your written consent",
+    "seek approval"
+   ]
+  },
+  {
+   "t": "infer",
+   "q": "What is suggested about Concourse A?",
+   "qko": "A 탑승동에 대해 암시된 것은 무엇인가?",
+   "c": [
+    "Trucks can reach it faster than Concourse D.",
+    "Flights 318 and 322 are expected to return to it.",
+    "Its departures are limited to the morning hours.",
+    "It was equipped with a new security gate in March."
+   ],
+   "cko": [
+    "트럭이 D 탑승동보다 빨리 갈 수 있다.",
+    "318편과 322편이 그곳으로 돌아올 예정이다.",
+    "출발편이 아침 시간대로 제한되어 있다.",
+    "3월에 새 보안 검문소가 설치되었다."
+   ],
+   "why": "D 탑승동으로 옮긴 뒤 검문소가 하나 늘어 25분이 더 걸렸고, A 탑승동에서 출발하는 항공편은 영향을 받지 않았습니다. 따라서 A 탑승동까지는 시간이 덜 걸린다고 볼 수 있습니다.",
+   "x": [
+    "두 항공편이 다시 옮겨진다는 언급은 없습니다.",
+    "코베인 항공의 아침 항공편이 그곳에서 출발한다고 했을 뿐, 탑승동 전체의 운영 시간은 알 수 없습니다.",
+    "추가 검문소는 D 탑승동으로 가는 길에 통과하는 것이며 새로 설치되었다는 말도 없습니다."
+   ],
+   "ev": [
+    [
+     0,
+     5
+    ],
+    [
+     0,
+     6
+    ]
+   ]
+  },
+  {
+   "t": "detail",
+   "q": "What does Mr. Oyelaran ask Ms. Raghunathan to have her team do?",
+   "qko": "오옐라란 씨는 라구나탄 씨에게 팀이 무엇을 하게 해 달라고 요청하는가?",
+   "c": [
+    "Check whether some items will fit in a space",
+    "Return a dozen carts that were borrowed",
+    "Record the temperature of meals on two flights",
+    "Sign an updated version of a contract"
+   ],
+   "cko": [
+    "어떤 물건이 공간에 들어가는지 확인하기",
+    "빌린 카트 12대를 돌려주기",
+    "두 항공편의 기내식 온도를 기록하기",
+    "갱신된 계약서에 서명하기"
+   ],
+   "why": "카트의 폭이 더 넓으므로 두 항공기의 조리실(galley)에 들어가는지 객실 팀이 확인하게 해 달라고 했습니다.",
+   "x": [
+    "카트 12대는 다른 고객사가 빌려주기로 한 것이며 반납을 요청하지 않습니다.",
+    "온도 유지 시간이 언급되지만, 온도를 측정해 달라는 요청은 없습니다.",
+    "계약에 따라 동의가 필요할 뿐이며, 간단한 답장이면 된다고 했습니다."
+   ],
+   "ev": [
+    [
+     0,
+     13
+    ],
+    [
+     0,
+     14
+    ]
+   ],
+   "pp": [
+    "make sure that they will go into the galleys",
+    "check whether some items will fit in a space"
+   ]
+  }
+ ],
+ "w": [
+  "lukewarm=미지근한",
+  "trace A to B=A의 원인이 B임을 밝혀내다",
+  "at capacity=최대로 가동 중인",
+  "insulated=단열 처리된",
+  "galley=(항공기의) 조리실",
+  "consent=동의"
+ ]
+},
+{
+ "id": "p7-e3-06",
+ "set": "single",
+ "lv": 4,
+ "title": "이동식 와인 병입 회사",
+ "docs": [
+  {
+   "kind": "article",
+   "head": [
+    [
+     "Headline",
+     "Bottling Line on Wheels Finds Its Market"
+    ]
+   ],
+   "s": [
+    [
+     "ORRINVALE (June 9) – When Celeste Abiodun parked a converted truck trailer outside the Hollis Creek winery six years ago, local growers came mostly to stare. [1]",
+     "오린베일 (6월 9일) – 6년 전 셀레스트 아비오둔이 개조한 트럭 트레일러를 홀리스 크리크 와이너리 앞에 세웠을 때, 지역 재배자들은 대부분 구경하러 왔다."
+    ],
+    [
+     "Today, her firm, Rolling Cork, fills 2.4 million bottles a year for 41 wineries, and its fall calendar is already full.",
+     "오늘날 그의 회사 롤링 코르크는 41개 와이너리를 위해 연간 240만 병을 채우며, 가을 일정은 이미 꽉 찼다."
+    ],
+    [
+     "¶",
+     ""
+    ],
+    [
+     "The appeal is easy to explain.",
+     "인기의 이유는 설명하기 쉽다."
+    ],
+    [
+     "A bottling line costs a small winery upward of $300,000 and stands unused for all but a few days of the year.",
+     "병입 설비는 소규모 와이너리에 30만 달러가 넘는 비용이 들지만 1년에 며칠을 빼고는 쓰이지 않는다."
+    ],
+    [
+     "Rolling Cork brings the machinery and two technicians to the customer's door and charges by the case. [2]",
+     "롤링 코르크는 기계와 기술자 두 명을 고객의 문 앞까지 데려가고 상자 단위로 요금을 받는다."
+    ],
+    [
+     "¶",
+     ""
+    ],
+    [
+     "The arrangement has its limits.",
+     "이 방식에도 한계는 있다."
+    ],
+    [
+     "The trailer needs level ground and a strong electrical supply, which some older estates lack.",
+     "트레일러에는 평평한 땅과 충분한 전력 공급이 필요한데, 일부 오래된 농장에는 이것이 없다."
+    ],
+    [
+     "A rainy harvest can also push back every customer's schedule at once, as happened two years ago, when three wineries had to wait until January.",
+     "또한 수확기에 비가 많이 오면 모든 고객의 일정이 한꺼번에 밀릴 수 있는데, 2년 전에 그런 일이 생겨 와이너리 세 곳이 1월까지 기다려야 했다."
+    ],
+    [
+     "Ms. Abiodun now has clients reserve a second date, which is released if it is not needed.",
+     "아비오둔 씨는 이제 고객이 예비 날짜를 하나 더 예약하게 하며, 필요 없으면 그 날짜는 취소된다."
+    ],
+    [
+     "¶",
+     ""
+    ],
+    [
+     "Some growers also worried that wine bottled in a trailer would not keep as well. [3]",
+     "일부 재배자는 트레일러에서 병입한 와인이 그만큼 오래 보관되지 않을 것이라고 걱정하기도 했다."
+    ],
+    [
+     "Researchers at Penbrook College compared such wines with others bottled indoors and, after 18 months, could find no measurable difference.",
+     "펜브룩 대학 연구진이 그런 와인을 실내에서 병입한 와인과 비교했는데, 18개월 후에도 측정할 만한 차이를 찾지 못했다."
+    ],
+    [
+     "¶",
+     ""
+    ],
+    [
+     "A second trailer, due in February, will be able to fill cans as well as bottles, a step that several customers have been urging. [4]",
+     "2월에 들어올 두 번째 트레일러는 병뿐 아니라 캔도 채울 수 있는데, 이는 여러 고객이 요청해 온 것이다."
+    ],
+    [
+     "Hollis Creek, meanwhile, has installed a line of its own.",
+     "한편 홀리스 크리크는 자체 설비를 설치했다."
+    ],
+    [
+     "Ms. Abiodun calls that a compliment: only after years of growth with Rolling Cork's help, she says, did the winery have enough wine to justify the expense.",
+     "아비오둔 씨는 그것을 칭찬으로 여긴다. 롤링 코르크의 도움으로 수년간 성장한 뒤에야 그 와이너리가 비용을 정당화할 만큼 많은 와인을 갖게 되었다는 것이다."
+    ]
+   ]
+  }
+ ],
+ "qs": [
+  {
+   "t": "detail",
+   "q": "Why are Rolling Cork's clients asked to reserve two dates?",
+   "qko": "롤링 코르크의 고객들이 날짜를 두 개 예약하도록 요청받는 이유는 무엇인가?",
+   "c": [
+    "To allow for delays caused by weather",
+    "To allow bottles and cans to be filled separately",
+    "To give technicians time to test the power supply",
+    "To give researchers a chance to collect samples"
+   ],
+   "cko": [
+    "날씨로 인한 지연에 대비하려고",
+    "병과 캔을 따로 채울 수 있게 하려고",
+    "기술자들이 전력 공급을 점검할 시간을 주려고",
+    "연구자들이 견본을 모을 기회를 주려고"
+   ],
+   "why": "비가 많이 온 수확기에 일정이 한꺼번에 밀린 일이 있었고, 이제는 예비 날짜를 예약하게 한다고 했습니다. 따라서 날씨로 인한 지연에 대비한 조치입니다.",
+   "x": [
+    "캔을 채우는 기능은 2월에 들어올 두 번째 트레일러에 관한 내용입니다.",
+    "충분한 전력이 필요하다는 조건은 있지만, 이를 점검하려고 날짜를 하나 더 잡는 것은 아닙니다.",
+    "대학 연구는 병입한 와인의 보관 상태를 비교한 것으로 예약 방식과 관계가 없습니다."
+   ],
+   "ev": [
+    [
+     0,
+     9
+    ],
+    [
+     0,
+     10
+    ]
+   ],
+   "pp": [
+    "a rainy harvest can push back every customer's schedule",
+    "delays caused by weather"
+   ]
+  },
+  {
+   "t": "insert",
+   "q": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? \"That fear appears to have been unfounded.\"",
+   "qko": "[1], [2], [3], [4] 중 다음 문장이 들어가기에 가장 알맞은 곳은? \"그 걱정은 근거가 없었던 것으로 보인다.\"",
+   "c": [
+    "[1]",
+    "[2]",
+    "[3]",
+    "[4]"
+   ],
+   "a": 2,
+   "why": "That fear가 가리킬 걱정이 바로 앞에 있어야 합니다. [3] 앞에는 와인이 오래 보관되지 않을 것이라는 재배자들의 걱정이 나오고, 뒤에는 차이가 없었다는 연구 결과가 나와 '근거가 없었다'는 말을 뒷받침합니다.",
+   "x": [
+    "[1] 앞에는 재배자들이 구경하러 왔다는 내용만 있고 두려움이나 걱정은 나오지 않습니다.",
+    "[2] 앞은 롤링 코르크의 서비스와 요금 방식에 대한 설명이라 That fear가 가리킬 대상이 없습니다.",
+    "[4] 앞은 고객들이 요청해 온 캔 충전 기능에 관한 내용으로 걱정이 아니라 기대에 해당합니다."
+   ],
+   "ev": [
+    [
+     0,
+     12
+    ],
+    [
+     0,
+     13
+    ]
+   ]
+  },
+  {
+   "t": "infer",
+   "q": "What is suggested about Hollis Creek?",
+   "qko": "홀리스 크리크에 대해 암시된 것은 무엇인가?",
+   "c": [
+    "It produces more wine than it did six years ago.",
+    "It had to postpone its bottling until January.",
+    "It has asked for its wine to be sold in cans.",
+    "It lacks the power supply needed for a trailer."
+   ],
+   "cko": [
+    "6년 전보다 더 많은 와인을 생산한다.",
+    "병입을 1월까지 미뤄야 했다.",
+    "와인을 캔에 담아 팔게 해 달라고 요청했다.",
+    "트레일러에 필요한 전력 공급이 부족하다."
+   ],
+   "why": "롤링 코르크의 도움으로 수년간 성장한 뒤에야 자체 설비 비용을 정당화할 만큼 와인이 많아졌다고 했습니다. 6년 전 첫 방문 때보다 생산량이 늘었음을 알 수 있습니다.",
+   "x": [
+    "와이너리 세 곳이 1월까지 기다렸다고 했지만 홀리스 크리크가 그중 하나라는 말은 없습니다.",
+    "캔 충전을 요청한 것은 '여러 고객'이며 홀리스 크리크라고 밝히지 않았습니다.",
+    "전력이 부족한 곳은 일부 오래된 농장이라고 했고, 홀리스 크리크에는 트레일러가 실제로 방문했습니다."
+   ],
+   "ev": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     16
+    ],
+    [
+     0,
+     17
+    ]
+   ],
+   "pp": [
+    "years of growth / enough wine to justify the expense",
+    "produces more wine"
+   ]
+  }
+ ],
+ "w": [
+  "converted=개조된",
+  "upward of=~보다 많은, ~ 이상",
+  "level=평평한",
+  "keep=(음식·술이) 상하지 않고 보관되다",
+  "unfounded=근거 없는",
+  "justify=정당화하다"
+ ]
+},
+{
+ "id": "p7-e3-07",
+ "set": "single",
+ "lv": 4,
+ "title": "호텔 2단계 보수 공사",
+ "docs": [
+  {
+   "kind": "memo",
+   "head": [
+    [
+     "To",
+     "General managers, Belhaven Hotels"
+    ],
+    [
+     "From",
+     "Sunniva Karimi, Vice President of Properties"
+    ],
+    [
+     "Date",
+     "Monday, February 15"
+    ],
+    [
+     "Subject",
+     "Renovation, phase two"
+    ]
+   ],
+   "s": [
+    [
+     "Phase one, which covered our five airport hotels, ended on January 29, slightly under budget.",
+     "공항 호텔 다섯 곳을 대상으로 한 1단계 공사는 예산보다 약간 적은 비용으로 1월 29일에 끝났습니다."
+    ],
+    [
+     "Phase two will bring the same room design to our seven downtown hotels, beginning on March 15.",
+     "2단계에서는 3월 15일부터 도심 호텔 일곱 곳에 같은 객실 디자인을 적용합니다."
+    ],
+    [
+     "¶",
+     ""
+    ],
+    [
+     "The main complaint from guests during phase one was noise.",
+     "1단계 때 투숙객의 주된 불만은 소음이었습니다."
+    ],
+    [
+     "This time, therefore, contractors will work on one floor at a time, and the floors directly above and below it will be kept empty.",
+     "그래서 이번에는 시공업체가 한 번에 한 층씩 작업하고, 바로 위층과 아래층은 비워 둘 것입니다."
+    ],
+    [
+     "As much as a third of your rooms may be unavailable at once, so please accept no new group bookings for dates before September.",
+     "한 번에 객실의 3분의 1까지 이용할 수 없을 수 있으니, 9월 이전 날짜의 신규 단체 예약은 받지 마시기 바랍니다."
+    ],
+    [
+     "Group contracts that have already been signed will be honored.",
+     "이미 체결된 단체 계약은 그대로 이행합니다."
+    ],
+    [
+     "If you run short of space, my office will pay for rooms at a nearby competitor rather than send guests to another Belhaven hotel across town.",
+     "공간이 모자라면, 투숙객을 시내 반대편의 다른 벨헤이븐 호텔로 보내는 대신 저희 부서에서 가까운 경쟁 호텔의 객실 비용을 부담하겠습니다."
+    ],
+    [
+     "¶",
+     ""
+    ],
+    [
+     "Please do not throw out old furniture.",
+     "오래된 가구는 버리지 마십시오."
+    ],
+    [
+     "A charity, New Threshold, will collect it on the last Friday of each month.",
+     "자선 단체인 뉴 스레숄드가 매월 마지막 금요일에 수거할 것입니다."
+    ],
+    [
+     "¶",
+     ""
+    ],
+    [
+     "Finally, do not advertise the new rooms at a higher rate yet.",
+     "마지막으로, 새 객실을 아직 더 높은 요금으로 광고하지 마십시오."
+    ],
+    [
+     "Guests at the airport hotels told us that the rooms had improved but that breakfast had not, and I would like to correct the second before we charge more for the first.",
+     "공항 호텔 투숙객들은 객실은 나아졌지만 조식은 그렇지 않다고 했습니다. 객실 요금을 올리기 전에 조식부터 바로잡고 싶습니다."
+    ],
+    [
+     "New rates will be sent to you once the revised menu is in place.",
+     "개편된 메뉴가 도입되면 새 요금을 보내 드리겠습니다."
+    ]
+   ]
+  }
+ ],
+ "qs": [
+  {
+   "t": "detail",
+   "q": "What will be done differently in phase two?",
+   "qko": "2단계에서는 무엇이 달라지는가?",
+   "c": [
+    "Rooms near the work area will be left vacant.",
+    "A new design will be used for guest rooms.",
+    "Displaced guests will be moved to other Belhaven hotels.",
+    "Work will be limited to one hotel at a time."
+   ],
+   "cko": [
+    "작업 구역 근처의 객실을 비워 둘 것이다.",
+    "객실에 새로운 디자인을 사용할 것이다.",
+    "객실이 없는 투숙객을 다른 벨헤이븐 호텔로 옮길 것이다.",
+    "한 번에 호텔 한 곳씩만 공사할 것이다."
+   ],
+   "why": "1단계의 소음 불만 때문에 이번에는(This time) 작업하는 층의 바로 위층과 아래층을 비워 둔다고 했습니다.",
+   "x": [
+    "2단계에는 1단계와 같은 객실 디자인을 적용한다고 했습니다.",
+    "다른 벨헤이븐 호텔로 보내지 않고 가까운 경쟁 호텔의 객실 비용을 부담한다고 했습니다.",
+    "한 번에 하나씩 작업하는 단위는 호텔이 아니라 층입니다."
+   ],
+   "ev": [
+    [
+     0,
+     3
+    ],
+    [
+     0,
+     4
+    ]
+   ],
+   "pp": [
+    "the floors directly above and below it will be kept empty",
+    "rooms near the work area will be left vacant"
+   ]
+  },
+  {
+   "t": "vocab",
+   "q": "The word \"honored\" in paragraph 2 is closest in meaning to",
+   "qko": "두 번째 단락의 \"honored\"와 의미가 가장 가까운 것은?",
+   "c": [
+    "fulfilled",
+    "praised",
+    "celebrated",
+    "rewarded"
+   ],
+   "cko": [
+    "이행되는",
+    "칭찬받는",
+    "기념되는",
+    "보상받는"
+   ],
+   "why": "이미 체결한 단체 계약을 신규 예약 제한과 관계없이 지키겠다는 문맥입니다. 계약과 함께 쓰인 honor는 '(약속·계약을) 이행하다'라는 뜻이므로 fulfilled가 맞습니다.",
+   "x": [
+    "honor에는 사람을 '기리다'라는 뜻이 있지만 계약을 칭찬한다는 말은 문맥에 맞지 않습니다.",
+    "행사나 업적을 기념한다는 뜻으로, 계약을 지킨다는 의미가 되지 않습니다.",
+    "보상은 사람이나 성과에 주는 것이며, 계약을 그대로 실행한다는 뜻이 아닙니다."
+   ],
+   "ev": [
+    [
+     0,
+     5
+    ],
+    [
+     0,
+     6
+    ]
+   ]
+  },
+  {
+   "t": "infer",
+   "q": "What does Ms. Karimi imply about room rates?",
+   "qko": "카리미 씨가 객실 요금에 대해 암시하는 것은 무엇인가?",
+   "c": [
+    "They will increase after a food service is improved.",
+    "They have already been raised at the airport hotels.",
+    "They are lower than those of nearby competitors.",
+    "They are set by each hotel's general manager."
+   ],
+   "cko": [
+    "식사 서비스가 개선된 뒤에 오를 것이다.",
+    "공항 호텔에서는 이미 올랐다.",
+    "인근 경쟁 호텔보다 낮다.",
+    "각 호텔의 총지배인이 정한다."
+   ],
+   "why": "객실 요금을 올리기 전에 조식을 먼저 바로잡겠다고 했고, 개편된 메뉴가 도입되면 새 요금을 보내겠다고 했습니다. 조식이 개선된 뒤 요금이 오른다는 뜻입니다.",
+   "x": [
+    "새 객실을 아직 더 높은 요금으로 광고하지 말라고 했을 뿐, 공항 호텔의 요금이 이미 올랐다는 말은 없습니다.",
+    "경쟁 호텔은 객실이 모자랄 때의 대안으로 나올 뿐, 요금 비교는 없습니다.",
+    "새 요금은 카리미 씨 측에서 총지배인들에게 보내 준다고 했습니다."
+   ],
+   "ev": [
+    [
+     0,
+     12
+    ],
+    [
+     0,
+     13
+    ],
+    [
+     0,
+     14
+    ]
+   ],
+   "pp": [
+    "the revised menu is in place",
+    "a food service is improved"
+   ]
+  }
+ ],
+ "w": [
+  "renovation=보수, 개조",
+  "contractor=시공업체, 도급업자",
+  "honor=(약속·계약을) 이행하다",
+  "run short of=~이 부족해지다",
+  "charity=자선 단체",
+  "in place=시행 중인, 마련된"
+ ]
+},
+{
+ "id": "p7-e3-08",
+ "set": "single",
+ "lv": 4,
+ "title": "라디오 방송국 모금 방송 준비",
+ "docs": [
+  {
+   "kind": "chat",
+   "s": [
+    [
+     "Hello, all. Our spring pledge drive starts in nine days.",
+     "안녕하세요, 여러분. 봄 후원금 모금 방송이 9일 뒤에 시작됩니다.",
+     "Leocadia Finch (1:32 P.M.)"
+    ],
+    [
+     "Samir, how are the recorded interviews coming along?",
+     "사미르, 녹음 인터뷰는 어떻게 되어 가고 있나요?",
+     "Leocadia Finch (1:32 P.M.)"
+    ],
+    [
+     "Five are ready, but the wind drowned out half of what the ferry captain said.",
+     "다섯 개는 준비됐는데, 페리 선장님 인터뷰는 바람 소리에 말의 절반이 묻혔어요.",
+     "Samir Whitlock (1:34 P.M.)"
+    ],
+    [
+     "I've run it through every filter we have, and it still can't be used.",
+     "저희가 가진 필터를 전부 돌려 봤지만 그래도 쓸 수가 없어요.",
+     "Hyun-woo Pae (1:35 P.M.)"
+    ],
+    [
+     "That's the story I wanted to open with! Could she come to the studio?",
+     "그걸로 첫 방송을 시작하고 싶었는데요! 선장님이 스튜디오에 오실 수 있을까요?",
+     "Leocadia Finch (1:37 P.M.)"
+    ],
+    [
+     "She's at sea until the 14th, two days after we start.",
+     "14일까지 바다에 계세요. 우리가 시작하고 이틀 뒤죠.",
+     "Samir Whitlock (1:38 P.M.)"
+    ],
+    [
+     "Why not have her phone in live? We did that with listeners during last month's storm.",
+     "생방송으로 전화 연결을 하면 어때요? 지난달 폭풍 때 청취자들과 그렇게 했잖아요.",
+     "Oksana Ruiz (1:40 P.M.)"
+    ],
+    [
+     "I like that. Samir, please ask her.",
+     "좋네요. 사미르, 선장님께 여쭤봐 주세요.",
+     "Leocadia Finch (1:41 P.M.)"
+    ],
+    [
+     "I'll call the ferry office this afternoon.",
+     "오늘 오후에 페리 사무실에 전화할게요.",
+     "Samir Whitlock (1:43 P.M.)"
+    ],
+    [
+     "While I have you all, there's a problem with the thank-you mugs.",
+     "다들 계신 김에 말씀드리면, 감사 선물용 머그잔에 문제가 있어요.",
+     "Oksana Ruiz (1:44 P.M.)"
+    ],
+    [
+     "The printer has put 91.3 on them.",
+     "인쇄소에서 91.3이라고 찍었어요.",
+     "Oksana Ruiz (1:44 P.M.)"
+    ],
+    [
+     "We haven't been at 91.3 since October! They must have used last year's file.",
+     "우리는 10월 이후로 91.3에서 방송하지 않잖아요! 작년 파일을 쓴 게 틀림없어요.",
+     "Leocadia Finch (1:46 P.M.)"
+    ],
+    [
+     "They did. Correcting it means that the mugs will come on the 11th instead of the 10th.",
+     "맞아요. 수정하면 머그잔이 10일이 아니라 11일에 와요.",
+     "Oksana Ruiz (1:47 P.M.)"
+    ],
+    [
+     "That still leaves us a day.",
+     "그래도 하루는 남네요.",
+     "Leocadia Finch (1:49 P.M.)"
+    ],
+    [
+     "Hyun-woo, can you set up a line for the captain and test it?",
+     "현우 씨, 선장님과 연결할 회선을 준비해서 시험해 줄 수 있나요?",
+     "Leocadia Finch (1:49 P.M.)"
+    ],
+    [
+     "Sure. I'm off tomorrow, but I can do it on Thursday.",
+     "그럼요. 내일은 쉬지만 목요일에 할 수 있어요.",
+     "Hyun-woo Pae (1:50 P.M.)"
+    ]
+   ]
+  }
+ ],
+ "qs": [
+  {
+   "t": "detail",
+   "q": "What problem does Mr. Whitlock report?",
+   "qko": "휘틀록 씨가 알린 문제는 무엇인가?",
+   "c": [
+    "Background noise spoiled an interview.",
+    "A guest declined to be recorded.",
+    "A storm delayed a ferry's return.",
+    "Some editing software is not working."
+   ],
+   "cko": [
+    "주변 소음이 인터뷰를 망쳤다.",
+    "초대 손님이 녹음을 거절했다.",
+    "폭풍 때문에 페리의 귀항이 늦어졌다.",
+    "편집 소프트웨어가 작동하지 않는다."
+   ],
+   "why": "바람 소리에 페리 선장의 말 절반이 묻혔다고 했으므로, 주변 소음 때문에 인터뷰를 쓸 수 없게 된 것입니다.",
+   "x": [
+    "선장의 인터뷰는 이미 녹음되었으므로 거절한 것이 아닙니다.",
+    "폭풍은 지난달 청취자 전화 연결과 관련해 언급되었고, 선장의 귀항 지연 이야기는 없습니다.",
+    "필터를 전부 써 봐도 살릴 수 없었다는 것이며, 소프트웨어 고장이 아닙니다."
+   ],
+   "ev": [
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     3
+    ]
+   ],
+   "pp": [
+    "the wind drowned out half of what the ferry captain said",
+    "background noise spoiled an interview"
+   ]
+  },
+  {
+   "t": "who",
+   "q": "Who most likely is Mr. Pae?",
+   "qko": "배 씨는 누구이겠는가?",
+   "c": [
+    "A sound engineer",
+    "A news reporter",
+    "A ferry employee",
+    "A graphic designer"
+   ],
+   "cko": [
+    "음향 기술자",
+    "취재 기자",
+    "페리 회사 직원",
+    "그래픽 디자이너"
+   ],
+   "why": "녹음 파일을 필터로 처리했고, 생방송 전화 회선을 준비하고 시험하는 일을 맡았습니다. 이는 음향 기술자의 업무입니다.",
+   "x": [
+    "인터뷰를 맡아 진행 상황을 보고한 사람은 휘틀록 씨입니다.",
+    "페리 사무실은 휘틀록 씨가 전화할 외부 기관이며, 배 씨는 방송국 동료입니다.",
+    "머그잔의 인쇄 문제를 다룬 사람은 루이즈 씨이고, 배 씨는 디자인에 관해 말하지 않았습니다."
+   ],
+   "ev": [
+    [
+     0,
+     3
+    ],
+    [
+     0,
+     14
+    ],
+    [
+     0,
+     15
+    ]
+   ]
+  },
+  {
+   "t": "infer",
+   "q": "What is suggested about the radio station?",
+   "qko": "라디오 방송국에 대해 암시된 것은 무엇인가?",
+   "c": [
+    "Its broadcast frequency was changed last year.",
+    "It has not given gifts to its supporters before.",
+    "It holds a pledge drive every October.",
+    "It recently moved into a new studio."
+   ],
+   "cko": [
+    "지난해에 방송 주파수가 바뀌었다.",
+    "이전에 후원자에게 선물을 준 적이 없다.",
+    "매년 10월에 모금 방송을 한다.",
+    "최근 새 스튜디오로 옮겼다."
+   ],
+   "why": "지금은 봄 모금 방송을 준비하는 때인데, 10월 이후로 91.3에서 방송하지 않으며 인쇄소가 작년 파일을 썼다고 했습니다. 따라서 지난해 10월에 주파수가 바뀌었음을 알 수 있습니다.",
+   "x": [
+    "인쇄소가 작년 파일을 썼다는 말로 보아 작년에도 비슷한 물품을 만든 적이 있습니다.",
+    "10월은 주파수를 바꾼 시기이며, 지금 준비하는 것은 봄 모금 방송입니다.",
+    "스튜디오는 선장이 올 수 있는지 묻는 말에 나올 뿐, 이전했다는 내용은 없습니다."
+   ],
+   "ev": [
+    [
+     0,
+     10
+    ],
+    [
+     0,
+     11
+    ]
+   ]
+  },
+  {
+   "t": "intent",
+   "q": "At 1:49 P.M., what does Ms. Finch most likely mean when she writes, \"That still leaves us a day\"?",
+   "qko": "오후 1시 49분에 핀치 씨가 \"That still leaves us a day\"라고 쓴 의도는 무엇이겠는가?",
+   "c": [
+    "The mugs will arrive in time for the event.",
+    "The start of the event can be put off briefly.",
+    "There is time to test a telephone line.",
+    "The printer's file can be checked tomorrow."
+   ],
+   "cko": [
+    "머그잔이 행사 시작 전에 도착할 것이다.",
+    "행사 시작을 잠시 미룰 수 있다.",
+    "전화 회선을 시험할 시간이 있다.",
+    "인쇄소의 파일을 내일 확인할 수 있다."
+   ],
+   "why": "머그잔이 11일에 온다는 말에 대한 답입니다. 14일이 시작 이틀 뒤라고 했으므로 모금 방송은 12일에 시작하며, 하루 늦어져도 시작 전날 도착하니 괜찮다는 뜻입니다.",
+   "x": [
+    "하루가 남는다는 것은 시작일 전까지의 여유를 말하며, 시작일을 바꾸자는 제안이 아닙니다.",
+    "회선 시험 이야기는 이 말 다음에 새로 꺼낸 부탁입니다.",
+    "파일이 잘못되었다는 것은 이미 확인되었고, 내일 확인하겠다는 말은 없습니다."
+   ],
+   "ev": [
+    [
+     0,
+     5
+    ],
+    [
+     0,
+     12
+    ],
+    [
+     0,
+     13
+    ]
+   ]
+  }
+ ],
+ "w": [
+  "pledge drive=후원금 모금 방송(행사)",
+  "drown out=(소리가 다른 소리를) 묻히게 하다",
+  "phone in=(방송국에) 전화하다",
+  "frequency=주파수",
+  "come along=(일이) 진행되다"
+ ]
+},
+{
+ "id": "p7-e3-09",
+ "set": "single",
+ "lv": 4,
+ "title": "창고 지역의 용도 변경",
+ "docs": [
+  {
+   "kind": "article",
+   "head": [
+    [
+     "Headline",
+     "Council Redraws the Map for Kettering Flats"
+    ]
+   ],
+   "s": [
+    [
+     "WESTERHOLM (October 7) – After four months of hearings, the city council voted 6–3 on Tuesday to rezone Kettering Flats, a 40-acre strip of warehouses along the Arden Canal, for mixed use. [1]",
+     "웨스터홈 (10월 7일) – 넉 달간의 공청회 끝에 시의회는 화요일 6대 3으로 아든 운하를 따라 늘어선 40에이커의 창고 지역 케터링 플랫츠를 복합 용도로 재지정하기로 의결했다."
+    ],
+    [
+     "From January 1, owners may turn their buildings into apartments, offices, or shops without seeking individual approval.",
+     "1월 1일부터 소유주는 개별 승인을 받지 않고도 건물을 아파트, 사무실, 상점으로 바꿀 수 있다."
+    ],
+    [
+     "New construction will be limited to six stories, and at least a fifth of the homes in any project must be offered at below-market rents.",
+     "신축 건물은 6층으로 제한되며, 어떤 사업에서든 주택의 최소 5분의 1은 시세보다 낮은 임대료로 제공해야 한다."
+    ],
+    [
+     "¶",
+     ""
+    ],
+    [
+     "Supporters say that the change is overdue.",
+     "지지자들은 이 변화가 이미 늦었다고 말한다."
+    ],
+    [
+     "Freight companies have moved to the highway, and barely half of the area's warehouses are in use. [2]",
+     "화물 회사들은 고속도로변으로 옮겨 갔고, 이 지역 창고 중 사용되는 것은 절반이 될까 말까 하다."
+    ],
+    [
+     "\"We have been protecting an industry that left ten years ago,\" said council member Dorothea Ngata, who drafted the plan.",
+     "\"우리는 10년 전에 떠난 산업을 보호해 왔습니다.\"라고 계획의 초안을 작성한 시의원 도로시아 응가타는 말했다."
+    ],
+    [
+     "¶",
+     ""
+    ],
+    [
+     "Not everyone has left, however. [3]",
+     "그러나 모두가 떠난 것은 아니다."
+    ],
+    [
+     "Eleven manufacturers still operate in the Flats, among them Castellane Pianos, which employs 85 people.",
+     "직원 85명을 둔 카스텔란 피아노를 비롯해 제조업체 11곳이 여전히 플랫츠에서 운영 중이다."
+    ],
+    [
+     "Its owner, Rupert Castellane, does not expect future neighbors to enjoy hearing pianos tested at seven in the morning.",
+     "소유주인 루퍼트 카스텔란은 앞으로 생길 이웃들이 아침 7시에 피아노 시험하는 소리를 좋아하리라고는 기대하지 않는다."
+    ],
+    [
+     "In response, the council added a clause under which existing businesses cannot be ordered to change their hours because of complaints from residents of new buildings.",
+     "이에 시의회는 새 건물 주민의 불만을 이유로 기존 업체에 영업시간 변경을 명령할 수 없다는 조항을 추가했다."
+    ],
+    [
+     "¶",
+     ""
+    ],
+    [
+     "Developers fared less well. [4]",
+     "개발업자들은 그만큼 좋은 결과를 얻지 못했다."
+    ],
+    [
+     "The council declined to entertain a proposal for ten-story towers, noting that the canal's drainage system was designed for much lighter use.",
+     "시의회는 운하의 배수 시설이 훨씬 적은 사용량에 맞춰 설계되었다는 점을 들어 10층 건물 제안을 검토하기를 거부했다."
+    ],
+    [
+     "A study of the system is due in the spring, and Ms. Ngata said that its findings could reopen the question.",
+     "배수 시설에 대한 조사 결과가 봄에 나올 예정이며, 응가타 의원은 그 결과에 따라 이 문제가 다시 논의될 수 있다고 말했다."
+    ]
+   ]
+  }
+ ],
+ "qs": [
+  {
+   "t": "main",
+   "q": "What is the article mainly about?",
+   "qko": "기사는 주로 무엇에 관한 것인가?",
+   "c": [
+    "New rules on how an area may be used",
+    "A plan to bring manufacturers to a city",
+    "The cost of repairing a drainage system",
+    "The relocation of a piano company"
+   ],
+   "cko": [
+    "한 지역의 이용 방식에 관한 새 규정",
+    "제조업체를 도시로 유치하려는 계획",
+    "배수 시설을 수리하는 비용",
+    "피아노 회사의 이전"
+   ],
+   "why": "시의회가 창고 지역을 복합 용도로 재지정한 결정과 그 세부 규정, 각 이해관계자에게 미치는 영향을 다룹니다. 따라서 지역 이용 방식에 관한 새 규정이 주제입니다.",
+   "x": [
+    "제조업체는 이미 그 지역에 있는 곳들로 언급되며, 새로 유치하려는 계획은 나오지 않습니다.",
+    "배수 시설은 고층 제안을 거부한 근거로만 나오고, 수리 비용은 언급되지 않습니다.",
+    "피아노 회사는 여전히 플랫츠에서 운영 중이며 이전한다는 내용이 없습니다."
+   ],
+   "ev": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ]
+   ],
+   "pp": [
+    "rezone Kettering Flats for mixed use",
+    "new rules on how an area may be used"
+   ]
+  },
+  {
+   "t": "insert",
+   "q": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? \"The rest are empty or hold little more than unwanted equipment.\"",
+   "qko": "[1], [2], [3], [4] 중 다음 문장이 들어가기에 가장 알맞은 곳은? \"나머지는 비어 있거나 쓸모없는 장비 정도만 보관하고 있다.\"",
+   "c": [
+    "[1]",
+    "[2]",
+    "[3]",
+    "[4]"
+   ],
+   "a": 1,
+   "why": "The rest(나머지)가 성립하려면 앞에 전체 중 일부가 나와야 합니다. [2] 앞에 창고의 절반 정도만 사용된다는 말이 있으므로 나머지 창고가 비어 있거나 장비만 보관한다는 문장이 자연스럽게 이어집니다.",
+   "x": [
+    "[1] 앞에는 창고 지역 전체의 용도 변경 결정만 나오고, 일부와 나머지를 나누는 내용이 없습니다.",
+    "[3] 앞의 Not everyone은 떠나지 않은 업체를 뜻하므로, 비어 있거나 장비를 보관한다는 말의 주어가 될 수 없습니다.",
+    "[4] 앞의 주어는 개발업자들이므로 '비어 있다'는 내용과 이어지지 않습니다."
+   ],
+   "ev": [
+    [
+     0,
+     5
+    ]
+   ]
+  },
+  {
+   "t": "vocab",
+   "q": "The word \"entertain\" in paragraph 4 is closest in meaning to",
+   "qko": "네 번째 단락의 \"entertain\"과 의미가 가장 가까운 것은?",
+   "c": [
+    "consider",
+    "amuse",
+    "host",
+    "finance"
+   ],
+   "cko": [
+    "고려하다",
+    "즐겁게 하다",
+    "주최하다",
+    "자금을 대다"
+   ],
+   "why": "목적어가 proposal(제안)이고 시의회가 이유를 들어 거부했다는 문맥입니다. 이때 entertain은 '(제안·생각을) 고려하다'라는 뜻이므로 consider가 맞습니다.",
+   "x": [
+    "사람을 즐겁게 한다는 뜻으로, 제안을 목적어로 받는 이 문맥에 맞지 않습니다.",
+    "손님을 접대하거나 행사를 여는 것을 뜻하며 제안에는 쓸 수 없습니다.",
+    "시의회가 건설 자금을 대는지는 논의되지 않았고, entertain에 그런 뜻이 없습니다."
+   ],
+   "ev": [
+    [
+     0,
+     14
+    ]
+   ]
+  },
+  {
+   "t": "infer",
+   "q": "What is suggested about the limit on building heights?",
+   "qko": "건물 높이 제한에 대해 암시된 것은 무엇인가?",
+   "c": [
+    "It might be relaxed in the future.",
+    "It was requested by local manufacturers.",
+    "It applies only to apartment buildings.",
+    "It was supported by developers."
+   ],
+   "cko": [
+    "앞으로 완화될 수도 있다.",
+    "지역 제조업체들이 요청했다.",
+    "아파트 건물에만 적용된다.",
+    "개발업자들이 지지했다."
+   ],
+   "why": "배수 시설 때문에 10층 제안을 거부했지만, 봄에 나올 조사 결과에 따라 이 문제가 다시 논의될 수 있다고 했습니다. 따라서 높이 제한이 나중에 완화될 가능성이 있습니다.",
+   "x": [
+    "제조업체의 우려에 대한 대응은 영업시간 보호 조항이며 높이 제한이 아닙니다.",
+    "6층 제한은 신축 건물 전반에 적용되며 아파트로 한정되지 않았습니다.",
+    "개발업자들은 10층 건물을 제안했으므로 6층 제한을 지지했다고 볼 수 없습니다."
+   ],
+   "ev": [
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     14
+    ],
+    [
+     0,
+     15
+    ]
+   ],
+   "pp": [
+    "its findings could reopen the question",
+    "it might be relaxed in the future"
+   ]
+  }
+ ],
+ "w": [
+  "rezone=(지역의) 용도를 재지정하다",
+  "hearing=공청회",
+  "overdue=이미 했어야 할, 기한이 지난",
+  "draft=초안을 작성하다",
+  "fare=(일이) 되어 가다, 지내다",
+  "entertain=(제안 등을) 고려하다",
+  "drainage=배수"
+ ]
+},
+{
+ "id": "p7-e3-10",
+ "set": "single",
+ "lv": 4,
+ "title": "전문 자격 갱신 안내 편지",
+ "docs": [
+  {
+   "kind": "letter",
+   "head": [
+    [
+     "From",
+     "National Board of Records Professionals"
+    ],
+    [
+     "Date",
+     "September 13"
+    ],
+    [
+     "To",
+     "Alejandra Quispe"
+    ]
+   ],
+   "s": [
+    [
+     "Dear Ms. Quispe,",
+     "키스페 씨께,"
+    ],
+    [
+     "¶",
+     ""
+    ],
+    [
+     "Your Certified Records Professional credential will expire on December 31.",
+     "귀하의 공인 기록 전문가 자격이 12월 31일에 만료됩니다."
+    ],
+    [
+     "Our files show that you have earned 38 of the 45 training hours required in each three-year cycle.",
+     "저희 기록에 따르면 귀하는 3년 주기마다 필요한 교육 45시간 중 38시간을 이수하셨습니다."
+    ],
+    [
+     "¶",
+     ""
+    ],
+    [
+     "There are several ways to make up the difference.",
+     "부족한 시간을 채우는 방법은 여러 가지입니다."
+    ],
+    [
+     "Attending our conference on October 21 and 22 is worth 10 hours, and each of our online courses is worth 3.",
+     "10월 21일과 22일에 열리는 저희 학회에 참석하시면 10시간, 온라인 강좌는 하나당 3시간이 인정됩니다."
+    ],
+    [
+     "Publishing an article in our journal earns 5 hours, as does serving as a mentor to a new member.",
+     "저희 학술지에 글을 실으시면 5시간이 인정되며, 신입 회원의 멘토로 활동하셔도 마찬가지입니다."
+    ],
+    [
+     "Please note that no more than 15 hours per cycle may come from online courses, and you have already claimed 12 in this way.",
+     "주기당 온라인 강좌로는 15시간까지만 인정되며, 귀하는 이미 이 방법으로 12시간을 채우셨음을 유의해 주십시오."
+    ],
+    [
+     "¶",
+     ""
+    ],
+    [
+     "Members in good standing may apply for a one-time extension of six months.",
+     "회원 자격에 문제가 없는 분은 6개월 연장을 한 번 신청하실 수 있습니다."
+    ],
+    [
+     "There is a $75 charge, and requests must be received by November 30.",
+     "수수료는 75달러이며, 신청서는 11월 30일까지 도착해야 합니다."
+    ],
+    [
+     "An extension does not alter the start of your next cycle, and hours earned during those six months will count only toward the current one.",
+     "연장하더라도 다음 주기의 시작일은 바뀌지 않으며, 그 6개월 동안 이수한 시간은 현재 주기에만 반영됩니다."
+    ],
+    [
+     "If your credential lapses, you will have to retake the examination in order to regain it.",
+     "자격이 소멸되면 다시 취득하기 위해 시험을 다시 치르셔야 합니다."
+    ],
+    [
+     "¶",
+     ""
+    ],
+    [
+     "Hours reported by an employer can take up to three weeks to appear in our system.",
+     "고용주가 신고한 시간은 저희 시스템에 표시되기까지 최대 3주가 걸릴 수 있습니다."
+    ],
+    [
+     "If your company has recently sent us records on your behalf, the total given above may be too low.",
+     "최근에 귀하의 회사가 귀하를 대신해 기록을 보냈다면, 위에 적힌 합계는 실제보다 적을 수 있습니다."
+    ],
+    [
+     "¶",
+     ""
+    ],
+    [
+     "Nikolai Abernov, Registrar",
+     "등록 담당관 니콜라이 아베르노프"
+    ]
+   ]
+  }
+ ],
+ "qs": [
+  {
+   "t": "infer",
+   "q": "What would be enough for Ms. Quispe to meet the training requirement?",
+   "qko": "키스페 씨가 교육 요건을 채우기에 충분한 것은 무엇이겠는가?",
+   "c": [
+    "Attending a two-day conference",
+    "Completing three online courses",
+    "Writing one article for a journal",
+    "Advising a new member"
+   ],
+   "cko": [
+    "이틀간의 학회에 참석하기",
+    "온라인 강좌 세 개를 이수하기",
+    "학술지에 글 한 편을 쓰기",
+    "신입 회원에게 조언하기"
+   ],
+   "why": "45시간 중 38시간을 채웠으므로 7시간이 더 필요합니다. 학회 참석은 10시간이 인정되므로 이것 하나로 충분합니다.",
+   "x": [
+    "세 강좌면 9시간이지만, 온라인은 15시간까지만 인정되고 이미 12시간을 썼으므로 3시간만 더 반영됩니다.",
+    "학술지 게재는 5시간이라 7시간에 미치지 못합니다.",
+    "멘토 활동도 5시간이라 요건을 채우기에 부족합니다."
+   ],
+   "ev": [
+    [
+     0,
+     3
+    ],
+    [
+     0,
+     6
+    ],
+    [
+     0,
+     7
+    ],
+    [
+     0,
+     8
+    ]
+   ]
+  },
+  {
+   "t": "vocab",
+   "q": "The word \"standing\" in paragraph 3 is closest in meaning to",
+   "qko": "세 번째 단락의 \"standing\"과 의미가 가장 가까운 것은?",
+   "c": [
+    "status",
+    "posture",
+    "duration",
+    "judgment"
+   ],
+   "cko": [
+    "지위, 상태",
+    "자세",
+    "지속 기간",
+    "판단"
+   ],
+   "why": "members in good standing은 회비나 규정에 문제가 없는, 자격 상태가 양호한 회원을 뜻합니다. 따라서 '지위, 상태'를 뜻하는 status가 맞습니다.",
+   "x": [
+    "서 있는 자세를 뜻하는 말로, 회원 자격과 관계가 없습니다.",
+    "standing에 '지속 기간'이라는 뜻이 있지만(of long standing), in good standing은 기간이 아니라 자격 상태를 나타냅니다.",
+    "판단력을 뜻하는 말로, 연장 신청 자격을 설명하는 문맥에 맞지 않습니다."
+   ],
+   "ev": [
+    [
+     0,
+     10
+    ]
+   ]
+  },
+  {
+   "t": "not",
+   "q": "What is NOT true about the extension?",
+   "qko": "연장에 대해 사실이 아닌 것은 무엇인가?",
+   "c": [
+    "It delays the beginning of the next cycle.",
+    "It can be granted only once.",
+    "It requires the payment of a fee.",
+    "It must be requested before December."
+   ],
+   "cko": [
+    "다음 주기의 시작을 늦춘다.",
+    "한 번만 받을 수 있다.",
+    "수수료를 내야 한다.",
+    "12월 이전에 신청해야 한다."
+   ],
+   "why": "연장해도 다음 주기의 시작일은 바뀌지 않는다고 했으므로, 시작이 늦춰진다는 내용은 사실이 아닙니다.",
+   "x": [
+    "one-time extension이라고 했으므로 한 번만 가능하다는 것은 사실입니다.",
+    "75달러의 수수료가 있다고 했으므로 사실입니다.",
+    "신청서가 11월 30일까지 도착해야 하므로 12월 이전에 신청해야 한다는 것은 사실입니다."
+   ],
+   "ev": [
+    [
+     0,
+     10
+    ],
+    [
+     0,
+     11
+    ],
+    [
+     0,
+     12
+    ]
+   ]
+  },
+  {
+   "t": "detail",
+   "q": "According to the letter, why might the figure of 38 hours be inaccurate?",
+   "qko": "편지에 따르면 38시간이라는 수치가 정확하지 않을 수 있는 이유는 무엇인가?",
+   "c": [
+    "Some records may still be awaiting processing.",
+    "Some courses may have been counted twice.",
+    "Some training may not have been approved.",
+    "Some hours may belong to the next cycle."
+   ],
+   "cko": [
+    "일부 기록이 아직 처리되지 않았을 수 있다.",
+    "일부 강좌가 두 번 계산되었을 수 있다.",
+    "일부 교육이 승인되지 않았을 수 있다.",
+    "일부 시간이 다음 주기에 속할 수 있다."
+   ],
+   "why": "고용주가 신고한 시간은 시스템에 표시되기까지 최대 3주가 걸리므로, 회사가 최근 보낸 기록이 아직 반영되지 않았을 수 있습니다.",
+   "x": [
+    "두 번 계산되었다면 합계가 실제보다 많아야 하지만, 편지는 적을 수 있다고 했습니다.",
+    "승인되지 않은 교육에 관한 언급은 없습니다.",
+    "다음 주기 이야기는 연장 기간에 이수한 시간의 반영 방식에 관한 것입니다."
+   ],
+   "ev": [
+    [
+     0,
+     15
+    ],
+    [
+     0,
+     16
+    ]
+   ],
+   "pp": [
+    "can take up to three weeks to appear in our system",
+    "may still be awaiting processing"
+   ]
+  }
+ ],
+ "w": [
+  "credential=자격(증)",
+  "make up=(부족분을) 채우다",
+  "in good standing=자격에 문제가 없는",
+  "lapse=(자격·계약이) 소멸되다",
+  "registrar=등록 담당관",
+  "on one's behalf=~을 대신하여"
+ ]
+},
+{
+ "id": "p7-e3-11",
+ "set": "double",
+ "lv": 4,
+ "title": "도서관 증축 설계 공모",
+ "docs": [
+  {
+   "kind": "notice",
+   "head": [
+    [
+     "City of Oakhurst Falls",
+     "Request for Proposals: Tamarind Street Library"
+    ]
+   ],
+   "s": [
+    [
+     "The city invites architectural firms to submit designs for an addition to the Tamarind Street Library.",
+     "시는 건축 회사들의 태머린드 스트리트 도서관 증축 설계안 제출을 요청합니다."
+    ],
+    [
+     "The front of the 1931 building must be preserved.",
+     "1931년에 지어진 건물의 정면은 보존되어야 합니다."
+    ],
+    [
+     "The construction budget is $6.2 million, and designs that would exceed it will not be considered.",
+     "공사 예산은 620만 달러이며, 이를 초과하는 설계안은 심사하지 않습니다."
+    ],
+    [
+     "The project leader must hold a license in this state.",
+     "프로젝트 책임자는 이 주의 면허를 보유해야 합니다."
+    ],
+    [
+     "¶",
+     ""
+    ],
+    [
+     "A site visit, which is required, will take place on Thursday, May 6, at 10:00 A.M.",
+     "필수로 참석해야 하는 현장 방문이 5월 6일 목요일 오전 10시에 진행됩니다."
+    ],
+    [
+     "Written questions will be accepted until May 14, and proposals are due on June 4.",
+     "서면 질문은 5월 14일까지 받으며, 제안서 마감일은 6월 4일입니다."
+    ],
+    [
+     "Up to three finalists will then be interviewed.",
+     "이후 최대 세 곳의 최종 후보를 면접합니다."
+    ],
+    [
+     "The winning firm will be announced in July.",
+     "선정된 회사는 7월에 발표됩니다."
+    ],
+    [
+     "Proposals will be scored as follows.",
+     "제안서는 다음과 같이 채점됩니다."
+    ]
+   ],
+   "table": {
+    "cols": [
+     "Criterion",
+     "Points"
+    ],
+    "rows": [
+     [
+      "Quality of design",
+      "40"
+     ],
+     [
+      "Experience with historic buildings",
+      "25"
+     ],
+     [
+      "Energy performance",
+      "20"
+     ],
+     [
+      "Design fee",
+      "15"
+     ]
+    ]
+   }
+  },
+  {
+   "kind": "email",
+   "head": [
+    [
+     "To",
+     "Catarina Obuya"
+    ],
+    [
+     "From",
+     "Yusuf Lindgren"
+    ],
+    [
+     "Date",
+     "Friday, May 7"
+    ],
+    [
+     "Subject",
+     "Library proposal"
+    ]
+   ],
+   "s": [
+    [
+     "Catarina,",
+     "카타리나,"
+    ],
+    [
+     "¶",
+     ""
+    ],
+    [
+     "Thank you for taking my place at the library yesterday.",
+     "어제 저 대신 도서관에 가 주셔서 고마워요."
+    ],
+    [
+     "Your photographs of the roof are just what our engineers needed.",
+     "찍어 주신 지붕 사진은 우리 엔지니어들에게 꼭 필요했던 거예요."
+    ],
+    [
+     "¶",
+     ""
+    ],
+    [
+     "I have been going over the scoring.",
+     "채점 기준을 살펴보고 있었어요."
+    ],
+    [
+     "We should do well on design, and our plans for the heating system ought to earn nearly full marks for energy.",
+     "디자인에서는 좋은 점수를 받을 테고, 난방 시스템 계획으로 에너지 항목에서도 거의 만점을 받을 거예요."
+    ],
+    [
+     "It is the item worth 25 points that concerns me, since the partners who used to handle that kind of work have all retired.",
+     "걱정되는 건 25점짜리 항목이에요. 그런 일을 맡던 파트너들이 모두 은퇴했으니까요."
+    ],
+    [
+     "I would like to bring in Halvorsen Heritage as a consultant.",
+     "할보르센 헤리티지를 자문사로 영입하고 싶어요."
+    ],
+    [
+     "They restored the customs house here two years ago, and the mayor still talks about it with pride.",
+     "그 회사가 2년 전에 이곳 세관 건물을 복원했는데, 시장님이 아직도 자랑스럽게 이야기하시거든요."
+    ],
+    [
+     "Their charges would raise our fee, but we have little to lose there.",
+     "그쪽 비용 때문에 우리 설계비가 올라가겠지만, 그 항목에서는 잃을 점수가 별로 없어요."
+    ],
+    [
+     "¶",
+     ""
+    ],
+    [
+     "One thing is unclear to me: does the budget have to cover furniture?",
+     "한 가지 불분명한 점이 있어요. 예산에 가구 비용도 포함해야 하나요?"
+    ],
+    [
+     "Please put that to the city in writing by Wednesday so that we have an answer before our team meets on May 17.",
+     "5월 17일 팀 회의 전에 답을 받을 수 있도록, 수요일까지 시에 서면으로 문의해 주세요."
+    ],
+    [
+     "¶",
+     ""
+    ],
+    [
+     "As for who should lead the project, it will have to be you, since my license is still being transferred from out of state.",
+     "프로젝트 책임자는 당신이 맡아야 할 거예요. 제 면허는 아직 다른 주에서 이전하는 중이니까요."
+    ],
+    [
+     "¶",
+     ""
+    ],
+    [
+     "Yusuf",
+     "유수프"
+    ]
+   ]
+  }
+ ],
+ "qs": [
+  {
+   "t": "detail",
+   "q": "According to the notice, what would cause a proposal to be rejected?",
+   "qko": "공고에 따르면 제안서가 탈락하는 원인은 무엇인가?",
+   "c": [
+    "A high estimated cost of construction",
+    "A design fee above a set amount",
+    "A plan to alter the rear of the building",
+    "A lack of prior work for the city"
+   ],
+   "cko": [
+    "높은 예상 공사비",
+    "정해진 금액을 넘는 설계비",
+    "건물 뒤쪽을 변경하려는 계획",
+    "시와 일한 경력의 부족"
+   ],
+   "why": "공사 예산 620만 달러를 초과하는 설계안은 심사하지 않는다고 했으므로, 예상 공사비가 지나치게 높으면 탈락합니다.",
+   "x": [
+    "설계비는 15점짜리 채점 항목일 뿐, 상한액이 정해져 있지 않습니다.",
+    "보존해야 하는 것은 건물의 정면이며, 뒤쪽을 바꾸면 안 된다는 조건은 없습니다.",
+    "시와 일한 경력을 요구하는 조건은 공고에 없습니다."
+   ],
+   "ev": [
+    [
+     0,
+     2
+    ]
+   ],
+   "pp": [
+    "designs that would exceed the budget",
+    "a high estimated cost of construction"
+   ]
+  },
+  {
+   "t": "cross",
+   "q": "What is indicated about Ms. Obuya?",
+   "qko": "오부야 씨에 대해 알 수 있는 것은 무엇인가?",
+   "c": [
+    "She attended a mandatory event on May 6.",
+    "She will submit questions after the city's deadline.",
+    "She was unable to enter the library.",
+    "She once worked for Halvorsen Heritage."
+   ],
+   "cko": [
+    "5월 6일에 필수 행사에 참석했다.",
+    "시의 마감일 이후에 질문을 제출할 것이다.",
+    "도서관에 들어가지 못했다.",
+    "할보르센 헤리티지에서 일한 적이 있다."
+   ],
+   "why": "5월 7일 금요일 이메일에서 어제 자기 대신 도서관에 가 주어 고맙다고 했습니다. 어제는 5월 6일이고, 공고에 따르면 이날 필수 현장 방문이 있었습니다.",
+   "x": [
+    "수요일은 5월 12일이고 질문 마감일은 5월 14일이므로 마감 전에 제출하게 됩니다.",
+    "지붕 사진까지 찍어 왔으며, 들어가지 못했다는 말은 없습니다.",
+    "할보르센 헤리티지는 린드그렌 씨가 영입하고 싶어 하는 외부 회사이며, 오부야 씨와의 관계는 나오지 않습니다."
+   ],
+   "ev": [
+    [
+     0,
+     5
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "pp": [
+    "a site visit, which is required",
+    "a mandatory event"
+   ]
+  },
+  {
+   "t": "cross",
+   "q": "For which criterion does Mr. Lindgren want help from another company?",
+   "qko": "린드그렌 씨는 어떤 채점 항목에서 다른 회사의 도움을 받고 싶어 하는가?",
+   "c": [
+    "Experience with historic buildings",
+    "Quality of design",
+    "Energy performance",
+    "Design fee"
+   ],
+   "cko": [
+    "역사적 건물 관련 경험",
+    "디자인의 질",
+    "에너지 성능",
+    "설계비"
+   ],
+   "why": "이메일에서 25점짜리 항목이 걱정되어 자문사를 영입하고 싶다고 했습니다. 공고의 표에서 25점인 항목은 역사적 건물 관련 경험입니다.",
+   "x": [
+    "40점 항목으로, 이메일에서 좋은 점수를 예상한다고 했습니다.",
+    "20점 항목으로, 난방 시스템 계획 덕분에 거의 만점을 예상합니다.",
+    "15점 항목으로, 자문사를 쓰면 오히려 불리해지지만 잃을 점수가 별로 없다고 했습니다."
+   ],
+   "ev": [
+    [
+     0,
+     "r1"
+    ],
+    [
+     1,
+     7
+    ],
+    [
+     1,
+     8
+    ]
+   ]
+  },
+  {
+   "t": "infer",
+   "q": "What is suggested about Halvorsen Heritage?",
+   "qko": "할보르센 헤리티지에 대해 암시된 것은 무엇인가?",
+   "c": [
+    "Its earlier work pleased a city official.",
+    "It employs architects who retired from Mr. Lindgren's firm.",
+    "It charges less than other consultants.",
+    "It is preparing its own proposal for the library."
+   ],
+   "cko": [
+    "이전 작업이 시 관계자를 만족시켰다.",
+    "린드그렌 씨 회사에서 은퇴한 건축가들을 고용하고 있다.",
+    "다른 자문사보다 요금이 낮다.",
+    "도서관에 대해 자체 제안서를 준비하고 있다."
+   ],
+   "why": "2년 전에 이 회사가 복원한 세관 건물을 시장이 아직도 자랑스럽게 이야기한다고 했으므로, 시 관계자가 그 결과에 만족했음을 알 수 있습니다.",
+   "x": [
+    "은퇴한 파트너들이 이 회사로 옮겼다는 말은 없습니다.",
+    "이 회사의 비용 때문에 설계비가 올라간다고 했고, 다른 자문사와의 비교는 없습니다.",
+    "자문사로 영입하려는 대상이며, 경쟁 제안서를 낸다는 내용은 없습니다."
+   ],
+   "ev": [
+    [
+     1,
+     9
+    ]
+   ],
+   "pp": [
+    "the mayor still talks about it with pride",
+    "pleased a city official"
+   ]
+  },
+  {
+   "t": "detail",
+   "q": "What does Mr. Lindgren want Ms. Obuya to find out?",
+   "qko": "린드그렌 씨는 오부야 씨가 무엇을 알아보기를 원하는가?",
+   "c": [
+    "Whether some costs are included in a budget",
+    "When finalists will be interviewed",
+    "How points for energy will be awarded",
+    "Whether the date of a meeting can be changed"
+   ],
+   "cko": [
+    "어떤 비용이 예산에 포함되는지",
+    "최종 후보 면접이 언제인지",
+    "에너지 점수가 어떻게 매겨지는지",
+    "회의 날짜를 바꿀 수 있는지"
+   ],
+   "why": "예산에 가구 비용도 포함해야 하는지 불분명하다며, 이를 시에 서면으로 문의해 달라고 했습니다.",
+   "x": [
+    "면접은 공고에 언급되지만 린드그렌 씨가 시기를 묻지는 않았습니다.",
+    "에너지 항목은 거의 만점을 예상한다고 했을 뿐, 채점 방식을 궁금해하지 않습니다.",
+    "5월 17일 회의는 답을 받아야 하는 시점으로 제시되었고, 변경하려는 것이 아닙니다."
+   ],
+   "ev": [
+    [
+     1,
+     12
+    ],
+    [
+     1,
+     13
+    ]
+   ],
+   "pp": [
+    "does the budget have to cover furniture",
+    "whether some costs are included in a budget"
+   ]
+  }
+ ],
+ "w": [
+  "addition=증축(부분)",
+  "preserve=보존하다",
+  "criterion=기준",
+  "finalist=최종 후보",
+  "go over=검토하다",
+  "put A to B=A를 B에게 묻다, 제기하다",
+  "restore=복원하다"
+ ]
+},
+{
+ "id": "p7-e3-12",
+ "set": "double",
+ "lv": 4,
+ "title": "자전거 브레이크 케이블 무상 교체",
+ "docs": [
+  {
+   "kind": "web",
+   "head": [
+    [
+     "Varga Cycles",
+     "Meridian Cable Replacement"
+    ]
+   ],
+   "s": [
+    [
+     "We have learned that the rear brake cable on some Meridian touring bicycles can wear out sooner than it should.",
+     "저희는 일부 메리디안 여행용 자전거의 뒷브레이크 케이블이 정상보다 빨리 닳을 수 있다는 사실을 알게 되었습니다."
+    ],
+    [
+     "No injuries have been reported, and we no longer use the supplier that made the cable.",
+     "부상 사례는 보고되지 않았으며, 해당 케이블을 만든 공급업체와는 더 이상 거래하지 않습니다."
+    ],
+    [
+     "Please find the serial number on your bicycle's frame and check the table below.",
+     "자전거 프레임에서 일련번호를 찾아 아래 표를 확인해 주시기 바랍니다."
+    ],
+    [
+     "¶",
+     ""
+    ],
+    [
+     "Shops that carry our bicycles will replace the cable free of charge, and no receipt is needed.",
+     "저희 자전거를 취급하는 매장에서 케이블을 무료로 교체해 드리며, 영수증은 필요하지 않습니다."
+    ],
+    [
+     "If there is no such shop within 50 kilometers of your home, we will mail you a cable and pay a local mechanic up to $40 to install it.",
+     "댁에서 50킬로미터 이내에 그런 매장이 없으면 케이블을 우송해 드리고, 지역 정비사에게 설치비를 최대 40달러까지 지급합니다."
+    ],
+    [
+     "You will be responsible for anything above that amount.",
+     "그 금액을 초과하는 비용은 고객님이 부담하셔야 합니다."
+    ],
+    [
+     "Owners who have the work done by May 31 will also receive a $25 voucher for accessories.",
+     "5월 31일까지 작업을 마친 소유자에게는 액세서리를 살 수 있는 25달러 상품권도 드립니다."
+    ]
+   ],
+   "table": {
+    "cols": [
+     "Serial number begins with",
+     "Assembled",
+     "What to do"
+    ],
+    "rows": [
+     [
+      "MR26",
+      "Before August",
+      "No action needed"
+     ],
+     [
+      "MR27A",
+      "August–October",
+      "Stop riding until the cable is replaced"
+     ],
+     [
+      "MR27B",
+      "November",
+      "Replace the cable within 60 days"
+     ],
+     [
+      "MR27C",
+      "December or later",
+      "No action needed"
+     ]
+    ]
+   }
+  },
+  {
+   "kind": "email",
+   "head": [
+    [
+     "To",
+     "Varga Cycles Customer Service"
+    ],
+    [
+     "From",
+     "Emeka Strandberg"
+    ],
+    [
+     "Date",
+     "Monday, April 12"
+    ],
+    [
+     "Subject",
+     "Meridian cable"
+    ]
+   ],
+   "s": [
+    [
+     "Hello,",
+     "안녕하세요."
+    ],
+    [
+     "¶",
+     ""
+    ],
+    [
+     "The serial number of my Meridian is MR27B-3381.",
+     "제 메리디안의 일련번호는 MR27B-3381입니다."
+    ],
+    [
+     "I bought it secondhand in February, so I was glad to read that paperwork is not an issue.",
+     "2월에 중고로 구입했기 때문에, 서류가 문제 되지 않는다는 글을 읽고 다행이라고 생각했습니다."
+    ],
+    [
+     "¶",
+     ""
+    ],
+    [
+     "The closest of your dealers is in Port Elgar, 70 kilometers away.",
+     "가장 가까운 귀사의 판매점은 70킬로미터 떨어진 포트 엘가에 있습니다."
+    ],
+    [
+     "Fusae Bianchi, a mechanic in my town, can do the work for $55, and I would like to hire her.",
+     "저희 동네 정비사인 후사에 비안키 씨가 55달러에 작업해 줄 수 있다고 해서 그분께 맡기고 싶습니다."
+    ],
+    [
+     "Please mail the cable to the address below.",
+     "아래 주소로 케이블을 우송해 주십시오."
+    ],
+    [
+     "I am leaving on a group ride along the coast on May 8, and I would like it to be installed by then.",
+     "5월 8일에 해안을 따라 달리는 단체 라이딩을 떠나는데, 그 전에 설치를 마치고 싶습니다."
+    ],
+    [
+     "¶",
+     ""
+    ],
+    [
+     "I also have a suggestion.",
+     "제안도 하나 있습니다."
+    ],
+    [
+     "I heard about the cable only because a member of my cycling club mentioned it.",
+     "저는 자전거 동호회 회원이 말해 주어서야 케이블 문제를 알게 되었습니다."
+    ],
+    [
+     "Your Web site invites owners to register for safety updates, but the form will not go through without the name of a dealer and a date of sale.",
+     "귀사의 웹사이트에서는 소유자에게 안전 소식을 받아 보도록 등록하라고 하지만, 판매점 이름과 판매 날짜가 없으면 양식이 제출되지 않습니다."
+    ],
+    [
+     "I have neither.",
+     "저는 둘 다 없습니다."
+    ],
+    [
+     "An option for people who bought from a previous owner would solve this.",
+     "이전 소유자에게서 구입한 사람을 위한 선택 항목이 있으면 해결될 것입니다."
+    ],
+    [
+     "¶",
+     ""
+    ],
+    [
+     "Emeka Strandberg",
+     "에메카 스트란드베리"
+    ],
+    [
+     "16 Quarry Lane, Tolliver",
+     "톨리버, 쿼리 레인 16번지"
+    ]
+   ]
+  }
+ ],
+ "qs": [
+  {
+   "t": "detail",
+   "q": "What does the Web page indicate about the cable?",
+   "qko": "웹페이지에서 케이블에 대해 알 수 있는 것은 무엇인가?",
+   "c": [
+    "It was made by another company.",
+    "It has caused several accidents.",
+    "It was used on every Meridian bicycle.",
+    "It must be ordered with a receipt."
+   ],
+   "cko": [
+    "다른 회사에서 만들었다.",
+    "여러 건의 사고를 일으켰다.",
+    "모든 메리디안 자전거에 사용되었다.",
+    "영수증이 있어야 주문할 수 있다."
+   ],
+   "why": "케이블을 만든 공급업체와 더 이상 거래하지 않는다고 했으므로, 바르가 사이클스가 아닌 다른 회사가 만든 부품입니다.",
+   "x": [
+    "부상 사례는 보고되지 않았다고 했으며, 사고가 있었다는 말도 없습니다.",
+    "일부 메리디안 자전거에만 해당하며, 표에서도 조치가 필요 없는 일련번호가 있습니다.",
+    "영수증은 필요하지 않다고 했습니다."
+   ],
+   "ev": [
+    [
+     0,
+     1
+    ]
+   ],
+   "pp": [
+    "the supplier that made the cable",
+    "made by another company"
+   ]
+  },
+  {
+   "t": "vocab",
+   "q": "On the Web page, the word \"carry\" in paragraph 2 is closest in meaning to",
+   "qko": "웹페이지 두 번째 단락의 \"carry\"와 의미가 가장 가까운 것은?",
+   "c": [
+    "stock",
+    "support",
+    "transport",
+    "extend"
+   ],
+   "cko": [
+    "(상품을) 갖추고 팔다",
+    "지지하다",
+    "운송하다",
+    "확장하다"
+   ],
+   "why": "주어가 매장(Shops)이고 목적어가 자전거이므로, 이때 carry는 '(상품을) 취급하다'라는 뜻입니다. 매장에 상품을 갖추고 판다는 뜻의 stock과 같습니다.",
+   "x": [
+    "무게를 지탱하거나 지지한다는 뜻으로, 매장이 상품을 판다는 의미가 되지 않습니다.",
+    "carry의 기본 의미인 '나르다'에 가깝지만, 케이블을 교체해 주는 매장을 설명하는 문맥에 맞지 않습니다.",
+    "범위나 기간을 늘린다는 뜻으로, 매장과 상품의 관계를 나타내지 못합니다."
+   ],
+   "ev": [
+    [
+     0,
+     4
+    ]
+   ]
+  },
+  {
+   "t": "cross",
+   "q": "What does Varga Cycles advise owners of bicycles like Mr. Strandberg's to do?",
+   "qko": "바르가 사이클스는 스트란드베리 씨의 것과 같은 자전거의 소유자에게 무엇을 하라고 권하는가?",
+   "c": [
+    "Have a part replaced within 60 days",
+    "Stop riding until a repair is made",
+    "Continue riding without taking any action",
+    "Return the bicycle to the place of purchase"
+   ],
+   "cko": [
+    "60일 이내에 부품을 교체하기",
+    "수리할 때까지 타지 않기",
+    "아무 조치 없이 계속 타기",
+    "구입한 곳에 자전거를 반납하기"
+   ],
+   "why": "이메일에 적힌 일련번호는 MR27B-3381입니다. 웹페이지의 표에서 MR27B로 시작하는 자전거는 60일 이내에 케이블을 교체하라고 되어 있습니다.",
+   "x": [
+    "교체할 때까지 타지 말라는 것은 MR27A로 시작하는 자전거에 해당합니다.",
+    "조치가 필요 없는 것은 MR26과 MR27C로 시작하는 자전거입니다.",
+    "자전거를 반납하라는 안내는 웹페이지에 없습니다."
+   ],
+   "ev": [
+    [
+     0,
+     "r2"
+    ],
+    [
+     1,
+     2
+    ]
+   ]
+  },
+  {
+   "t": "cross",
+   "q": "How much will Mr. Strandberg most likely pay for the work by Ms. Bianchi?",
+   "qko": "스트란드베리 씨는 비안키 씨의 작업에 얼마를 부담하겠는가?",
+   "c": [
+    "$15",
+    "$40",
+    "$55",
+    "$70"
+   ],
+   "cko": [
+    "15달러",
+    "40달러",
+    "55달러",
+    "70달러"
+   ],
+   "why": "가장 가까운 판매점이 70킬로미터 떨어져 있어 지역 정비사 비용을 최대 40달러까지 지원받을 수 있습니다. 비안키 씨의 요금은 55달러이므로 초과분인 15달러를 본인이 냅니다.",
+   "x": [
+    "40달러는 바르가 사이클스가 지급하는 최대 금액입니다.",
+    "55달러는 비안키 씨가 받는 전체 요금이며, 그중 40달러를 회사가 부담합니다.",
+    "70은 가장 가까운 판매점까지의 거리(킬로미터)이며 금액이 아닙니다."
+   ],
+   "ev": [
+    [
+     0,
+     5
+    ],
+    [
+     0,
+     6
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     1,
+     6
+    ]
+   ]
+  },
+  {
+   "t": "infer",
+   "q": "What does Mr. Strandberg imply about the registration form?",
+   "qko": "스트란드베리 씨가 등록 양식에 대해 암시하는 것은 무엇인가?",
+   "c": [
+    "It cannot be completed by some owners.",
+    "It is difficult to find on the Web site.",
+    "It asks for too much personal information.",
+    "It was filled out by a club member for him."
+   ],
+   "cko": [
+    "일부 소유자는 작성을 마칠 수 없다.",
+    "웹사이트에서 찾기 어렵다.",
+    "개인 정보를 지나치게 많이 요구한다.",
+    "동호회 회원이 그를 대신해 작성했다."
+   ],
+   "why": "판매점 이름과 판매 날짜가 없으면 양식이 제출되지 않는데, 중고로 산 자신은 둘 다 없다고 했습니다. 즉 중고 구매자 같은 일부 소유자는 등록할 수 없다는 지적입니다.",
+   "x": [
+    "웹사이트에서 등록을 권한다고 했을 뿐, 찾기 어렵다는 말은 없습니다.",
+    "문제가 된 항목은 판매점 이름과 판매 날짜이며, 개인 정보가 많다는 불만이 아닙니다.",
+    "동호회 회원은 케이블 문제를 알려 주었을 뿐 양식을 작성하지 않았습니다."
+   ],
+   "ev": [
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     12
+    ],
+    [
+     1,
+     13
+    ]
+   ],
+   "pp": [
+    "the form will not go through",
+    "it cannot be completed"
+   ]
+  }
+ ],
+ "w": [
+  "wear out=닳다",
+  "serial number=일련번호",
+  "carry=(상품을) 취급하다",
+  "secondhand=중고로",
+  "paperwork=서류",
+  "go through=(신청 등이) 처리되다, 통과되다",
+  "mechanic=정비사"
+ ]
+},
+{
+ "id": "p7-e3-13",
+ "set": "triple",
+ "lv": 4,
+ "title": "제약 박람회 부스 예약",
+ "docs": [
+  {
+   "kind": "web",
+   "head": [
+    [
+     "PharmaLink Expo",
+     "Exhibitor Information"
+    ]
+   ],
+   "s": [
+    [
+     "This year's expo will be held from Tuesday, September 21, to Thursday, September 23, at the Delmont Convention Center.",
+     "올해 박람회는 9월 21일 화요일부터 9월 23일 목요일까지 델몬트 컨벤션 센터에서 열립니다."
+    ],
+    [
+     "Every booth comes with a table, two chairs, and wireless Internet access; electricity can be added for $180.",
+     "모든 부스에는 탁자 하나, 의자 두 개, 무선 인터넷이 제공되며, 전기는 180달러에 추가할 수 있습니다."
+    ],
+    [
+     "Start-up booths are reserved for companies less than three years old.",
+     "스타트업 부스는 설립된 지 3년이 되지 않은 회사만 이용할 수 있습니다."
+    ],
+    [
+     "Exhibitors who register by June 30 receive 10 percent off the booth fee.",
+     "6월 30일까지 등록하는 참가 업체는 부스 요금을 10퍼센트 할인받습니다."
+    ],
+    [
+     "Bookings may be canceled without charge until August 15.",
+     "예약은 8월 15일까지 무료로 취소하실 수 있습니다."
+    ],
+    [
+     "¶",
+     ""
+    ],
+    [
+     "Last year's expo drew more than 9,000 visitors, most of them buyers for hospitals and pharmacies.",
+     "작년 박람회에는 9,000명이 넘는 방문객이 찾았으며, 대부분 병원과 약국의 구매 담당자였습니다."
+    ]
+   ],
+   "table": {
+    "cols": [
+     "Booth",
+     "Size",
+     "Location",
+     "Fee"
+    ],
+    "rows": [
+     [
+      "Start-up",
+      "4 m²",
+      "Lobby",
+      "$900"
+     ],
+     [
+      "Standard",
+      "9 m²",
+      "Hall B",
+      "$2,400"
+     ],
+     [
+      "Corner",
+      "12 m²",
+      "Hall B",
+      "$3,100"
+     ],
+     [
+      "Island",
+      "36 m²",
+      "Hall A",
+      "$8,900"
+     ]
+    ]
+   }
+  },
+  {
+   "kind": "email",
+   "head": [
+    [
+     "To",
+     "Idris Bellamy"
+    ],
+    [
+     "From",
+     "Anneliese Kowalczyk"
+    ],
+    [
+     "Date",
+     "Thursday, June 24"
+    ],
+    [
+     "Subject",
+     "PharmaLink"
+    ]
+   ],
+   "s": [
+    [
+     "Idris,",
+     "이드리스,"
+    ],
+    [
+     "¶",
+     ""
+    ],
+    [
+     "Please book PharmaLink for us before the end of the month.",
+     "이달 말 전에 팜링크 참가를 예약해 주세요."
+    ],
+    [
+     "Last year's booth was so tight that visitors saw our packaging machine only on video.",
+     "작년 부스는 너무 좁아서 방문객들이 우리 포장 기계를 영상으로만 봤어요."
+    ],
+    [
+     "A corner booth would give us room for the real thing, which will need to be plugged in.",
+     "코너 부스라면 실물을 놓을 공간이 있을 텐데, 그 기계는 전원을 연결해야 해요."
+    ],
+    [
+     "¶",
+     ""
+    ],
+    [
+     "I have a board meeting on the opening day, so Ritu will run the booth on her own until I get there on Wednesday morning.",
+     "개막일에 이사회가 있어서, 제가 수요일 아침에 도착할 때까지 리투가 혼자 부스를 운영할 거예요."
+    ],
+    [
+     "¶",
+     ""
+    ],
+    [
+     "Could you also find out whether any speaking slots are left?",
+     "발표 시간이 남아 있는지도 알아봐 주시겠어요?"
+    ],
+    [
+     "Our talk two years ago brought in more serious buyers than three days at the counter did.",
+     "2년 전 우리 발표가 부스에서 보낸 사흘보다 더 많은 진지한 구매자를 끌어왔거든요."
+    ],
+    [
+     "If they are all taken, please have us put on the waiting list.",
+     "모두 찼다면 대기자 명단에 올려 달라고 해 주세요."
+    ],
+    [
+     "¶",
+     ""
+    ],
+    [
+     "I have asked the design team to update our banners, which still show the old logo, so you need not worry about those.",
+     "현수막에 아직 예전 로고가 있어서 디자인팀에 수정을 부탁했으니, 그건 신경 쓰지 않으셔도 돼요."
+    ],
+    [
+     "¶",
+     ""
+    ],
+    [
+     "Anneliese",
+     "아넬리제"
+    ]
+   ]
+  },
+  {
+   "kind": "receipt",
+   "head": [
+    [
+     "PharmaLink Expo",
+     "Receipt"
+    ],
+    [
+     "Exhibitor",
+     "Trivane Packaging"
+    ],
+    [
+     "Contact",
+     "Idris Bellamy"
+    ],
+    [
+     "Paid",
+     "June 29"
+    ]
+   ],
+   "table": {
+    "cols": [
+     "Item",
+     "Amount"
+    ],
+    "rows": [
+     [
+      "Corner booth",
+      "$3,100"
+     ],
+     [
+      "10% discount",
+      "-$310"
+     ],
+     [
+      "Electricity",
+      "$180"
+     ],
+     [
+      "Speaking slot (20 minutes)",
+      "$350"
+     ],
+     [
+      "Total",
+      "$3,320"
+     ]
+    ]
+   },
+   "s": [
+    [
+     "Your talk is scheduled for Wednesday, September 22, at 2:00 P.M. in Room 4.",
+     "귀사의 발표는 9월 22일 수요일 오후 2시에 4호실에서 진행될 예정입니다."
+    ],
+    [
+     "Please send us your slides by September 10.",
+     "발표 슬라이드는 9월 10일까지 보내 주십시오."
+    ],
+    [
+     "Booths may be set up on Monday, September 20, from 1:00 P.M. to 7:00 P.M.; machinery must arrive before 3:00 P.M., when the loading dock closes.",
+     "부스 설치는 9월 20일 월요일 오후 1시부터 7시까지 가능하며, 기계류는 하역장이 닫히는 오후 3시 전에 도착해야 합니다."
+    ],
+    [
+     "Each booth comes with four staff badges, which can be picked up at the registration desk.",
+     "부스마다 직원용 출입증 네 개가 제공되며, 등록 데스크에서 받으실 수 있습니다."
+    ]
+   ]
+  }
+ ],
+ "qs": [
+  {
+   "t": "not",
+   "q": "According to the Web page, what is NOT included in the price of every booth?",
+   "qko": "웹페이지에 따르면 모든 부스 요금에 포함되지 않는 것은 무엇인가?",
+   "c": [
+    "A power supply",
+    "Seating",
+    "A table",
+    "An online connection"
+   ],
+   "cko": [
+    "전력 공급",
+    "좌석",
+    "탁자",
+    "온라인 연결"
+   ],
+   "why": "전기는 180달러를 내고 추가해야 하는 항목이므로 부스 요금에 포함되지 않습니다.",
+   "x": [
+    "의자 두 개가 제공되므로 좌석은 포함됩니다.",
+    "탁자 하나가 제공된다고 했습니다.",
+    "무선 인터넷이 제공되므로 온라인 연결은 포함됩니다."
+   ],
+   "ev": [
+    [
+     0,
+     1
+    ]
+   ]
+  },
+  {
+   "t": "infer",
+   "q": "What is suggested about Trivane Packaging's participation in last year's expo?",
+   "qko": "트리베인 패키징의 작년 박람회 참가에 대해 암시된 것은 무엇인가?",
+   "c": [
+    "Its machine was not brought to the booth.",
+    "Its booth was located in the lobby.",
+    "Its talk attracted many serious buyers.",
+    "Its video equipment did not work properly."
+   ],
+   "cko": [
+    "기계를 부스에 가져오지 않았다.",
+    "부스가 로비에 있었다.",
+    "발표가 진지한 구매자를 많이 끌어왔다.",
+    "영상 장비가 제대로 작동하지 않았다."
+   ],
+   "why": "부스가 너무 좁아서 방문객들이 포장 기계를 영상으로만 봤고, 올해는 실물을 놓을 공간이 필요하다고 했습니다. 따라서 작년에는 실제 기계를 전시하지 않았습니다.",
+   "x": [
+    "작년 부스가 좁았다고만 했고 위치는 언급되지 않았습니다.",
+    "구매자를 많이 끌어온 발표는 작년이 아니라 2년 전의 일입니다.",
+    "영상은 기계를 보여 주는 데 쓰였으며, 장비에 문제가 있었다는 말은 없습니다."
+   ],
+   "ev": [
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "pp": [
+    "visitors saw our packaging machine only on video",
+    "its machine was not brought to the booth"
+   ]
+  },
+  {
+   "t": "cross",
+   "q": "Why was $310 taken off the amount charged to Trivane Packaging?",
+   "qko": "트리베인 패키징에 청구된 금액에서 310달러가 공제된 이유는 무엇인가?",
+   "c": [
+    "It registered before a deadline.",
+    "It is a recently founded company.",
+    "It has exhibited at the expo before.",
+    "It ordered more than one service."
+   ],
+   "cko": [
+    "마감일 전에 등록했다.",
+    "최근에 설립된 회사이다.",
+    "이전에 박람회에 참가한 적이 있다.",
+    "서비스를 두 가지 이상 주문했다."
+   ],
+   "why": "영수증의 10% 할인은 부스 요금 3,100달러에 적용된 310달러이고 결제일은 6월 29일입니다. 웹페이지에 따르면 6월 30일까지 등록하면 부스 요금이 10퍼센트 할인됩니다.",
+   "x": [
+    "신생 회사 조건은 스타트업 부스를 이용할 자격이며 할인 사유가 아닙니다.",
+    "작년에 참가한 것은 사실이지만, 재참가 할인은 웹페이지에 나오지 않습니다.",
+    "전기와 발표 시간도 주문했지만, 여러 항목을 주문하면 할인된다는 내용은 없습니다."
+   ],
+   "ev": [
+    [
+     0,
+     3
+    ],
+    [
+     2,
+     "r1"
+    ]
+   ],
+   "pp": [
+    "register by June 30",
+    "registered before a deadline"
+   ]
+  },
+  {
+   "t": "cross",
+   "q": "What is most likely true about Ms. Kowalczyk?",
+   "qko": "코발치크 씨에 대해 사실일 가능성이 가장 큰 것은 무엇인가?",
+   "c": [
+    "She will be at the expo on the day of the company's talk.",
+    "She will help to set up the booth on September 20.",
+    "She will miss a board meeting in order to attend the expo.",
+    "She will run the booth alone on the opening day."
+   ],
+   "cko": [
+    "회사가 발표하는 날 박람회에 있을 것이다.",
+    "9월 20일에 부스 설치를 도울 것이다.",
+    "박람회에 참석하기 위해 이사회에 빠질 것이다.",
+    "개막일에 혼자 부스를 운영할 것이다."
+   ],
+   "why": "이메일에서 수요일 아침에 도착한다고 했고, 영수증에 따르면 발표는 9월 22일 수요일 오후 2시입니다. 따라서 발표하는 날 박람회 현장에 있게 됩니다.",
+   "x": [
+    "9월 20일은 월요일인데, 수요일 아침에야 도착하므로 설치를 도울 수 없습니다.",
+    "개막일에는 이사회가 있어서 박람회에 가지 못한다고 했으므로 이사회에는 참석합니다.",
+    "개막일에 혼자 부스를 운영할 사람은 리투입니다."
+   ],
+   "ev": [
+    [
+     1,
+     6
+    ],
+    [
+     2,
+     0
+    ]
+   ]
+  },
+  {
+   "t": "detail",
+   "q": "According to the receipt, what must be done by September 10?",
+   "qko": "영수증에 따르면 9월 10일까지 해야 하는 일은 무엇인가?",
+   "c": [
+    "Presentation materials must be sent in.",
+    "Machinery must be delivered.",
+    "A meeting room must be reserved.",
+    "The outstanding balance must be paid."
+   ],
+   "cko": [
+    "발표 자료를 보내야 한다.",
+    "기계류를 배송해야 한다.",
+    "회의실을 예약해야 한다.",
+    "남은 잔액을 내야 한다."
+   ],
+   "why": "발표 슬라이드를 9월 10일까지 보내 달라고 했습니다. 슬라이드를 발표 자료로 바꿔 표현했습니다.",
+   "x": [
+    "기계류가 도착해야 하는 때는 9월 20일 오후 3시 전입니다.",
+    "발표 장소는 이미 4호실로 정해져 있습니다.",
+    "전체 금액은 6월 29일에 결제되었으며 남은 잔액은 없습니다."
+   ],
+   "ev": [
+    [
+     2,
+     1
+    ]
+   ],
+   "pp": [
+    "send us your slides",
+    "presentation materials must be sent in"
+   ]
+  }
+ ],
+ "w": [
+  "exhibitor=전시 참가 업체",
+  "come with=~이 딸려 나오다",
+  "tight=(공간이) 좁은",
+  "slot=(배정된) 시간대",
+  "loading dock=하역장",
+  "outstanding=미지불된"
+ ]
+},
+{
+ "id": "p7-e3-14",
+ "set": "triple",
+ "lv": 4,
+ "title": "통신탑 장비 교체 공사",
+ "docs": [
+  {
+   "kind": "report",
+   "head": [
+    [
+     "Northspan Networks",
+     "Site Report: Tower 27, Cresthaven Ridge"
+    ],
+    [
+     "Inspector",
+     "Anselm Dube"
+    ],
+    [
+     "Date",
+     "August 30"
+    ]
+   ],
+   "s": [
+    [
+     "The tower itself is sound and can support the three new antennas.",
+     "탑 자체는 튼튼하며 새 안테나 세 개를 지탱할 수 있습니다."
+    ],
+    [
+     "The power system needs attention, however.",
+     "그러나 전력 시스템은 손볼 필요가 있습니다."
+    ],
+    [
+     "The new antennas draw nearly twice as much electricity as the old ones.",
+     "새 안테나는 기존 안테나보다 거의 두 배나 많은 전기를 씁니다."
+    ],
+    [
+     "With them in place, the current backup battery would last about two hours in a power failure, half of what company standards require.",
+     "새 안테나를 설치하면 현재의 예비 배터리는 정전 시 약 두 시간 지속될 텐데, 이는 회사 기준의 절반입니다."
+    ],
+    [
+     "¶",
+     ""
+    ],
+    [
+     "The access road is unpaved.",
+     "진입로는 포장되어 있지 않습니다."
+    ],
+    [
+     "Vans can use it in any weather, but the crane should not be driven on it after heavy rain.",
+     "승합차는 어떤 날씨에도 다닐 수 있지만, 폭우가 내린 뒤에는 크레인이 그 길을 다녀서는 안 됩니다."
+    ],
+    [
+     "¶",
+     ""
+    ],
+    [
+     "Finally, there is a gap in the fence on the north side.",
+     "마지막으로, 북쪽 울타리에 틈이 있습니다."
+    ],
+    [
+     "It should be closed, but this is less urgent than the electrical work.",
+     "막아야 하지만 전기 작업만큼 급하지는 않습니다."
+    ]
+   ]
+  },
+  {
+   "kind": "schedule",
+   "head": [
+    [
+     "Tower 27 Upgrade",
+     "Work Schedule"
+    ]
+   ],
+   "s": [
+    [
+     "Work that cannot be done on the planned date will be moved to the same day of the following week, as will everything after it.",
+     "계획된 날짜에 할 수 없는 작업은 다음 주 같은 요일로 옮겨지며, 그 이후의 모든 작업도 마찬가지입니다."
+    ],
+    [
+     "Customers will be told of any loss of service at least one week in advance.",
+     "서비스가 중단될 경우 최소 일주일 전에 고객에게 알립니다."
+    ]
+   ],
+   "table": {
+    "cols": [
+     "Date",
+     "Work",
+     "Equipment",
+     "Effect on service"
+    ],
+    "rows": [
+     [
+      "Tuesday, September 14",
+      "Replace backup battery",
+      "Van",
+      "None"
+     ],
+     [
+      "Thursday, September 16",
+      "Install antennas",
+      "Van, crane",
+      "No service, 5:00 A.M.–9:00 A.M."
+     ],
+     [
+      "Friday, September 17",
+      "Test signal",
+      "Van",
+      "Brief interruptions"
+     ],
+     [
+      "Tuesday, September 21",
+      "Repair fence",
+      "Van",
+      "None"
+     ]
+    ]
+   }
+  },
+  {
+   "kind": "email",
+   "head": [
+    [
+     "To",
+     "Gustavo Merriweather, Cresthaven Clinic"
+    ],
+    [
+     "From",
+     "Wilhelmina Tran, Northspan Networks"
+    ],
+    [
+     "Date",
+     "Wednesday, September 15"
+    ],
+    [
+     "Subject",
+     "Service interruption"
+    ]
+   ],
+   "s": [
+    [
+     "Dear Mr. Merriweather,",
+     "메리웨더 씨께,"
+    ],
+    [
+     "¶",
+     ""
+    ],
+    [
+     "Last week I wrote to you about an interruption to mobile service planned for tomorrow morning.",
+     "지난주에 내일 아침으로 예정된 이동 통신 서비스 중단에 관해 메일을 드렸습니다."
+    ],
+    [
+     "The battery was replaced yesterday on schedule, but it has rained heavily ever since, and we have had to postpone the next stage.",
+     "배터리는 예정대로 어제 교체했지만, 그 뒤로 계속 비가 많이 내려서 다음 단계를 연기해야 했습니다."
+    ],
+    [
+     "¶",
+     ""
+    ],
+    [
+     "I know that your nurses rely on their phones during home visits and that you had scheduled extra staff for tomorrow.",
+     "간호사분들이 가정 방문 중에 전화에 의존한다는 것과 내일을 위해 추가 인력을 배정해 두셨다는 것을 알고 있습니다."
+    ],
+    [
+     "I am sorry for the short notice.",
+     "갑작스럽게 알려 드려 죄송합니다."
+    ],
+    [
+     "We would be glad to lend you four satellite phones for the new date at no charge.",
+     "새로 정해진 날짜에 위성 전화 네 대를 무료로 빌려드리겠습니다."
+    ],
+    [
+     "If you would like them, please let me know by Friday.",
+     "필요하시면 금요일까지 알려 주십시오."
+    ],
+    [
+     "A technician could bring them to you the day before and show your staff how they work.",
+     "기술자가 전날 가져다드리고 직원분들께 사용법을 알려 드릴 수 있습니다."
+    ],
+    [
+     "¶",
+     ""
+    ],
+    [
+     "Once the upgrade is finished, calls should no longer drop in the valley, a problem you raised with us in the spring.",
+     "개선 작업이 끝나면, 봄에 저희에게 제기하신 문제인 계곡에서의 통화 끊김은 더 이상 없을 것입니다."
+    ],
+    [
+     "¶",
+     ""
+    ],
+    [
+     "Wilhelmina Tran",
+     "빌헬미나 트란 드림"
+    ]
+   ]
+  }
+ ],
+ "qs": [
+  {
+   "t": "vocab",
+   "q": "In the report, the word \"draw\" in paragraph 1 is closest in meaning to",
+   "qko": "보고서 첫 단락의 \"draw\"와 의미가 가장 가까운 것은?",
+   "c": [
+    "consume",
+    "attract",
+    "sketch",
+    "conclude"
+   ],
+   "cko": [
+    "소비하다",
+    "끌어들이다",
+    "스케치하다",
+    "결론짓다"
+   ],
+   "why": "주어가 안테나이고 목적어가 전기이므로, 이때 draw는 '(전력을) 끌어다 쓰다'라는 뜻입니다. 따라서 '소비하다'라는 뜻의 consume이 맞습니다.",
+   "x": [
+    "draw에 관심이나 손님을 끈다는 뜻이 있지만, 전기를 사용한다는 이 문맥에는 맞지 않습니다.",
+    "그림을 그린다는 뜻으로, 안테나가 주어인 문장에 쓸 수 없습니다.",
+    "draw a conclusion에서 온 뜻으로, 전기를 목적어로 받지 않습니다."
+   ],
+   "ev": [
+    [
+     0,
+     2
+    ]
+   ]
+  },
+  {
+   "t": "infer",
+   "q": "What does the report suggest about Northspan Networks?",
+   "qko": "보고서에서 노스스팬 네트웍스에 대해 암시된 것은 무엇인가?",
+   "c": [
+    "It expects backup power to last four hours.",
+    "It plans to pave the road to the tower.",
+    "It has had to reinforce Tower 27 before.",
+    "It experiences frequent power failures."
+   ],
+   "cko": [
+    "예비 전력이 네 시간 지속되기를 요구한다.",
+    "탑으로 가는 도로를 포장할 계획이다.",
+    "이전에 27번 탑을 보강해야 했던 적이 있다.",
+    "정전을 자주 겪는다."
+   ],
+   "why": "새 안테나를 설치하면 배터리가 약 두 시간 지속되며 이는 회사 기준의 절반이라고 했습니다. 따라서 회사가 요구하는 예비 전력 지속 시간은 네 시간입니다.",
+   "x": [
+    "진입로가 포장되어 있지 않다고만 했고, 포장 계획은 나오지 않습니다.",
+    "탑 자체는 튼튼하다고 했으며, 과거의 보강 공사는 언급되지 않습니다.",
+    "정전은 배터리 지속 시간을 설명하기 위한 가정이며, 자주 발생한다는 말은 없습니다."
+   ],
+   "ev": [
+    [
+     0,
+     3
+    ]
+   ],
+   "pp": [
+    "two hours, half of what company standards require",
+    "four hours"
+   ]
+  },
+  {
+   "t": "cross",
+   "q": "Why most likely was the work on September 16 postponed?",
+   "qko": "9월 16일 작업이 연기된 이유는 무엇이겠는가?",
+   "c": [
+    "A vehicle could not safely reach the site.",
+    "A battery had not been delivered on time.",
+    "The clinic did not have enough staff available.",
+    "The tower had been damaged by a storm."
+   ],
+   "cko": [
+    "차량이 현장까지 안전하게 갈 수 없었다.",
+    "배터리가 제때 배송되지 않았다.",
+    "진료소에 근무할 직원이 충분하지 않았다.",
+    "탑이 폭풍으로 손상되었다."
+   ],
+   "why": "일정표에 따르면 9월 16일 안테나 설치에는 크레인이 필요합니다. 보고서는 폭우 뒤에 크레인이 진입로를 다녀서는 안 된다고 했고, 이메일은 비가 많이 와서 작업을 연기했다고 했으므로 크레인이 갈 수 없었던 것입니다.",
+   "x": [
+    "배터리는 예정대로 9월 14일에 교체되었습니다.",
+    "진료소는 내일을 위해 추가 인력까지 배정해 두었으므로 인력 부족이 이유가 아닙니다.",
+    "비가 많이 왔다고 했을 뿐 탑이 손상되었다는 말은 없습니다."
+   ],
+   "ev": [
+    [
+     0,
+     6
+    ],
+    [
+     1,
+     "r1"
+    ],
+    [
+     2,
+     3
+    ]
+   ]
+  },
+  {
+   "t": "cross",
+   "q": "When will mobile service most likely be unavailable for several hours?",
+   "qko": "이동 통신 서비스가 몇 시간 동안 중단되는 날은 언제이겠는가?",
+   "c": [
+    "On September 23",
+    "On September 17",
+    "On September 21",
+    "On September 28"
+   ],
+   "cko": [
+    "9월 23일",
+    "9월 17일",
+    "9월 21일",
+    "9월 28일"
+   ],
+   "why": "서비스가 오전 5시부터 9시까지 중단되는 작업은 9월 16일 목요일의 안테나 설치입니다. 이메일에서 이 작업이 연기되었다고 했고, 일정표의 규칙에 따라 다음 주 같은 요일인 9월 23일 목요일로 옮겨집니다.",
+   "x": [
+    "9월 17일은 원래 신호 시험이 예정된 날이며, 이 작업도 한 주 뒤로 밀립니다.",
+    "9월 21일은 원래 울타리 수리일이며, 서비스에 영향이 없는 작업입니다.",
+    "9월 28일은 한 주 밀린 울타리 수리일로, 서비스에 영향이 없습니다."
+   ],
+   "ev": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     "r1"
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     3
+    ]
+   ]
+  },
+  {
+   "t": "detail",
+   "q": "What does Ms. Tran offer to do for the clinic?",
+   "qko": "트란 씨는 진료소를 위해 무엇을 해 주겠다고 제안하는가?",
+   "c": [
+    "Provide some equipment temporarily",
+    "Reduce its monthly telephone bill",
+    "Send extra staff on the new date",
+    "Schedule work outside clinic hours"
+   ],
+   "cko": [
+    "장비를 임시로 제공하기",
+    "월 전화 요금을 줄여 주기",
+    "새 날짜에 추가 인력을 보내기",
+    "진료 시간 외에 작업 일정을 잡기"
+   ],
+   "why": "새로 정해진 날짜에 위성 전화 네 대를 무료로 빌려주겠다고 했으므로, 장비를 임시로 제공하겠다는 제안입니다.",
+   "x": [
+    "무료라는 말은 위성 전화 대여에 관한 것이며, 전화 요금 할인은 언급되지 않습니다.",
+    "추가 인력은 진료소가 직접 배정해 두었던 것입니다.",
+    "작업 시간을 진료 시간에 맞춰 조정하겠다는 제안은 없습니다."
+   ],
+   "ev": [
+    [
+     2,
+     7
+    ]
+   ],
+   "pp": [
+    "lend you four satellite phones",
+    "provide some equipment temporarily"
+   ]
+  }
+ ],
+ "w": [
+  "sound=튼튼한, 견고한",
+  "draw=(전력을) 끌어다 쓰다",
+  "backup=예비의",
+  "access road=진입로",
+  "unpaved=포장되지 않은",
+  "short notice=촉박한 통보",
+  "raise=(문제를) 제기하다"
+ ]
+},
+{
+ "id": "p7-e3-15",
+ "set": "triple",
+ "lv": 4,
+ "title": "관리자 교육 과정 예약",
+ "docs": [
+  {
+   "kind": "product",
+   "head": [
+    [
+     "Keystone Learning",
+     "Workshops for Teams"
+    ]
+   ],
+   "table": {
+    "cols": [
+     "Workshop",
+     "Length",
+     "Maximum group",
+     "Price per group"
+    ],
+    "rows": [
+     [
+      "Clear Reports",
+      "Half a day",
+      "20",
+      "$1,100"
+     ],
+     [
+      "Difficult Conversations",
+      "One day",
+      "12",
+      "$1,900"
+     ],
+     [
+      "Leading Remote Teams",
+      "One day",
+      "16",
+      "$2,000"
+     ],
+     [
+      "Negotiation Lab",
+      "Two days",
+      "10",
+      "$3,600"
+     ]
+    ]
+   },
+   "s": [
+    [
+     "Workshops are taught in person, at your office or at our center on Alder Street.",
+     "워크숍은 귀사 사무실이나 올더 스트리트에 있는 저희 센터에서 대면으로 진행됩니다."
+    ],
+    [
+     "Clear Reports may also be taken online.",
+     "'명확한 보고서'는 온라인으로도 수강할 수 있습니다."
+    ],
+    [
+     "Prices include all materials.",
+     "가격에는 모든 교재가 포함됩니다."
+    ],
+    [
+     "Clients that book more than two workshops in a calendar year receive 15 percent off the third and any later ones.",
+     "한 해에 워크숍을 세 번 이상 예약하는 고객은 세 번째부터 15퍼센트를 할인받습니다."
+    ],
+    [
+     "All of our instructors have managed teams themselves, and they adapt each session to the client's line of business.",
+     "저희 강사들은 모두 직접 팀을 관리한 경험이 있으며, 매 수업을 고객의 업종에 맞게 조정합니다."
+    ]
+   ]
+  },
+  {
+   "kind": "email",
+   "head": [
+    [
+     "To",
+     "Pavel Hutchins, Keystone Learning"
+    ],
+    [
+     "From",
+     "Marguerite Adjei, Solvane Insurance"
+    ],
+    [
+     "Date",
+     "Monday, October 4"
+    ],
+    [
+     "Subject",
+     "Another workshop"
+    ]
+   ],
+   "s": [
+    [
+     "Dear Mr. Hutchins,",
+     "허친스 씨께,"
+    ],
+    [
+     "¶",
+     ""
+    ],
+    [
+     "The two workshops you ran for us this spring went so well that other departments have been asking for their own.",
+     "올봄에 진행해 주신 두 차례의 워크숍이 아주 좋았기 때문에 다른 부서에서도 요청이 이어지고 있습니다."
+    ],
+    [
+     "We would like to hold one more this year, for 14 newly promoted supervisors.",
+     "올해 한 번 더 진행하고 싶은데, 대상은 새로 승진한 관리자 14명입니다."
+    ],
+    [
+     "Most have staff in several cities, but what they find hardest, they tell me, is giving criticism.",
+     "대부분 여러 도시에 직원을 두고 있지만, 가장 어려운 것은 비판적인 의견을 전하는 일이라고 합니다."
+    ],
+    [
+     "Difficult Conversations therefore seems the natural choice, but I want to keep everyone together rather than run it twice.",
+     "그래서 '어려운 대화'가 당연한 선택으로 보이지만, 두 번으로 나누기보다 모두 함께 듣게 하고 싶습니다."
+    ],
+    [
+     "What would you recommend?",
+     "어떤 것을 추천하시겠습니까?"
+    ],
+    [
+     "¶",
+     ""
+    ],
+    [
+     "Our meeting rooms are being repainted, so we would come to you.",
+     "저희 회의실은 다시 칠하는 중이라 저희가 그쪽으로 가겠습니다."
+    ],
+    [
+     "Any weekday but Friday between October 25 and November 12 would suit us.",
+     "10월 25일부터 11월 12일 사이에 금요일을 제외한 평일이면 언제든 좋습니다."
+    ],
+    [
+     "Several of the supervisors will be driving in from other branches, so please tell me where they can park.",
+     "관리자 중 몇 명은 다른 지점에서 차로 올 예정이니, 주차할 수 있는 곳을 알려 주십시오."
+    ],
+    [
+     "¶",
+     ""
+    ],
+    [
+     "Marguerite Adjei",
+     "마거리트 아제이"
+    ]
+   ]
+  },
+  {
+   "kind": "form",
+   "head": [
+    [
+     "Keystone Learning",
+     "Booking Confirmation"
+    ],
+    [
+     "Client",
+     "Solvane Insurance"
+    ],
+    [
+     "Workshop",
+     "Leading Remote Teams"
+    ],
+    [
+     "Date",
+     "Tuesday, November 9, 9:00 A.M.–4:30 P.M."
+    ],
+    [
+     "Participants",
+     "14"
+    ],
+    [
+     "Price",
+     "$1,700"
+    ]
+   ],
+   "s": [
+    [
+     "As we discussed, the afternoon will be devoted to giving feedback, with exercises borrowed from Difficult Conversations.",
+     "논의한 대로 오후에는 '어려운 대화'에서 가져온 연습 활동으로 의견을 전달하는 방법을 집중적으로 다룹니다."
+    ],
+    [
+     "Each participant should bring a short written account of a real situation at work, with all names removed.",
+     "참가자는 각자 직장에서 실제로 겪은 상황을 이름을 모두 지우고 짧게 적어 와야 합니다."
+    ],
+    [
+     "Lunch is not provided, but there are several cafés nearby.",
+     "점심은 제공되지 않지만 근처에 카페가 여러 곳 있습니다."
+    ],
+    [
+     "You may change the date once without charge if you notify us at least ten business days in advance.",
+     "영업일 기준 최소 10일 전에 알려 주시면 날짜를 한 번 무료로 변경하실 수 있습니다."
+    ],
+    [
+     "Free parking is available behind the building.",
+     "건물 뒤편에 무료로 주차하실 수 있습니다."
+    ],
+    [
+     "An invoice will be sent after the workshop, and payment is due within 30 days.",
+     "청구서는 워크숍이 끝난 뒤 보내 드리며, 30일 이내에 결제해 주시면 됩니다."
+    ]
+   ]
+  }
+ ],
+ "qs": [
+  {
+   "t": "detail",
+   "q": "What is indicated about the Clear Reports workshop?",
+   "qko": "'명확한 보고서' 워크숍에 대해 알 수 있는 것은 무엇인가?",
+   "c": [
+    "It does not have to be attended in person.",
+    "It is held only at the Alder Street center.",
+    "It costs extra if materials are required.",
+    "It is limited to smaller groups than the others."
+   ],
+   "cko": [
+    "직접 참석하지 않아도 된다.",
+    "올더 스트리트 센터에서만 열린다.",
+    "교재가 필요하면 비용이 추가된다.",
+    "다른 워크숍보다 적은 인원으로 제한된다."
+   ],
+   "why": "워크숍은 대면으로 진행되지만 '명확한 보고서'는 온라인으로도 수강할 수 있다고 했으므로, 직접 참석하지 않아도 됩니다.",
+   "x": [
+    "고객의 사무실에서도 열 수 있고 온라인 수강도 가능합니다.",
+    "모든 교재가 가격에 포함되어 있습니다.",
+    "최대 인원이 20명으로 네 워크숍 가운데 가장 많습니다."
+   ],
+   "ev": [
+    [
+     0,
+     1
+    ]
+   ],
+   "pp": [
+    "may also be taken online",
+    "does not have to be attended in person"
+   ]
+  },
+  {
+   "t": "infer",
+   "q": "What does Ms. Adjei suggest about Solvane Insurance?",
+   "qko": "아제이 씨가 솔베인 보험에 대해 암시하는 것은 무엇인가?",
+   "c": [
+    "It has employees in more than one city.",
+    "It closes its offices on Fridays.",
+    "It is moving to a new building.",
+    "It promotes new supervisors every spring."
+   ],
+   "cko": [
+    "둘 이상의 도시에 직원이 있다.",
+    "금요일에는 사무실을 닫는다.",
+    "새 건물로 이전하고 있다.",
+    "매년 봄에 새 관리자를 승진시킨다."
+   ],
+   "why": "새로 승진한 관리자 대부분이 여러 도시에 직원을 두고 있다고 했으므로, 회사 직원이 둘 이상의 도시에 있음을 알 수 있습니다.",
+   "x": [
+    "금요일은 워크숍 날짜로 피하고 싶다고 했을 뿐, 그날 문을 닫는다는 말은 없습니다.",
+    "회의실을 다시 칠하는 중이라고 했을 뿐 이전한다는 내용은 없습니다.",
+    "봄은 이전 워크숍이 열린 때이며, 승진 시기는 나오지 않습니다."
+   ],
+   "ev": [
+    [
+     1,
+     4
+    ]
+   ],
+   "pp": [
+    "have staff in several cities",
+    "has employees in more than one city"
+   ]
+  },
+  {
+   "t": "cross",
+   "q": "Why most likely was Difficult Conversations not booked?",
+   "qko": "'어려운 대화' 워크숍을 예약하지 않은 이유는 무엇이겠는가?",
+   "c": [
+    "The group was too large.",
+    "The price was too high.",
+    "It was not offered on the preferred dates.",
+    "The supervisors had already taken it."
+   ],
+   "cko": [
+    "인원이 너무 많았다.",
+    "가격이 너무 비쌌다.",
+    "원하는 날짜에 열리지 않았다.",
+    "관리자들이 이미 수강했다."
+   ],
+   "why": "이 워크숍의 최대 인원은 12명인데 대상자는 14명이고, 두 번으로 나누지 않고 모두 함께 듣게 하고 싶다고 했습니다. 따라서 인원이 많아 예약할 수 없었던 것입니다.",
+   "x": [
+    "이 워크숍은 1,900달러로, 예약한 '원격 팀 이끌기'의 정가 2,000달러보다 저렴합니다.",
+    "특정 날짜에 열리지 않는다는 내용은 어느 지문에도 없습니다.",
+    "봄에 어떤 워크숍을 들었는지 나오지 않으며, 대상자는 새로 승진한 관리자들입니다."
+   ],
+   "ev": [
+    [
+     0,
+     "r1"
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     5
+    ]
+   ]
+  },
+  {
+   "t": "cross",
+   "q": "What is indicated about the price on the confirmation?",
+   "qko": "확인서의 가격에 대해 알 수 있는 것은 무엇인가?",
+   "c": [
+    "It includes a discount for repeat bookings.",
+    "It was lowered because the group is small.",
+    "It covers a meal for each participant.",
+    "It includes a fee for adding extra exercises."
+   ],
+   "cko": [
+    "반복 예약에 대한 할인이 포함되어 있다.",
+    "인원이 적어서 낮아졌다.",
+    "참가자의 식사가 포함되어 있다.",
+    "연습 활동을 추가한 비용이 포함되어 있다."
+   ],
+   "why": "'원격 팀 이끌기'의 정가는 2,000달러인데 확인서에는 1,700달러로 15퍼센트 낮습니다. 봄에 두 번 진행했으므로 이번이 올해 세 번째 워크숍이라 할인이 적용된 것입니다.",
+   "x": [
+    "가격은 단체당으로 정해져 있어 인원에 따라 달라지지 않습니다.",
+    "점심은 제공되지 않는다고 했습니다.",
+    "추가 비용이 붙었다면 정가보다 높아야 하지만 오히려 300달러 낮습니다."
+   ],
+   "ev": [
+    [
+     0,
+     "r2"
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     0
+    ]
+   ],
+   "pp": [
+    "15 percent off the third and any later ones",
+    "a discount for repeat bookings"
+   ]
+  },
+  {
+   "t": "detail",
+   "q": "What are participants asked to prepare?",
+   "qko": "참가자들은 무엇을 준비하도록 요청받는가?",
+   "c": [
+    "A description of an actual experience",
+    "A list of the people on their teams",
+    "A summary of a previous workshop",
+    "A set of questions for the instructor"
+   ],
+   "cko": [
+    "실제 경험에 대한 설명",
+    "팀원 명단",
+    "이전 워크숍의 요약",
+    "강사에게 할 질문 목록"
+   ],
+   "why": "직장에서 실제로 겪은 상황을 짧게 적어 오라고 했으므로, 실제 경험에 대한 설명을 준비해야 합니다.",
+   "x": [
+    "이름은 오히려 모두 지우라고 했습니다.",
+    "이전 워크숍은 이메일에 언급되지만 요약해 오라는 요청은 없습니다.",
+    "강사에게 할 질문을 준비하라는 내용은 확인서에 없습니다."
+   ],
+   "ev": [
+    [
+     2,
+     1
+    ]
+   ],
+   "pp": [
+    "a short written account of a real situation at work",
+    "a description of an actual experience"
+   ]
+  }
+ ],
+ "w": [
+  "in person=직접, 대면으로",
+  "calendar year=역년(1월~12월)",
+  "supervisor=관리자, 감독자",
+  "criticism=비판(적 의견)",
+  "devoted to=~에 할애된",
+  "account=(사건·경험에 대한) 설명",
+  "in advance=미리"
+ ]
+}
+]

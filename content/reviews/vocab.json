@@ -1,0 +1,4250 @@
+{
+"v/a": {
+"note": "",
+"st": "ok"
+},
+"v/abandon": {
+"note": "",
+"st": "ok"
+},
+"v/abortion": {
+"note": "",
+"st": "ok"
+},
+"v/above": {
+"note": "",
+"st": "ok"
+},
+"v/absent": {
+"note": "",
+"st": "ok"
+},
+"v/abuse": {
+"note": "",
+"st": "ok"
+},
+"v/academic": {
+"note": "",
+"st": "ok"
+},
+"v/accept": {
+"note": "",
+"st": "ok"
+},
+"v/acceptable": {
+"note": "",
+"st": "ok"
+},
+"v/acceptance": {
+"note": "",
+"st": "ok"
+},
+"v/accessory": {
+"note": "",
+"st": "ok"
+},
+"v/accident": {
+"note": "",
+"st": "ok"
+},
+"v/accuracy": {
+"note": "",
+"st": "ok"
+},
+"v/accurately": {
+"note": "",
+"st": "ok"
+},
+"v/accuse": {
+"note": "",
+"st": "ok"
+},
+"v/acquire": {
+"note": "",
+"st": "ok"
+},
+"v/acquisition": {
+"note": "",
+"st": "ok"
+},
+"v/across": {
+"note": "",
+"st": "ok"
+},
+"v/actively": {
+"note": "",
+"st": "ok"
+},
+"v/adapter": {
+"note": "",
+"st": "ok"
+},
+"v/additionally": {
+"note": "",
+"st": "ok"
+},
+"v/adequate": {
+"note": "",
+"st": "ok"
+},
+"v/adhere": {
+"note": "",
+"st": "ok"
+},
+"v/advancement": {
+"note": "",
+"st": "ok"
+},
+"v/advisable": {
+"note": "",
+"st": "ok"
+},
+"v/adviser": {
+"note": "",
+"st": "ok"
+},
+"v/advisor": {
+"note": "",
+"st": "ok"
+},
+"v/affair": {
+"note": "",
+"st": "ok"
+},
+"v/affiliate": {
+"note": "",
+"st": "ok"
+},
+"v/afraid": {
+"note": "",
+"st": "ok"
+},
+"v/afterward": {
+"note": "",
+"st": "ok"
+},
+"v/aggregate": {
+"note": "",
+"st": "ok"
+},
+"v/aim": {
+"note": "",
+"st": "ok"
+},
+"v/airfare": {
+"note": "",
+"st": "ok"
+},
+"v/airline": {
+"note": "",
+"st": "ok"
+},
+"v/alas": {
+"note": "",
+"st": "ok"
+},
+"v/alike": {
+"note": "",
+"st": "ok"
+},
+"v/alive": {
+"note": "",
+"st": "ok"
+},
+"v/alone": {
+"note": "",
+"st": "ok"
+},
+"v/along": {
+"note": "",
+"st": "ok"
+},
+"v/alongside": {
+"note": "",
+"st": "ok"
+},
+"v/already": {
+"note": "",
+"st": "ok"
+},
+"v/alright": {
+"note": "",
+"st": "ok"
+},
+"v/alternatively": {
+"note": "",
+"st": "ok"
+},
+"v/ambitious": {
+"note": "",
+"st": "ok"
+},
+"v/amendment": {
+"note": "",
+"st": "ok"
+},
+"v/among": {
+"note": "",
+"st": "ok"
+},
+"v/analyst": {
+"note": "",
+"st": "ok"
+},
+"v/ancient": {
+"note": "",
+"st": "ok"
+},
+"v/anger": {
+"note": "",
+"st": "ok"
+},
+"v/angry": {
+"note": "",
+"st": "ok"
+},
+"v/annual": {
+"note": "",
+"st": "ok"
+},
+"v/annualize": {
+"note": "",
+"st": "ok"
+},
+"v/annually": {
+"note": "",
+"st": "ok"
+},
+"v/annum": {
+"note": "",
+"st": "ok"
+},
+"v/another": {
+"note": "",
+"st": "ok"
+},
+"v/antitrust": {
+"note": "",
+"st": "ok"
+},
+"v/anything": {
+"note": "",
+"st": "ok"
+},
+"v/anywhere": {
+"note": "",
+"st": "ok"
+},
+"v/appetizer": {
+"note": "",
+"st": "ok"
+},
+"v/appliance": {
+"note": "",
+"st": "ok"
+},
+"v/applicable": {
+"note": "",
+"st": "ok"
+},
+"v/apprehensive": {
+"note": "",
+"st": "ok"
+},
+"v/approach": {
+"note": "",
+"st": "ok"
+},
+"v/arc": {
+"note": "",
+"st": "ok"
+},
+"v/architecture": {
+"note": "",
+"st": "ok"
+},
+"v/argue": {
+"note": "",
+"st": "ok"
+},
+"v/arise": {
+"note": "",
+"st": "ok"
+},
+"v/arm": {
+"note": "m",
+"st": "fixed"
+},
+"v/arrange": {
+"note": "",
+"st": "ok"
+},
+"v/artist": {
+"note": "",
+"st": "ok"
+},
+"v/as": {
+"note": "",
+"st": "ok"
+},
+"v/ashamed": {
+"note": "",
+"st": "ok"
+},
+"v/aside": {
+"note": "",
+"st": "ok"
+},
+"v/asleep": {
+"note": "",
+"st": "ok"
+},
+"v/assemble": {
+"note": "",
+"st": "ok"
+},
+"v/assignment": {
+"note": "",
+"st": "ok"
+},
+"v/assumption": {
+"note": "",
+"st": "ok"
+},
+"v/at": {
+"note": "",
+"st": "ok"
+},
+"v/athletic": {
+"note": "",
+"st": "ok"
+},
+"v/attack": {
+"note": "",
+"st": "ok"
+},
+"v/attain": {
+"note": "",
+"st": "ok"
+},
+"v/attendance": {
+"note": "",
+"st": "ok"
+},
+"v/attire": {
+"note": "",
+"st": "ok"
+},
+"v/attitude": {
+"note": "",
+"st": "ok"
+},
+"v/attorney": {
+"note": "",
+"st": "ok"
+},
+"v/attributable": {
+"note": "",
+"st": "ok"
+},
+"v/audit": {
+"note": "",
+"st": "ok"
+},
+"v/auditor": {
+"note": "",
+"st": "ok"
+},
+"v/authorization": {
+"note": "",
+"st": "ok"
+},
+"v/authorize": {
+"note": "",
+"st": "ok"
+},
+"v/automotive": {
+"note": "",
+"st": "ok"
+},
+"v/availability": {
+"note": "",
+"st": "ok"
+},
+"v/aversion": {
+"note": "",
+"st": "ok"
+},
+"v/back": {
+"note": "",
+"st": "ok"
+},
+"v/badge": {
+"note": "",
+"st": "ok"
+},
+"v/ball": {
+"note": "",
+"st": "ok"
+},
+"v/barely": {
+"note": "",
+"st": "ok"
+},
+"v/base": {
+"note": "",
+"st": "ok"
+},
+"v/basically": {
+"note": "",
+"st": "ok"
+},
+"v/batch": {
+"note": "",
+"st": "ok"
+},
+"v/bath": {
+"note": "",
+"st": "ok"
+},
+"v/beach": {
+"note": "",
+"st": "ok"
+},
+"v/beautiful": {
+"note": "",
+"st": "ok"
+},
+"v/bed": {
+"note": "",
+"st": "ok"
+},
+"v/bell": {
+"note": "",
+"st": "ok"
+},
+"v/below": {
+"note": "",
+"st": "ok"
+},
+"v/besides": {
+"note": "",
+"st": "ok"
+},
+"v/bet": {
+"note": "",
+"st": "ok"
+},
+"v/beta": {
+"note": "",
+"st": "ok"
+},
+"v/bin": {
+"note": "",
+"st": "ok"
+},
+"v/biological": {
+"note": "",
+"st": "ok"
+},
+"v/birth": {
+"note": "",
+"st": "ok"
+},
+"v/birthday": {
+"note": "",
+"st": "ok"
+},
+"v/bitter": {
+"note": "",
+"st": "ok"
+},
+"v/board": {
+"note": "",
+"st": "ok"
+},
+"v/bonus": {
+"note": "",
+"st": "ok"
+},
+"v/boom": {
+"note": "",
+"st": "ok"
+},
+"v/borrow": {
+"note": "",
+"st": "ok"
+},
+"v/borrower": {
+"note": "",
+"st": "ok"
+},
+"v/bother": {
+"note": "",
+"st": "ok"
+},
+"v/bottom": {
+"note": "",
+"st": "ok"
+},
+"v/bound": {
+"note": "",
+"st": "ok"
+},
+"v/boy": {
+"note": "",
+"st": "ok"
+},
+"v/boycott": {
+"note": "",
+"st": "ok"
+},
+"v/bracket": {
+"note": "",
+"st": "ok"
+},
+"v/brave": {
+"note": "",
+"st": "ok"
+},
+"v/bread": {
+"note": "",
+"st": "ok"
+},
+"v/breast": {
+"note": "",
+"st": "ok"
+},
+"v/breathe": {
+"note": "",
+"st": "ok"
+},
+"v/briefcase": {
+"note": "",
+"st": "ok"
+},
+"v/broad": {
+"note": "",
+"st": "ok"
+},
+"v/brochure": {
+"note": "",
+"st": "ok"
+},
+"v/broker": {
+"note": "",
+"st": "ok"
+},
+"v/bulb": {
+"note": "",
+"st": "ok"
+},
+"v/bulletin": {
+"note": "",
+"st": "ok"
+},
+"v/bundle": {
+"note": "",
+"st": "ok"
+},
+"v/businessman": {
+"note": "",
+"st": "ok"
+},
+"v/businessperson": {
+"note": "",
+"st": "ok"
+},
+"v/buy": {
+"note": "",
+"st": "ok"
+},
+"v/by": {
+"note": "",
+"st": "ok"
+},
+"v/bye": {
+"note": "",
+"st": "ok"
+},
+"v/calm": {
+"note": "",
+"st": "ok"
+},
+"v/capable": {
+"note": "",
+"st": "ok"
+},
+"v/capitalism": {
+"note": "",
+"st": "ok"
+},
+"v/capitalist": {
+"note": "",
+"st": "ok"
+},
+"v/capture": {
+"note": "",
+"st": "ok"
+},
+"v/care": {
+"note": "",
+"st": "ok"
+},
+"v/careless": {
+"note": "",
+"st": "ok"
+},
+"v/carry": {
+"note": "",
+"st": "ok"
+},
+"v/cartridge": {
+"note": "",
+"st": "ok"
+},
+"v/cast": {
+"note": "",
+"st": "ok"
+},
+"v/castle": {
+"note": "",
+"st": "ok"
+},
+"v/cater": {
+"note": "",
+"st": "ok"
+},
+"v/cattle": {
+"note": "",
+"st": "ok"
+},
+"v/cautious": {
+"note": "",
+"st": "ok"
+},
+"v/celebrity": {
+"note": "",
+"st": "ok"
+},
+"v/census": {
+"note": "",
+"st": "ok"
+},
+"v/cent": {
+"note": "",
+"st": "ok"
+},
+"v/certainly": {
+"note": "",
+"st": "ok"
+},
+"v/certainty": {
+"note": "",
+"st": "ok"
+},
+"v/certificate": {
+"note": "",
+"st": "ok"
+},
+"v/certification": {
+"note": "",
+"st": "ok"
+},
+"v/certify": {
+"note": "",
+"st": "ok"
+},
+"v/chamber": {
+"note": "",
+"st": "ok"
+},
+"v/chaos": {
+"note": "",
+"st": "ok"
+},
+"v/chapter": {
+"note": "",
+"st": "ok"
+},
+"v/cheat": {
+"note": "",
+"st": "ok"
+},
+"v/check": {
+"note": "",
+"st": "ok"
+},
+"v/chemical": {
+"note": "",
+"st": "ok"
+},
+"v/choose": {
+"note": "",
+"st": "ok"
+},
+"v/chunk": {
+"note": "",
+"st": "ok"
+},
+"v/cinema": {
+"note": "",
+"st": "ok"
+},
+"v/circle": {
+"note": "",
+"st": "ok"
+},
+"v/city": {
+"note": "",
+"st": "ok"
+},
+"v/civil": {
+"note": "",
+"st": "ok"
+},
+"v/clap": {
+"note": "",
+"st": "ok"
+},
+"v/cleaner": {
+"note": "",
+"st": "ok"
+},
+"v/cleanliness": {
+"note": "",
+"st": "ok"
+},
+"v/clinic": {
+"note": "",
+"st": "ok"
+},
+"v/clone": {
+"note": "",
+"st": "ok"
+},
+"v/clothing": {
+"note": "",
+"st": "ok"
+},
+"v/cloudy": {
+"note": "",
+"st": "ok"
+},
+"v/collaboration": {
+"note": "",
+"st": "ok"
+},
+"v/collateral": {
+"note": "",
+"st": "ok"
+},
+"v/collect": {
+"note": "",
+"st": "ok"
+},
+"v/comfortable": {
+"note": "",
+"st": "ok"
+},
+"v/comment": {
+"note": "",
+"st": "ok"
+},
+"v/commercial": {
+"note": "",
+"st": "ok"
+},
+"v/commission": {
+"note": "",
+"st": "ok"
+},
+"v/commit": {
+"note": "",
+"st": "ok"
+},
+"v/comparative": {
+"note": "",
+"st": "ok"
+},
+"v/compartment": {
+"note": "",
+"st": "ok"
+},
+"v/compel": {
+"note": "",
+"st": "ok"
+},
+"v/compensate": {
+"note": "",
+"st": "ok"
+},
+"v/competence": {
+"note": "",
+"st": "ok"
+},
+"v/competitiveness": {
+"note": "",
+"st": "ok"
+},
+"v/complain": {
+"note": "",
+"st": "ok"
+},
+"v/complex": {
+"note": "",
+"st": "ok"
+},
+"v/compliment": {
+"note": "",
+"st": "ok"
+},
+"v/complimentary": {
+"note": "",
+"st": "ok"
+},
+"v/component": {
+"note": "",
+"st": "ok"
+},
+"v/compromise": {
+"note": "",
+"st": "ok"
+},
+"v/concession": {
+"note": "",
+"st": "ok"
+},
+"v/conclude": {
+"note": "",
+"st": "ok"
+},
+"v/conditional": {
+"note": "",
+"st": "ok"
+},
+"v/conditioner": {
+"note": "",
+"st": "ok"
+},
+"v/confront": {
+"note": "",
+"st": "ok"
+},
+"v/conglomerate": {
+"note": "",
+"st": "ok"
+},
+"v/conscious": {
+"note": "",
+"st": "ok"
+},
+"v/consequence": {
+"note": "",
+"st": "ok"
+},
+"v/considerate": {
+"note": "",
+"st": "ok"
+},
+"v/consideration": {
+"note": "",
+"st": "ok"
+},
+"v/consignment": {
+"note": "",
+"st": "ok"
+},
+"v/consist": {
+"note": "",
+"st": "ok"
+},
+"v/conspiracy": {
+"note": "",
+"st": "ok"
+},
+"v/constant": {
+"note": "",
+"st": "ok"
+},
+"v/constantly": {
+"note": "",
+"st": "ok"
+},
+"v/contemplate": {
+"note": "",
+"st": "ok"
+},
+"v/contemporary": {
+"note": "",
+"st": "ok"
+},
+"v/contend": {
+"note": "",
+"st": "ok"
+},
+"v/contest": {
+"note": "",
+"st": "ok"
+},
+"v/continental": {
+"note": "",
+"st": "ok"
+},
+"v/contraction": {
+"note": "",
+"st": "ok"
+},
+"v/contribute": {
+"note": "",
+"st": "ok"
+},
+"v/controversial": {
+"note": "",
+"st": "ok"
+},
+"v/convertible": {
+"note": "",
+"st": "ok"
+},
+"v/coordinate": {
+"note": "",
+"st": "ok"
+},
+"v/corn": {
+"note": "",
+"st": "ok"
+},
+"v/corporation": {
+"note": "",
+"st": "ok"
+},
+"v/correct": {
+"note": "",
+"st": "ok"
+},
+"v/council": {
+"note": "",
+"st": "ok"
+},
+"v/counterparty": {
+"note": "",
+"st": "ok"
+},
+"v/coupon": {
+"note": "",
+"st": "ok"
+},
+"v/craft": {
+"note": "",
+"st": "ok"
+},
+"v/crazy": {
+"note": "",
+"st": "ok"
+},
+"v/create": {
+"note": "",
+"st": "ok"
+},
+"v/creditor": {
+"note": "",
+"st": "ok"
+},
+"v/criticize": {
+"note": "",
+"st": "ok"
+},
+"v/crowd": {
+"note": "",
+"st": "ok"
+},
+"v/crude": {
+"note": "",
+"st": "ok"
+},
+"v/crush": {
+"note": "",
+"st": "ok"
+},
+"v/culinary": {
+"note": "",
+"st": "ok"
+},
+"v/curtain": {
+"note": "",
+"st": "ok"
+},
+"v/custom": {
+"note": "",
+"st": "ok"
+},
+"v/cut": {
+"note": "",
+"st": "ok"
+},
+"v/cyclical": {
+"note": "",
+"st": "ok"
+},
+"v/damn": {
+"note": "",
+"st": "ok"
+},
+"v/darkness": {
+"note": "",
+"st": "ok"
+},
+"v/dealer": {
+"note": "",
+"st": "ok"
+},
+"v/decision": {
+"note": "",
+"st": "ok"
+},
+"v/declare": {
+"note": "",
+"st": "ok"
+},
+"v/deed": {
+"note": "",
+"st": "ok"
+},
+"v/default": {
+"note": "",
+"st": "ok"
+},
+"v/defeat": {
+"note": "",
+"st": "ok"
+},
+"v/definitely": {
+"note": "",
+"st": "ok"
+},
+"v/delay": {
+"note": "",
+"st": "ok"
+},
+"v/deliberately": {
+"note": "",
+"st": "ok"
+},
+"v/delicate": {
+"note": "",
+"st": "ok"
+},
+"v/dentist": {
+"note": "",
+"st": "ok"
+},
+"v/dependent": {
+"note": "",
+"st": "ok"
+},
+"v/deputy": {
+"note": "",
+"st": "ok"
+},
+"v/derivative": {
+"note": "",
+"st": "ok"
+},
+"v/desperate": {
+"note": "",
+"st": "ok"
+},
+"v/detect": {
+"note": "",
+"st": "ok"
+},
+"v/deter": {
+"note": "",
+"st": "ok"
+},
+"v/determinant": {
+"note": "",
+"st": "ok"
+},
+"v/devote": {
+"note": "",
+"st": "ok"
+},
+"v/diet": {
+"note": "",
+"st": "ok"
+},
+"v/differ": {
+"note": "",
+"st": "ok"
+},
+"v/different": {
+"note": "",
+"st": "ok"
+},
+"v/differentiation": {
+"note": "",
+"st": "ok"
+},
+"v/differently": {
+"note": "",
+"st": "ok"
+},
+"v/difficult": {
+"note": "",
+"st": "ok"
+},
+"v/diner": {
+"note": "",
+"st": "ok"
+},
+"v/directly": {
+"note": "",
+"st": "ok"
+},
+"v/directory": {
+"note": "",
+"st": "ok"
+},
+"v/disability": {
+"note": "",
+"st": "ok"
+},
+"v/disaster": {
+"note": "",
+"st": "ok"
+},
+"v/discrimination": {
+"note": "",
+"st": "ok"
+},
+"v/discuss": {
+"note": "",
+"st": "ok"
+},
+"v/disguise": {
+"note": "",
+"st": "ok"
+},
+"v/disk": {
+"note": "",
+"st": "ok"
+},
+"v/dismal": {
+"note": "",
+"st": "ok"
+},
+"v/dismissal": {
+"note": "",
+"st": "ok"
+},
+"v/disorder": {
+"note": "",
+"st": "ok"
+},
+"v/dispatch": {
+"note": "",
+"st": "ok"
+},
+"v/display": {
+"note": "",
+"st": "ok"
+},
+"v/dissolve": {
+"note": "",
+"st": "ok"
+},
+"v/distortion": {
+"note": "",
+"st": "ok"
+},
+"v/distress": {
+"note": "",
+"st": "ok"
+},
+"v/distribution": {
+"note": "",
+"st": "ok"
+},
+"v/diversify": {
+"note": "",
+"st": "ok"
+},
+"v/do": {
+"note": "",
+"st": "ok"
+},
+"v/doctrine": {
+"note": "",
+"st": "ok"
+},
+"v/documentation": {
+"note": "",
+"st": "ok"
+},
+"v/dominant": {
+"note": "",
+"st": "ok"
+},
+"v/donation": {
+"note": "",
+"st": "ok"
+},
+"v/doubtful": {
+"note": "",
+"st": "ok"
+},
+"v/downturn": {
+"note": "",
+"st": "ok"
+},
+"v/dozen": {
+"note": "",
+"st": "ok"
+},
+"v/draft": {
+"note": "",
+"st": "ok"
+},
+"v/drain": {
+"note": "",
+"st": "ok"
+},
+"v/drill": {
+"note": "",
+"st": "ok"
+},
+"v/driver": {
+"note": "",
+"st": "ok"
+},
+"v/dull": {
+"note": "",
+"st": "ok"
+},
+"v/duly": {
+"note": "",
+"st": "ok"
+},
+"v/during": {
+"note": "",
+"st": "ok"
+},
+"v/east": {
+"note": "",
+"st": "ok"
+},
+"v/easy": {
+"note": "",
+"st": "ok"
+},
+"v/edge": {
+"note": "",
+"st": "ok"
+},
+"v/education": {
+"note": "",
+"st": "ok"
+},
+"v/effort": {
+"note": "",
+"st": "ok"
+},
+"v/egg": {
+"note": "",
+"st": "ok"
+},
+"v/either": {
+"note": "",
+"st": "ok"
+},
+"v/elasticity": {
+"note": "",
+"st": "ok"
+},
+"v/elderly": {
+"note": "",
+"st": "ok"
+},
+"v/elect": {
+"note": "",
+"st": "ok"
+},
+"v/elevate": {
+"note": "",
+"st": "ok"
+},
+"v/eligible": {
+"note": "",
+"st": "ok"
+},
+"v/embarrass": {
+"note": "",
+"st": "ok"
+},
+"v/embassy": {
+"note": "",
+"st": "ok"
+},
+"v/emergence": {
+"note": "",
+"st": "ok"
+},
+"v/emergency": {
+"note": "",
+"st": "ok"
+},
+"v/emotional": {
+"note": "",
+"st": "ok"
+},
+"v/empirical": {
+"note": "",
+"st": "ok"
+},
+"v/employ": {
+"note": "",
+"st": "ok"
+},
+"v/empowerment": {
+"note": "",
+"st": "ok"
+},
+"v/encounter": {
+"note": "",
+"st": "ok"
+},
+"v/enforcement": {
+"note": "",
+"st": "ok"
+},
+"v/enjoyable": {
+"note": "",
+"st": "ok"
+},
+"v/enthusiastic": {
+"note": "",
+"st": "ok"
+},
+"v/entire": {
+"note": "",
+"st": "ok"
+},
+"v/entity": {
+"note": "",
+"st": "ok"
+},
+"v/escalator": {
+"note": "",
+"st": "ok"
+},
+"v/essay": {
+"note": "",
+"st": "ok"
+},
+"v/ethical": {
+"note": "",
+"st": "ok"
+},
+"v/evacuate": {
+"note": "",
+"st": "ok"
+},
+"v/evening": {
+"note": "",
+"st": "ok"
+},
+"v/everyone": {
+"note": "",
+"st": "ok"
+},
+"v/everywhere": {
+"note": "",
+"st": "ok"
+},
+"v/examination": {
+"note": "",
+"st": "ok"
+},
+"v/excess": {
+"note": "",
+"st": "ok"
+},
+"v/exchange": {
+"note": "",
+"st": "ok"
+},
+"v/exclusively": {
+"note": "",
+"st": "ok"
+},
+"v/excursion": {
+"note": "",
+"st": "ok"
+},
+"v/execution": {
+"note": "",
+"st": "ok"
+},
+"v/executive": {
+"note": "",
+"st": "ok"
+},
+"v/expand": {
+"note": "",
+"st": "ok"
+},
+"v/expensive": {
+"note": "",
+"st": "ok"
+},
+"v/expiration": {
+"note": "",
+"st": "ok"
+},
+"v/exploit": {
+"note": "",
+"st": "ok"
+},
+"v/exporter": {
+"note": "",
+"st": "ok"
+},
+"v/extensive": {
+"note": "",
+"st": "ok"
+},
+"v/extinguisher": {
+"note": "",
+"st": "ok"
+},
+"v/extract": {
+"note": "",
+"st": "ok"
+},
+"v/extraordinary": {
+"note": "",
+"st": "ok"
+},
+"v/extremely": {
+"note": "",
+"st": "ok"
+},
+"v/facilitate": {
+"note": "",
+"st": "ok"
+},
+"v/factor": {
+"note": "",
+"st": "ok"
+},
+"v/faculty": {
+"note": "",
+"st": "ok"
+},
+"v/fail": {
+"note": "",
+"st": "ok"
+},
+"v/fall": {
+"note": "",
+"st": "ok"
+},
+"v/familiar": {
+"note": "",
+"st": "ok"
+},
+"v/family": {
+"note": "",
+"st": "ok"
+},
+"v/farewell": {
+"note": "",
+"st": "ok"
+},
+"v/fear": {
+"note": "",
+"st": "ok"
+},
+"v/fellow": {
+"note": "",
+"st": "ok"
+},
+"v/ferry": {
+"note": "",
+"st": "ok"
+},
+"v/festival": {
+"note": "",
+"st": "ok"
+},
+"v/few": {
+"note": "",
+"st": "ok"
+},
+"v/fiber": {
+"note": "",
+"st": "ok"
+},
+"v/field": {
+"note": "",
+"st": "ok"
+},
+"v/fighter": {
+"note": "",
+"st": "ok"
+},
+"v/final": {
+"note": "",
+"st": "ok"
+},
+"v/finger": {
+"note": "",
+"st": "ok"
+},
+"v/firm": {
+"note": "",
+"st": "ok"
+},
+"v/firmly": {
+"note": "",
+"st": "ok"
+},
+"v/fit": {
+"note": "",
+"st": "ok"
+},
+"v/flaw": {
+"note": "",
+"st": "ok"
+},
+"v/fleet": {
+"note": "",
+"st": "ok"
+},
+"v/flight": {
+"note": "",
+"st": "ok"
+},
+"v/flu": {
+"note": "",
+"st": "ok"
+},
+"v/food": {
+"note": "",
+"st": "ok"
+},
+"v/footwear": {
+"note": "",
+"st": "ok"
+},
+"v/for": {
+"note": "",
+"st": "ok"
+},
+"v/forecast": {
+"note": "",
+"st": "ok"
+},
+"v/foreman": {
+"note": "",
+"st": "ok"
+},
+"v/form": {
+"note": "",
+"st": "ok"
+},
+"v/formal": {
+"note": "",
+"st": "ok"
+},
+"v/format": {
+"note": "",
+"st": "ok"
+},
+"v/formation": {
+"note": "",
+"st": "ok"
+},
+"v/forth": {
+"note": "",
+"st": "ok"
+},
+"v/fortunately": {
+"note": "",
+"st": "ok"
+},
+"v/fortune": {
+"note": "",
+"st": "ok"
+},
+"v/forward": {
+"note": "",
+"st": "ok"
+},
+"v/fragile": {
+"note": "",
+"st": "ok"
+},
+"v/fraud": {
+"note": "",
+"st": "ok"
+},
+"v/freighter": {
+"note": "",
+"st": "ok"
+},
+"v/fret": {
+"note": "",
+"st": "ok"
+},
+"v/frighten": {
+"note": "",
+"st": "ok"
+},
+"v/fulfill": {
+"note": "",
+"st": "ok"
+},
+"v/full": {
+"note": "",
+"st": "ok"
+},
+"v/fundraise": {
+"note": "",
+"st": "ok"
+},
+"v/further": {
+"note": "",
+"st": "ok"
+},
+"v/furthermore": {
+"note": "",
+"st": "ok"
+},
+"v/game": {
+"note": "",
+"st": "ok"
+},
+"v/gauge": {
+"note": "",
+"st": "ok"
+},
+"v/gender": {
+"note": "",
+"st": "ok"
+},
+"v/general": {
+"note": "",
+"st": "ok"
+},
+"v/generous": {
+"note": "",
+"st": "ok"
+},
+"v/genetic": {
+"note": "",
+"st": "ok"
+},
+"v/genocide": {
+"note": "",
+"st": "ok"
+},
+"v/gentle": {
+"note": "",
+"st": "ok"
+},
+"v/geographic": {
+"note": "",
+"st": "ok"
+},
+"v/geography": {
+"note": "",
+"st": "ok"
+},
+"v/giant": {
+"note": "",
+"st": "ok"
+},
+"v/glad": {
+"note": "",
+"st": "ok"
+},
+"v/glance": {
+"note": "",
+"st": "ok"
+},
+"v/gloomy": {
+"note": "",
+"st": "ok"
+},
+"v/god": {
+"note": "",
+"st": "ok"
+},
+"v/good": {
+"note": "",
+"st": "ok"
+},
+"v/governmental": {
+"note": "",
+"st": "ok"
+},
+"v/graphic": {
+"note": "",
+"st": "ok"
+},
+"v/grill": {
+"note": "",
+"st": "ok"
+},
+"v/grow": {
+"note": "",
+"st": "ok"
+},
+"v/guard": {
+"note": "",
+"st": "ok"
+},
+"v/guitar": {
+"note": "",
+"st": "ok"
+},
+"v/guy": {
+"note": "",
+"st": "ok"
+},
+"v/hardware": {
+"note": "",
+"st": "ok"
+},
+"v/hardworking": {
+"note": "",
+"st": "ok"
+},
+"v/harsh": {
+"note": "",
+"st": "ok"
+},
+"v/hat": {
+"note": "",
+"st": "ok"
+},
+"v/haul": {
+"note": "",
+"st": "ok"
+},
+"v/hazard": {
+"note": "",
+"st": "ok"
+},
+"v/headline": {
+"note": "",
+"st": "ok"
+},
+"v/health": {
+"note": "",
+"st": "ok"
+},
+"v/healthcare": {
+"note": "",
+"st": "ok"
+},
+"v/healthy": {
+"note": "",
+"st": "ok"
+},
+"v/heavy": {
+"note": "",
+"st": "ok"
+},
+"v/hence": {
+"note": "",
+"st": "ok"
+},
+"v/hereby": {
+"note": "",
+"st": "ok"
+},
+"v/highlight": {
+"note": "",
+"st": "ok"
+},
+"v/highway": {
+"note": "",
+"st": "ok"
+},
+"v/hike": {
+"note": "",
+"st": "ok"
+},
+"v/himself": {
+"note": "",
+"st": "ok"
+},
+"v/hitherto": {
+"note": "",
+"st": "ok"
+},
+"v/hold": {
+"note": "",
+"st": "ok"
+},
+"v/honor": {
+"note": "",
+"st": "ok"
+},
+"v/horror": {
+"note": "",
+"st": "ok"
+},
+"v/host": {
+"note": "",
+"st": "ok"
+},
+"v/hotel": {
+"note": "",
+"st": "ok"
+},
+"v/hotline": {
+"note": "",
+"st": "ok"
+},
+"v/however": {
+"note": "",
+"st": "ok"
+},
+"v/humor": {
+"note": "",
+"st": "ok"
+},
+"v/hungry": {
+"note": "",
+"st": "ok"
+},
+"v/hybrid": {
+"note": "",
+"st": "ok"
+},
+"v/hypothetical": {
+"note": "",
+"st": "ok"
+},
+"v/ideally": {
+"note": "",
+"st": "ok"
+},
+"v/identification": {
+"note": "",
+"st": "ok"
+},
+"v/ideological": {
+"note": "",
+"st": "ok"
+},
+"v/idle": {
+"note": "",
+"st": "ok"
+},
+"v/ill": {
+"note": "",
+"st": "ok"
+},
+"v/illogical": {
+"note": "",
+"st": "ok"
+},
+"v/illustration": {
+"note": "",
+"st": "ok"
+},
+"v/imagination": {
+"note": "",
+"st": "ok"
+},
+"v/immediate": {
+"note": "",
+"st": "ok"
+},
+"v/immigrant": {
+"note": "",
+"st": "ok"
+},
+"v/imminent": {
+"note": "",
+"st": "ok"
+},
+"v/impair": {
+"note": "",
+"st": "ok"
+},
+"v/implementation": {
+"note": "",
+"st": "ok"
+},
+"v/import": {
+"note": "",
+"st": "ok"
+},
+"v/impossible": {
+"note": "",
+"st": "ok"
+},
+"v/improvement": {
+"note": "",
+"st": "ok"
+},
+"v/incentive": {
+"note": "",
+"st": "ok"
+},
+"v/include": {
+"note": "",
+"st": "ok"
+},
+"v/incorrect": {
+"note": "",
+"st": "ok"
+},
+"v/incumbent": {
+"note": "",
+"st": "ok"
+},
+"v/indeed": {
+"note": "",
+"st": "ok"
+},
+"v/independently": {
+"note": "",
+"st": "ok"
+},
+"v/indication": {
+"note": "",
+"st": "ok"
+},
+"v/indicator": {
+"note": "",
+"st": "ok"
+},
+"v/inequality": {
+"note": "",
+"st": "ok"
+},
+"v/inevitable": {
+"note": "",
+"st": "ok"
+},
+"v/infect": {
+"note": "",
+"st": "ok"
+},
+"v/infection": {
+"note": "",
+"st": "ok"
+},
+"v/influence": {
+"note": "",
+"st": "ok"
+},
+"v/info": {
+"note": "",
+"st": "ok"
+},
+"v/infrastructure": {
+"note": "",
+"st": "ok"
+},
+"v/inherent": {
+"note": "",
+"st": "ok"
+},
+"v/initial": {
+"note": "",
+"st": "ok"
+},
+"v/injure": {
+"note": "",
+"st": "ok"
+},
+"v/inspection": {
+"note": "",
+"st": "ok"
+},
+"v/inspector": {
+"note": "",
+"st": "ok"
+},
+"v/instead": {
+"note": "",
+"st": "ok"
+},
+"v/institute": {
+"note": "",
+"st": "ok"
+},
+"v/insurgency": {
+"note": "",
+"st": "ok"
+},
+"v/insurgent": {
+"note": "",
+"st": "ok"
+},
+"v/integral": {
+"note": "",
+"st": "ok"
+},
+"v/intelligent": {
+"note": "",
+"st": "ok"
+},
+"v/interaction": {
+"note": "",
+"st": "ok"
+},
+"v/interactive": {
+"note": "",
+"st": "ok"
+},
+"v/intercept": {
+"note": "",
+"st": "ok"
+},
+"v/interface": {
+"note": "",
+"st": "ok"
+},
+"v/intermediary": {
+"note": "",
+"st": "ok"
+},
+"v/intermediate": {
+"note": "",
+"st": "ok"
+},
+"v/intrigue": {
+"note": "",
+"st": "ok"
+},
+"v/invasion": {
+"note": "",
+"st": "ok"
+},
+"v/investor": {
+"note": "",
+"st": "ok"
+},
+"v/invite": {
+"note": "",
+"st": "ok"
+},
+"v/irregular": {
+"note": "",
+"st": "ok"
+},
+"v/item": {
+"note": "",
+"st": "ok"
+},
+"v/journal": {
+"note": "",
+"st": "ok"
+},
+"v/junk": {
+"note": "",
+"st": "ok"
+},
+"v/justification": {
+"note": "",
+"st": "ok"
+},
+"v/kid": {
+"note": "",
+"st": "ok"
+},
+"v/killer": {
+"note": "m",
+"st": "fixed"
+},
+"v/kitchen": {
+"note": "",
+"st": "ok"
+},
+"v/knowledge": {
+"note": "",
+"st": "ok"
+},
+"v/lane": {
+"note": "",
+"st": "ok"
+},
+"v/large": {
+"note": "co",
+"st": "fixed"
+},
+"v/lately": {
+"note": "",
+"st": "ok"
+},
+"v/lay": {
+"note": "",
+"st": "ok"
+},
+"v/layoff": {
+"note": "",
+"st": "ok"
+},
+"v/lazy": {
+"note": "",
+"st": "ok"
+},
+"v/learn": {
+"note": "",
+"st": "ok"
+},
+"v/lease": {
+"note": "",
+"st": "ok"
+},
+"v/least": {
+"note": "",
+"st": "ok"
+},
+"v/legislature": {
+"note": "",
+"st": "ok"
+},
+"v/lend": {
+"note": "",
+"st": "ok"
+},
+"v/lender": {
+"note": "",
+"st": "ok"
+},
+"v/less": {
+"note": "",
+"st": "ok"
+},
+"v/let": {
+"note": "",
+"st": "ok"
+},
+"v/levy": {
+"note": "",
+"st": "ok"
+},
+"v/lifeguard": {
+"note": "",
+"st": "ok"
+},
+"v/lift": {
+"note": "",
+"st": "ok"
+},
+"v/light": {
+"note": "",
+"st": "ok"
+},
+"v/likely": {
+"note": "",
+"st": "ok"
+},
+"v/liquidity": {
+"note": "",
+"st": "ok"
+},
+"v/live": {
+"note": "",
+"st": "ok"
+},
+"v/loan": {
+"note": "",
+"st": "ok"
+},
+"v/local": {
+"note": "",
+"st": "ok"
+},
+"v/locate": {
+"note": "",
+"st": "ok"
+},
+"v/lock": {
+"note": "",
+"st": "ok"
+},
+"v/log": {
+"note": "",
+"st": "ok"
+},
+"v/loom": {
+"note": "",
+"st": "ok"
+},
+"v/loose": {
+"note": "",
+"st": "ok"
+},
+"v/loud": {
+"note": "",
+"st": "ok"
+},
+"v/loudly": {
+"note": "",
+"st": "ok"
+},
+"v/low": {
+"note": "",
+"st": "ok"
+},
+"v/lunchtime": {
+"note": "",
+"st": "ok"
+},
+"v/ma'am": {
+"note": "",
+"st": "ok"
+},
+"v/macroeconomics": {
+"note": "",
+"st": "ok"
+},
+"v/main": {
+"note": "",
+"st": "ok"
+},
+"v/malfunction": {
+"note": "",
+"st": "ok"
+},
+"v/mall": {
+"note": "",
+"st": "ok"
+},
+"v/man": {
+"note": "",
+"st": "ok"
+},
+"v/management": {
+"note": "",
+"st": "ok"
+},
+"v/maneuver": {
+"note": "",
+"st": "ok"
+},
+"v/manipulate": {
+"note": "",
+"st": "ok"
+},
+"v/manual": {
+"note": "",
+"st": "ok"
+},
+"v/manufacturer": {
+"note": "",
+"st": "ok"
+},
+"v/mark": {
+"note": "",
+"st": "ok"
+},
+"v/mask": {
+"note": "",
+"st": "ok"
+},
+"v/mass": {
+"note": "",
+"st": "ok"
+},
+"v/massage": {
+"note": "",
+"st": "ok"
+},
+"v/mate": {
+"note": "",
+"st": "ok"
+},
+"v/mature": {
+"note": "",
+"st": "ok"
+},
+"v/maximization": {
+"note": "",
+"st": "ok"
+},
+"v/maximize": {
+"note": "",
+"st": "ok"
+},
+"v/may": {
+"note": "",
+"st": "ok"
+},
+"v/mean": {
+"note": "",
+"st": "ok"
+},
+"v/meaningful": {
+"note": "",
+"st": "ok"
+},
+"v/measure": {
+"note": "",
+"st": "ok"
+},
+"v/measurement": {
+"note": "",
+"st": "ok"
+},
+"v/mechanism": {
+"note": "",
+"st": "ok"
+},
+"v/media": {
+"note": "",
+"st": "ok"
+},
+"v/memorandum": {
+"note": "",
+"st": "ok"
+},
+"v/memorize": {
+"note": "",
+"st": "ok"
+},
+"v/merit": {
+"note": "",
+"st": "ok"
+},
+"v/messenger": {
+"note": "",
+"st": "ok"
+},
+"v/method": {
+"note": "",
+"st": "ok"
+},
+"v/methodology": {
+"note": "",
+"st": "ok"
+},
+"v/metric": {
+"note": "",
+"st": "ok"
+},
+"v/microwave": {
+"note": "",
+"st": "ok"
+},
+"v/might": {
+"note": "",
+"st": "ok"
+},
+"v/migrant": {
+"note": "",
+"st": "ok"
+},
+"v/mineral": {
+"note": "",
+"st": "ok"
+},
+"v/mini": {
+"note": "",
+"st": "ok"
+},
+"v/minimum": {
+"note": "",
+"st": "ok"
+},
+"v/minus": {
+"note": "",
+"st": "ok"
+},
+"v/mister": {
+"note": "",
+"st": "ok"
+},
+"v/mitigate": {
+"note": "",
+"st": "ok"
+},
+"v/mobile": {
+"note": "",
+"st": "ok"
+},
+"v/moderate": {
+"note": "",
+"st": "ok"
+},
+"v/modest": {
+"note": "",
+"st": "ok"
+},
+"v/momentum": {
+"note": "",
+"st": "ok"
+},
+"v/monetary": {
+"note": "",
+"st": "ok"
+},
+"v/money": {
+"note": "",
+"st": "ok"
+},
+"v/more": {
+"note": "",
+"st": "ok"
+},
+"v/mosque": {
+"note": "",
+"st": "ok"
+},
+"v/mostly": {
+"note": "",
+"st": "ok"
+},
+"v/motion": {
+"note": "",
+"st": "ok"
+},
+"v/motivate": {
+"note": "",
+"st": "ok"
+},
+"v/motivation": {
+"note": "",
+"st": "ok"
+},
+"v/motor": {
+"note": "",
+"st": "ok"
+},
+"v/motorcycle": {
+"note": "",
+"st": "ok"
+},
+"v/municipal": {
+"note": "",
+"st": "ok"
+},
+"v/must": {
+"note": "",
+"st": "ok"
+},
+"v/mutual": {
+"note": "",
+"st": "ok"
+},
+"v/mystery": {
+"note": "",
+"st": "ok"
+},
+"v/namely": {
+"note": "",
+"st": "ok"
+},
+"v/nasty": {
+"note": "co",
+"st": "fixed"
+},
+"v/nationalize": {
+"note": "",
+"st": "ok"
+},
+"v/native": {
+"note": "",
+"st": "ok"
+},
+"v/nearby": {
+"note": "",
+"st": "ok"
+},
+"v/neat": {
+"note": "",
+"st": "ok"
+},
+"v/needy": {
+"note": "",
+"st": "ok"
+},
+"v/negligence": {
+"note": "",
+"st": "ok"
+},
+"v/negotiate": {
+"note": "",
+"st": "ok"
+},
+"v/neither": {
+"note": "",
+"st": "ok"
+},
+"v/nervous": {
+"note": "",
+"st": "ok"
+},
+"v/nevertheless": {
+"note": "",
+"st": "ok"
+},
+"v/newcomer": {
+"note": "",
+"st": "ok"
+},
+"v/newsletter": {
+"note": "",
+"st": "ok"
+},
+"v/next": {
+"note": "",
+"st": "ok"
+},
+"v/node": {
+"note": "",
+"st": "ok"
+},
+"v/noisy": {
+"note": "",
+"st": "ok"
+},
+"v/nominal": {
+"note": "",
+"st": "ok"
+},
+"v/none": {
+"note": "",
+"st": "ok"
+},
+"v/not": {
+"note": "",
+"st": "ok"
+},
+"v/notable": {
+"note": "",
+"st": "ok"
+},
+"v/note": {
+"note": "",
+"st": "ok"
+},
+"v/nothing": {
+"note": "",
+"st": "ok"
+},
+"v/nowhere": {
+"note": "",
+"st": "ok"
+},
+"v/numerical": {
+"note": "",
+"st": "ok"
+},
+"v/o'clock": {
+"note": "",
+"st": "ok"
+},
+"v/obscure": {
+"note": "",
+"st": "ok"
+},
+"v/observer": {
+"note": "",
+"st": "ok"
+},
+"v/obstacle": {
+"note": "",
+"st": "ok"
+},
+"v/obvious": {
+"note": "",
+"st": "ok"
+},
+"v/occasional": {
+"note": "",
+"st": "ok"
+},
+"v/occurrence": {
+"note": "",
+"st": "ok"
+},
+"v/odd": {
+"note": "",
+"st": "ok"
+},
+"v/of": {
+"note": "",
+"st": "ok"
+},
+"v/often": {
+"note": "",
+"st": "ok"
+},
+"v/on": {
+"note": "",
+"st": "ok"
+},
+"v/ongoing": {
+"note": "",
+"st": "ok"
+},
+"v/opportunity": {
+"note": "",
+"st": "ok"
+},
+"v/optimism": {
+"note": "",
+"st": "ok"
+},
+"v/orchestra": {
+"note": "",
+"st": "ok"
+},
+"v/organizer": {
+"note": "",
+"st": "ok"
+},
+"v/originate": {
+"note": "",
+"st": "ok"
+},
+"v/otherwise": {
+"note": "",
+"st": "ok"
+},
+"v/ourselves": {
+"note": "",
+"st": "ok"
+},
+"v/oust": {
+"note": "",
+"st": "ok"
+},
+"v/out": {
+"note": "",
+"st": "ok"
+},
+"v/outdoor": {
+"note": "",
+"st": "ok"
+},
+"v/outlay": {
+"note": "",
+"st": "ok"
+},
+"v/over": {
+"note": "",
+"st": "ok"
+},
+"v/overall": {
+"note": "",
+"st": "ok"
+},
+"v/overnight": {
+"note": "",
+"st": "ok"
+},
+"v/overtime": {
+"note": "",
+"st": "ok"
+},
+"v/owe": {
+"note": "",
+"st": "ok"
+},
+"v/ownership": {
+"note": "",
+"st": "ok"
+},
+"v/pad": {
+"note": "",
+"st": "ok"
+},
+"v/painful": {
+"note": "",
+"st": "ok"
+},
+"v/pair": {
+"note": "",
+"st": "ok"
+},
+"v/pamphlet": {
+"note": "",
+"st": "ok"
+},
+"v/pan": {
+"note": "",
+"st": "ok"
+},
+"v/panel": {
+"note": "",
+"st": "ok"
+},
+"v/paperwork": {
+"note": "",
+"st": "ok"
+},
+"v/parameter": {
+"note": "",
+"st": "ok"
+},
+"v/paramilitary": {
+"note": "",
+"st": "ok"
+},
+"v/partial": {
+"note": "co",
+"st": "fixed"
+},
+"v/particular": {
+"note": "",
+"st": "ok"
+},
+"v/partner": {
+"note": "",
+"st": "ok"
+},
+"v/partnership": {
+"note": "",
+"st": "ok"
+},
+"v/passenger": {
+"note": "",
+"st": "ok"
+},
+"v/passive": {
+"note": "",
+"st": "ok"
+},
+"v/patch": {
+"note": "",
+"st": "ok"
+},
+"v/path": {
+"note": "",
+"st": "ok"
+},
+"v/payout": {
+"note": "",
+"st": "ok"
+},
+"v/payroll": {
+"note": "",
+"st": "ok"
+},
+"v/peaceful": {
+"note": "",
+"st": "ok"
+},
+"v/peacekeeping": {
+"note": "",
+"st": "ok"
+},
+"v/peak": {
+"note": "",
+"st": "ok"
+},
+"v/pensioner": {
+"note": "",
+"st": "ok"
+},
+"v/perceive": {
+"note": "",
+"st": "ok"
+},
+"v/periodic": {
+"note": "",
+"st": "ok"
+},
+"v/periodical": {
+"note": "",
+"st": "ok"
+},
+"v/periodically": {
+"note": "",
+"st": "ok"
+},
+"v/persist": {
+"note": "",
+"st": "ok"
+},
+"v/peso": {
+"note": "",
+"st": "ok"
+},
+"v/pharmacy": {
+"note": "",
+"st": "ok"
+},
+"v/physician": {
+"note": "",
+"st": "ok"
+},
+"v/pile": {
+"note": "",
+"st": "ok"
+},
+"v/pill": {
+"note": "",
+"st": "ok"
+},
+"v/pioneer": {
+"note": "",
+"st": "ok"
+},
+"v/pipeline": {
+"note": "",
+"st": "ok"
+},
+"v/pitch": {
+"note": "",
+"st": "ok"
+},
+"v/plague": {
+"note": "",
+"st": "ok"
+},
+"v/plain": {
+"note": "",
+"st": "ok"
+},
+"v/planner": {
+"note": "",
+"st": "ok"
+},
+"v/plastic": {
+"note": "",
+"st": "ok"
+},
+"v/pleasant": {
+"note": "",
+"st": "ok"
+},
+"v/plot": {
+"note": "",
+"st": "ok"
+},
+"v/plus": {
+"note": "",
+"st": "ok"
+},
+"v/poet": {
+"note": "",
+"st": "ok"
+},
+"v/polite": {
+"note": "",
+"st": "ok"
+},
+"v/politically": {
+"note": "",
+"st": "ok"
+},
+"v/pollute": {
+"note": "",
+"st": "ok"
+},
+"v/pool": {
+"note": "",
+"st": "ok"
+},
+"v/poorly": {
+"note": "",
+"st": "ok"
+},
+"v/populist": {
+"note": "",
+"st": "ok"
+},
+"v/port": {
+"note": "",
+"st": "ok"
+},
+"v/portfolio": {
+"note": "",
+"st": "ok"
+},
+"v/pose": {
+"note": "",
+"st": "ok"
+},
+"v/possess": {
+"note": "",
+"st": "ok"
+},
+"v/possession": {
+"note": "",
+"st": "ok"
+},
+"v/postal": {
+"note": "",
+"st": "ok"
+},
+"v/practitioner": {
+"note": "",
+"st": "ok"
+},
+"v/preference": {
+"note": "",
+"st": "ok"
+},
+"v/presence": {
+"note": "",
+"st": "ok"
+},
+"v/preserve": {
+"note": "",
+"st": "ok"
+},
+"v/presume": {
+"note": "",
+"st": "ok"
+},
+"v/pretend": {
+"note": "",
+"st": "ok"
+},
+"v/previously": {
+"note": "",
+"st": "ok"
+},
+"v/pride": {
+"note": "",
+"st": "ok"
+},
+"v/primary": {
+"note": "",
+"st": "ok"
+},
+"v/prime": {
+"note": "",
+"st": "ok"
+},
+"v/probably": {
+"note": "",
+"st": "ok"
+},
+"v/probe": {
+"note": "",
+"st": "ok"
+},
+"v/processor": {
+"note": "",
+"st": "ok"
+},
+"v/profession": {
+"note": "",
+"st": "ok"
+},
+"v/professor": {
+"note": "",
+"st": "ok"
+},
+"v/profile": {
+"note": "",
+"st": "ok"
+},
+"v/profitable": {
+"note": "",
+"st": "ok"
+},
+"v/programmer": {
+"note": "",
+"st": "ok"
+},
+"v/prohibit": {
+"note": "",
+"st": "ok"
+},
+"v/projector": {
+"note": "",
+"st": "ok"
+},
+"v/proliferation": {
+"note": "",
+"st": "ok"
+},
+"v/promote": {
+"note": "",
+"st": "ok"
+},
+"v/prompt": {
+"note": "",
+"st": "ok"
+},
+"v/proportion": {
+"note": "",
+"st": "ok"
+},
+"v/prosecute": {
+"note": "",
+"st": "ok"
+},
+"v/protein": {
+"note": "",
+"st": "ok"
+},
+"v/protocol": {
+"note": "",
+"st": "ok"
+},
+"v/proud": {
+"note": "",
+"st": "ok"
+},
+"v/provide": {
+"note": "",
+"st": "ok"
+},
+"v/provincial": {
+"note": "",
+"st": "ok"
+},
+"v/publish": {
+"note": "",
+"st": "ok"
+},
+"v/pull": {
+"note": "",
+"st": "ok"
+},
+"v/punctual": {
+"note": "",
+"st": "ok"
+},
+"v/pursuant": {
+"note": "",
+"st": "ok"
+},
+"v/pursue": {
+"note": "",
+"st": "ok"
+},
+"v/quality": {
+"note": "",
+"st": "ok"
+},
+"v/quarterly": {
+"note": "",
+"st": "ok"
+},
+"v/query": {
+"note": "",
+"st": "ok"
+},
+"v/radical": {
+"note": "",
+"st": "ok"
+},
+"v/rail": {
+"note": "",
+"st": "ok"
+},
+"v/range": {
+"note": "",
+"st": "ok"
+},
+"v/rapid": {
+"note": "",
+"st": "ok"
+},
+"v/rat": {
+"note": "",
+"st": "ok"
+},
+"v/raw": {
+"note": "",
+"st": "ok"
+},
+"v/reader": {
+"note": "",
+"st": "ok"
+},
+"v/rebel": {
+"note": "",
+"st": "ok"
+},
+"v/rebound": {
+"note": "",
+"st": "ok"
+},
+"v/rebuild": {
+"note": "",
+"st": "ok"
+},
+"v/recall": {
+"note": "",
+"st": "ok"
+},
+"v/reception": {
+"note": "",
+"st": "ok"
+},
+"v/receptionist": {
+"note": "",
+"st": "ok"
+},
+"v/recipient": {
+"note": "",
+"st": "ok"
+},
+"v/redemption": {
+"note": "",
+"st": "ok"
+},
+"v/reduction": {
+"note": "",
+"st": "ok"
+},
+"v/redundancy": {
+"note": "",
+"st": "ok"
+},
+"v/referendum": {
+"note": "",
+"st": "ok"
+},
+"v/refinery": {
+"note": "",
+"st": "ok"
+},
+"v/reflection": {
+"note": "",
+"st": "ok"
+},
+"v/refresh": {
+"note": "",
+"st": "ok"
+},
+"v/refundable": {
+"note": "",
+"st": "ok"
+},
+"v/refuse": {
+"note": "",
+"st": "ok"
+},
+"v/regard": {
+"note": "",
+"st": "ok"
+},
+"v/regular": {
+"note": "",
+"st": "ok"
+},
+"v/regulate": {
+"note": "",
+"st": "ok"
+},
+"v/regulation": {
+"note": "",
+"st": "ok"
+},
+"v/relational": {
+"note": "",
+"st": "ok"
+},
+"v/relax": {
+"note": "",
+"st": "ok"
+},
+"v/reliable": {
+"note": "",
+"st": "ok"
+},
+"v/relief": {
+"note": "",
+"st": "ok"
+},
+"v/religious": {
+"note": "",
+"st": "ok"
+},
+"v/relocate": {
+"note": "",
+"st": "ok"
+},
+"v/relocation": {
+"note": "",
+"st": "ok"
+},
+"v/reluctant": {
+"note": "",
+"st": "ok"
+},
+"v/rely": {
+"note": "",
+"st": "ok"
+},
+"v/remain": {
+"note": "",
+"st": "ok"
+},
+"v/remark": {
+"note": "",
+"st": "ok"
+},
+"v/remedy": {
+"note": "",
+"st": "ok"
+},
+"v/remind": {
+"note": "",
+"st": "ok"
+},
+"v/render": {
+"note": "",
+"st": "ok"
+},
+"v/rent": {
+"note": "",
+"st": "ok"
+},
+"v/reopen": {
+"note": "",
+"st": "ok"
+},
+"v/repeatedly": {
+"note": "",
+"st": "ok"
+},
+"v/repertoire": {
+"note": "",
+"st": "ok"
+},
+"v/reply": {
+"note": "",
+"st": "ok"
+},
+"v/reporter": {
+"note": "",
+"st": "ok"
+},
+"v/requirement": {
+"note": "",
+"st": "ok"
+},
+"v/resale": {
+"note": "",
+"st": "ok"
+},
+"v/research": {
+"note": "",
+"st": "ok"
+},
+"v/resignation": {
+"note": "",
+"st": "ok"
+},
+"v/response": {
+"note": "",
+"st": "ok"
+},
+"v/responsible": {
+"note": "",
+"st": "ok"
+},
+"v/restrictive": {
+"note": "",
+"st": "ok"
+},
+"v/retire": {
+"note": "",
+"st": "ok"
+},
+"v/retirement": {
+"note": "",
+"st": "ok"
+},
+"v/retreat": {
+"note": "",
+"st": "ok"
+},
+"v/return": {
+"note": "",
+"st": "ok"
+},
+"v/reversal": {
+"note": "",
+"st": "ok"
+},
+"v/review": {
+"note": "",
+"st": "ok"
+},
+"v/revise": {
+"note": "",
+"st": "ok"
+},
+"v/revision": {
+"note": "",
+"st": "ok"
+},
+"v/revolution": {
+"note": "",
+"st": "ok"
+},
+"v/revolutionize": {
+"note": "",
+"st": "ok"
+},
+"v/rid": {
+"note": "",
+"st": "ok"
+},
+"v/ride": {
+"note": "",
+"st": "ok"
+},
+"v/rider": {
+"note": "",
+"st": "ok"
+},
+"v/riot": {
+"note": "",
+"st": "ok"
+},
+"v/rise": {
+"note": "",
+"st": "ok"
+},
+"v/robot": {
+"note": "",
+"st": "ok"
+},
+"v/romantic": {
+"note": "",
+"st": "ok"
+},
+"v/rough": {
+"note": "",
+"st": "ok"
+},
+"v/round": {
+"note": "",
+"st": "ok"
+},
+"v/rug": {
+"note": "",
+"st": "ok"
+},
+"v/rush": {
+"note": "",
+"st": "ok"
+},
+"v/sad": {
+"note": "",
+"st": "ok"
+},
+"v/salon": {
+"note": "",
+"st": "ok"
+},
+"v/satisfactory": {
+"note": "",
+"st": "ok"
+},
+"v/save": {
+"note": "",
+"st": "ok"
+},
+"v/scandal": {
+"note": "",
+"st": "ok"
+},
+"v/scarce": {
+"note": "",
+"st": "ok"
+},
+"v/scare": {
+"note": "",
+"st": "ok"
+},
+"v/scientist": {
+"note": "",
+"st": "ok"
+},
+"v/scrap": {
+"note": "",
+"st": "ok"
+},
+"v/seafood": {
+"note": "",
+"st": "ok"
+},
+"v/secret": {
+"note": "",
+"st": "ok"
+},
+"v/section": {
+"note": "",
+"st": "ok"
+},
+"v/sector": {
+"note": "",
+"st": "ok"
+},
+"v/secular": {
+"note": "",
+"st": "ok"
+},
+"v/sedan": {
+"note": "",
+"st": "ok"
+},
+"v/segment": {
+"note": "",
+"st": "ok"
+},
+"v/segmentation": {
+"note": "",
+"st": "ok"
+},
+"v/seldom": {
+"note": "",
+"st": "ok"
+},
+"v/select": {
+"note": "",
+"st": "ok"
+},
+"v/self": {
+"note": "",
+"st": "ok"
+},
+"v/seller": {
+"note": "",
+"st": "ok"
+},
+"v/senator": {
+"note": "",
+"st": "ok"
+},
+"v/senior": {
+"note": "",
+"st": "ok"
+},
+"v/set": {
+"note": "",
+"st": "ok"
+},
+"v/setup": {
+"note": "",
+"st": "ok"
+},
+"v/shadow": {
+"note": "",
+"st": "ok"
+},
+"v/shortly": {
+"note": "",
+"st": "ok"
+},
+"v/shoulder": {
+"note": "",
+"st": "ok"
+},
+"v/showroom": {
+"note": "",
+"st": "ok"
+},
+"v/shut": {
+"note": "",
+"st": "ok"
+},
+"v/sick": {
+"note": "",
+"st": "ok"
+},
+"v/sight": {
+"note": "",
+"st": "ok"
+},
+"v/sightsee": {
+"note": "",
+"st": "ok"
+},
+"v/similarity": {
+"note": "",
+"st": "ok"
+},
+"v/since": {
+"note": "",
+"st": "ok"
+},
+"v/sketch": {
+"note": "",
+"st": "ok"
+},
+"v/sky": {
+"note": "",
+"st": "ok"
+},
+"v/sleepy": {
+"note": "",
+"st": "ok"
+},
+"v/slice": {
+"note": "",
+"st": "ok"
+},
+"v/slip": {
+"note": "",
+"st": "ok"
+},
+"v/slow": {
+"note": "",
+"st": "ok"
+},
+"v/slowly": {
+"note": "",
+"st": "ok"
+},
+"v/smooth": {
+"note": "",
+"st": "ok"
+},
+"v/snap": {
+"note": "",
+"st": "ok"
+},
+"v/sock": {
+"note": "",
+"st": "ok"
+},
+"v/soft": {
+"note": "",
+"st": "ok"
+},
+"v/solar": {
+"note": "",
+"st": "ok"
+},
+"v/sole": {
+"note": "",
+"st": "ok"
+},
+"v/solid": {
+"note": "",
+"st": "ok"
+},
+"v/some": {
+"note": "",
+"st": "ok"
+},
+"v/someday": {
+"note": "",
+"st": "ok"
+},
+"v/somehow": {
+"note": "",
+"st": "ok"
+},
+"v/something": {
+"note": "",
+"st": "ok"
+},
+"v/spacious": {
+"note": "",
+"st": "ok"
+},
+"v/specially": {
+"note": "",
+"st": "ok"
+},
+"v/specialty": {
+"note": "",
+"st": "ok"
+},
+"v/spectator": {
+"note": "",
+"st": "ok"
+},
+"v/spectrum": {
+"note": "",
+"st": "ok"
+},
+"v/speculate": {
+"note": "",
+"st": "ok"
+},
+"v/spill": {
+"note": "",
+"st": "ok"
+},
+"v/split": {
+"note": "",
+"st": "ok"
+},
+"v/spokesperson": {
+"note": "",
+"st": "ok"
+},
+"v/sponsor": {
+"note": "",
+"st": "ok"
+},
+"v/spread": {
+"note": "",
+"st": "ok"
+},
+"v/spur": {
+"note": "",
+"st": "ok"
+},
+"v/stable": {
+"note": "",
+"st": "ok"
+},
+"v/stake": {
+"note": "",
+"st": "ok"
+},
+"v/stall": {
+"note": "",
+"st": "ok"
+},
+"v/stapler": {
+"note": "",
+"st": "ok"
+},
+"v/static": {
+"note": "",
+"st": "ok"
+},
+"v/steep": {
+"note": "",
+"st": "ok"
+},
+"v/steer": {
+"note": "",
+"st": "ok"
+},
+"v/stem": {
+"note": "",
+"st": "ok"
+},
+"v/stir": {
+"note": "",
+"st": "ok"
+},
+"v/stockbroker": {
+"note": "",
+"st": "ok"
+},
+"v/store": {
+"note": "",
+"st": "ok"
+},
+"v/strain": {
+"note": "",
+"st": "ok"
+},
+"v/strange": {
+"note": "",
+"st": "ok"
+},
+"v/strategic": {
+"note": "",
+"st": "ok"
+},
+"v/strength": {
+"note": "",
+"st": "ok"
+},
+"v/stress": {
+"note": "",
+"st": "ok"
+},
+"v/strip": {
+"note": "",
+"st": "ok"
+},
+"v/stroke": {
+"note": "",
+"st": "ok"
+},
+"v/student": {
+"note": "",
+"st": "ok"
+},
+"v/studio": {
+"note": "",
+"st": "ok"
+},
+"v/stuff": {
+"note": "",
+"st": "ok"
+},
+"v/submission": {
+"note": "",
+"st": "ok"
+},
+"v/subprime": {
+"note": "",
+"st": "ok"
+},
+"v/subscribe": {
+"note": "",
+"st": "ok"
+},
+"v/substance": {
+"note": "",
+"st": "ok"
+},
+"v/substitute": {
+"note": "",
+"st": "ok"
+},
+"v/subtract": {
+"note": "",
+"st": "ok"
+},
+"v/subway": {
+"note": "",
+"st": "ok"
+},
+"v/such": {
+"note": "",
+"st": "ok"
+},
+"v/sudden": {
+"note": "",
+"st": "ok"
+},
+"v/suicide": {
+"note": "",
+"st": "ok"
+},
+"v/suitcase": {
+"note": "",
+"st": "ok"
+},
+"v/sunshine": {
+"note": "",
+"st": "ok"
+},
+"v/super": {
+"note": "",
+"st": "ok"
+},
+"v/supplement": {
+"note": "",
+"st": "ok"
+},
+"v/supplier": {
+"note": "",
+"st": "ok"
+},
+"v/suppose": {
+"note": "",
+"st": "ok"
+},
+"v/surely": {
+"note": "",
+"st": "ok"
+},
+"v/switch": {
+"note": "",
+"st": "ok"
+},
+"v/syndicate": {
+"note": "",
+"st": "ok"
+},
+"v/tag": {
+"note": "",
+"st": "ok"
+},
+"v/teacher": {
+"note": "",
+"st": "ok"
+},
+"v/technically": {
+"note": "",
+"st": "ok"
+},
+"v/teen": {
+"note": "",
+"st": "ok"
+},
+"v/telecommunication": {
+"note": "",
+"st": "ok"
+},
+"v/teller": {
+"note": "",
+"st": "ok"
+},
+"v/temperature": {
+"note": "",
+"st": "ok"
+},
+"v/template": {
+"note": "",
+"st": "ok"
+},
+"v/tempt": {
+"note": "",
+"st": "ok"
+},
+"v/tenant": {
+"note": "",
+"st": "ok"
+},
+"v/tenure": {
+"note": "",
+"st": "ok"
+},
+"v/termination": {
+"note": "",
+"st": "ok"
+},
+"v/territory": {
+"note": "",
+"st": "ok"
+},
+"v/textbook": {
+"note": "",
+"st": "ok"
+},
+"v/than": {
+"note": "",
+"st": "ok"
+},
+"v/the": {
+"note": "",
+"st": "ok"
+},
+"v/then": {
+"note": "",
+"st": "ok"
+},
+"v/thereby": {
+"note": "",
+"st": "ok"
+},
+"v/therefore": {
+"note": "",
+"st": "ok"
+},
+"v/thirst": {
+"note": "",
+"st": "ok"
+},
+"v/thirsty": {
+"note": "",
+"st": "ok"
+},
+"v/thus": {
+"note": "",
+"st": "ok"
+},
+"v/tick": {
+"note": "",
+"st": "ok"
+},
+"v/tide": {
+"note": "",
+"st": "ok"
+},
+"v/tidy": {
+"note": "",
+"st": "ok"
+},
+"v/till": {
+"note": "",
+"st": "ok"
+},
+"v/tiny": {
+"note": "",
+"st": "ok"
+},
+"v/tire": {
+"note": "",
+"st": "ok"
+},
+"v/to": {
+"note": "",
+"st": "ok"
+},
+"v/tolerate": {
+"note": "",
+"st": "ok"
+},
+"v/tone": {
+"note": "",
+"st": "ok"
+},
+"v/toner": {
+"note": "",
+"st": "ok"
+},
+"v/too": {
+"note": "",
+"st": "ok"
+},
+"v/tort": {
+"note": "",
+"st": "ok"
+},
+"v/tour": {
+"note": "",
+"st": "ok"
+},
+"v/tow": {
+"note": "",
+"st": "ok"
+},
+"v/toward": {
+"note": "m",
+"st": "fixed"
+},
+"v/trainee": {
+"note": "",
+"st": "ok"
+},
+"v/transform": {
+"note": "",
+"st": "ok"
+},
+"v/transformation": {
+"note": "",
+"st": "ok"
+},
+"v/transit": {
+"note": "",
+"st": "ok"
+},
+"v/transition": {
+"note": "",
+"st": "ok"
+},
+"v/translate": {
+"note": "",
+"st": "ok"
+},
+"v/translator": {
+"note": "m",
+"st": "fixed"
+},
+"v/traveler": {
+"note": "",
+"st": "ok"
+},
+"v/tribunal": {
+"note": "",
+"st": "ok"
+},
+"v/triple": {
+"note": "",
+"st": "ok"
+},
+"v/triumph": {
+"note": "",
+"st": "ok"
+},
+"v/troop": {
+"note": "",
+"st": "ok"
+},
+"v/true": {
+"note": "",
+"st": "ok"
+},
+"v/try": {
+"note": "",
+"st": "ok"
+},
+"v/tuition": {
+"note": "",
+"st": "ok"
+},
+"v/tune": {
+"note": "",
+"st": "ok"
+},
+"v/turnover": {
+"note": "",
+"st": "ok"
+},
+"v/twice": {
+"note": "",
+"st": "ok"
+},
+"v/twist": {
+"note": "",
+"st": "ok"
+},
+"v/ugly": {
+"note": "",
+"st": "ok"
+},
+"v/umbrella": {
+"note": "",
+"st": "ok"
+},
+"v/unattended": {
+"note": "",
+"st": "ok"
+},
+"v/uncertainty": {
+"note": "",
+"st": "ok"
+},
+"v/under": {
+"note": "",
+"st": "ok"
+},
+"v/understand": {
+"note": "",
+"st": "ok"
+},
+"v/unemployed": {
+"note": "",
+"st": "ok"
+},
+"v/unify": {
+"note": "",
+"st": "ok"
+},
+"v/union": {
+"note": "",
+"st": "ok"
+},
+"v/unique": {
+"note": "",
+"st": "ok"
+},
+"v/unite": {
+"note": "",
+"st": "ok"
+},
+"v/unknown": {
+"note": "",
+"st": "ok"
+},
+"v/unless": {
+"note": "",
+"st": "ok"
+},
+"v/unpleasant": {
+"note": "",
+"st": "ok"
+},
+"v/unprecedented": {
+"note": "",
+"st": "ok"
+},
+"v/unpredictable": {
+"note": "",
+"st": "ok"
+},
+"v/unreliable": {
+"note": "",
+"st": "ok"
+},
+"v/until": {
+"note": "",
+"st": "ok"
+},
+"v/unwilling": {
+"note": "",
+"st": "ok"
+},
+"v/upset": {
+"note": "",
+"st": "ok"
+},
+"v/use": {
+"note": "",
+"st": "ok"
+},
+"v/vague": {
+"note": "",
+"st": "ok"
+},
+"v/valid": {
+"note": "",
+"st": "ok"
+},
+"v/valuation": {
+"note": "",
+"st": "ok"
+},
+"v/variation": {
+"note": "",
+"st": "ok"
+},
+"v/vendor": {
+"note": "",
+"st": "ok"
+},
+"v/venture": {
+"note": "",
+"st": "ok"
+},
+"v/verdict": {
+"note": "",
+"st": "ok"
+},
+"v/versus": {
+"note": "",
+"st": "ok"
+},
+"v/vice": {
+"note": "",
+"st": "ok"
+},
+"v/video": {
+"note": "",
+"st": "ok"
+},
+"v/violate": {
+"note": "",
+"st": "ok"
+},
+"v/volatile": {
+"note": "",
+"st": "ok"
+},
+"v/volunteer": {
+"note": "",
+"st": "ok"
+},
+"v/vote": {
+"note": "",
+"st": "ok"
+},
+"v/waive": {
+"note": "",
+"st": "ok"
+},
+"v/wake": {
+"note": "",
+"st": "ok"
+},
+"v/walkway": {
+"note": "",
+"st": "ok"
+},
+"v/ward": {
+"note": "",
+"st": "ok"
+},
+"v/waste": {
+"note": "",
+"st": "ok"
+},
+"v/wealthy": {
+"note": "",
+"st": "ok"
+},
+"v/wear": {
+"note": "",
+"st": "ok"
+},
+"v/weather": {
+"note": "",
+"st": "ok"
+},
+"v/weekday": {
+"note": "",
+"st": "ok"
+},
+"v/wellness": {
+"note": "",
+"st": "ok"
+},
+"v/whereas": {
+"note": "",
+"st": "ok"
+},
+"v/whereby": {
+"note": "",
+"st": "ok"
+},
+"v/whether": {
+"note": "",
+"st": "ok"
+},
+"v/white": {
+"note": "",
+"st": "ok"
+},
+"v/willingness": {
+"note": "co",
+"st": "fixed"
+},
+"v/windy": {
+"note": "",
+"st": "ok"
+},
+"v/wipe": {
+"note": "",
+"st": "ok"
+},
+"v/with": {
+"note": "",
+"st": "ok"
+},
+"v/withdraw": {
+"note": "",
+"st": "ok"
+},
+"v/withhold": {
+"note": "",
+"st": "ok"
+},
+"v/without": {
+"note": "",
+"st": "ok"
+},
+"v/witness": {
+"note": "",
+"st": "ok"
+},
+"v/wonderful": {
+"note": "",
+"st": "ok"
+},
+"v/wooden": {
+"note": "",
+"st": "ok"
+},
+"v/workbook": {
+"note": "",
+"st": "ok"
+},
+"v/workplace": {
+"note": "",
+"st": "ok"
+},
+"v/worthy": {
+"note": "",
+"st": "ok"
+},
+"v/wrinkle": {
+"note": "",
+"st": "ok"
+},
+"v/wristwatch": {
+"note": "",
+"st": "ok"
+},
+"v/wrong": {
+"note": "",
+"st": "ok"
+},
+"v/yield": {
+"note": "",
+"st": "ok"
+},
+"v/young": {
+"note": "",
+"st": "ok"
+}
+}

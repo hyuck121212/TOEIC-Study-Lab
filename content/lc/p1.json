@@ -1,0 +1,604 @@
+[
+ {
+  "id": "p1-01",
+  "t": "photo",
+  "q": "",
+  "c": [
+   "A man is using a staircase.",
+   "A man is painting a wall.",
+   "A man is standing in an elevator.",
+   "A man is repairing a handrail."
+  ],
+  "cko": [
+   "남자가 계단을 이용하고 있다.",
+   "남자가 벽에 페인트칠을 하고 있다.",
+   "남자가 엘리베이터 안에 서 있다.",
+   "남자가 난간을 수리하고 있다."
+  ],
+  "why": "외벽 계단을 따라 걷는 모습을 use a staircase로 표현했습니다. 올라가는지 내려가는지 헷갈릴 때도 맞는 표현입니다.",
+  "x": [
+   "벽(wall)은 보이지만 칠하는 도구나 동작이 없습니다.",
+   "실내 엘리베이터가 아니라 바깥 계단입니다.",
+   "난간(handrail)은 보이지만 수리하는 동작이 없습니다."
+  ],
+  "img": "img/p1/p1-01.webp",
+  "alt": "긴 외벽 계단을 양복 차림의 사람이 난간을 따라 걷고 있다",
+  "credit": "사진 Joshua Ness theexplorerdad, CC0 1.0 (Wikimedia Commons)",
+  "w": [
+   "staircase=계단",
+   "handrail=난간"
+  ]
+ },
+ {
+  "id": "p1-02",
+  "t": "photo",
+  "q": "",
+  "c": [
+   "Some cups have been placed on a table.",
+   "Some cups are being washed in a sink.",
+   "A cloth is being folded.",
+   "Some coffee is being poured into a cup."
+  ],
+  "cko": [
+   "컵 몇 개가 탁자 위에 놓여 있다.",
+   "컵 몇 개가 싱크대에서 씻기고 있다.",
+   "천이 개어지고 있다.",
+   "컵에 커피가 따라지고 있다."
+  ],
+  "why": "사람이 없는 사진에서 놓인 상태는 have been placed로 나타냅니다.",
+  "x": [
+   "싱크대도, 씻는 사람도 없습니다.",
+   "천은 보이지만 개는 사람이 없으므로 진행 수동태 is being folded는 틀립니다.",
+   "따르는 동작이 없습니다."
+  ],
+  "img": "img/p1/p1-02.webp",
+  "alt": "나무 탁자 위에 흰색과 갈색 머그잔 여러 개와 유리병이 놓여 있다",
+  "credit": "사진 André Freitas andrekerygma, CC0 1.0 (Wikimedia Commons)",
+  "w": [
+   "place=놓다",
+   "pour=따르다"
+  ]
+ },
+ {
+  "id": "p1-03",
+  "t": "photo",
+  "q": "",
+  "c": [
+   "A person is holding a newspaper.",
+   "A person is folding a blanket.",
+   "A person is getting up from a bench.",
+   "A person is putting on a striped shirt."
+  ],
+  "cko": [
+   "한 사람이 신문을 들고 있다.",
+   "한 사람이 담요를 개고 있다.",
+   "한 사람이 벤치에서 일어나고 있다.",
+   "한 사람이 줄무늬 셔츠를 입는 중이다."
+  ],
+  "why": "양손으로 신문을 펼쳐 들고 있습니다.",
+  "x": [
+   "담요는 보이지 않습니다.",
+   "앉아 있는 상태이며 일어나는 동작이 아닙니다.",
+   "셔츠는 이미 입고 있습니다. putting on은 입는 동작, wearing은 입은 상태입니다."
+  ],
+  "img": "img/p1/p1-03.webp",
+  "alt": "벤치에 앉은 사람이 신문을 양손으로 펼쳐 들고 있어 얼굴이 가려져 있다",
+  "credit": "사진 Roman Kraft romankraft, CC0 1.0 (Wikimedia Commons)",
+  "w": [
+   "hold=들다",
+   "put on=(옷을) 입는 동작을 하다"
+  ]
+ },
+ {
+  "id": "p1-04",
+  "t": "photo",
+  "q": "",
+  "c": [
+   "Some bicycles are lined up in a row.",
+   "Some bicycles are being loaded onto a truck.",
+   "A cyclist is adjusting a seat.",
+   "A tire is being replaced."
+  ],
+  "cko": [
+   "자전거들이 한 줄로 늘어서 있다.",
+   "자전거들이 트럭에 실리고 있다.",
+   "자전거 타는 사람이 안장을 조절하고 있다.",
+   "타이어가 교체되고 있다."
+  ],
+  "why": "같은 자전거가 나란히 서 있는 모습은 be lined up in a row입니다.",
+  "x": [
+   "트럭이 없습니다.",
+   "안장은 보이지만 사람이 없습니다.",
+   "타이어를 교체하는 사람이 없습니다."
+  ],
+  "img": "img/p1/p1-04.webp",
+  "alt": "초록색 자전거 여러 대가 비스듬히 한 줄로 길게 서 있다",
+  "credit": "사진 Viktor Kern viktorkern, CC0 1.0 (Wikimedia Commons)",
+  "w": [
+   "be lined up=줄지어 있다",
+   "in a row=한 줄로"
+  ]
+ },
+ {
+  "id": "p1-05",
+  "t": "photo",
+  "q": "",
+  "c": [
+   "Some pedestrians are crossing a street.",
+   "Some workers are paving a road.",
+   "Some passengers are boarding a bus.",
+   "Some vehicles are being towed."
+  ],
+  "cko": [
+   "보행자들이 길을 건너고 있다.",
+   "작업자들이 도로를 포장하고 있다.",
+   "승객들이 버스에 타고 있다.",
+   "차량들이 견인되고 있다."
+  ],
+  "why": "횡단보도를 건너는 사람들을 pedestrians로 표현했습니다.",
+  "x": [
+   "도로는 보이지만 포장 공사는 없습니다.",
+   "버스에 타는 사람은 없습니다.",
+   "차는 있지만 견인되고 있지 않습니다."
+  ],
+  "img": "img/p1/p1-05.webp",
+  "alt": "넓은 교차로 건너편 횡단보도를 사람들이 건너고 있고 양쪽에 건물이 늘어서 있다",
+  "credit": "사진 Mike Petrucci mikepetrucci, CC0 1.0 (Wikimedia Commons)",
+  "w": [
+   "pedestrian=보행자",
+   "pave=(도로를) 포장하다",
+   "tow=견인하다"
+  ]
+ },
+ {
+  "id": "p1-06",
+  "t": "photo",
+  "q": "",
+  "c": [
+   "The shelves are filled with books.",
+   "Some books are scattered on the floor.",
+   "A librarian is stamping a book.",
+   "The shelves are being assembled."
+  ],
+  "cko": [
+   "선반이 책으로 가득 차 있다.",
+   "책 몇 권이 바닥에 흩어져 있다.",
+   "사서가 책에 도장을 찍고 있다.",
+   "선반이 조립되고 있다."
+  ],
+  "why": "선반마다 책이 가득한 상태를 be filled with로 나타냈습니다.",
+  "x": [
+   "책은 바닥이 아니라 선반에 꽂혀 있습니다.",
+   "사람이 보이지 않습니다.",
+   "이미 완성된 책장이며 조립하는 사람이 없습니다."
+  ],
+  "img": "img/p1/p1-06.webp",
+  "alt": "나무 책장 세 칸에 책이 빽빽하게 꽂혀 있다",
+  "credit": "사진 Aleksi Tappura a, CC0 1.0 (Wikimedia Commons)",
+  "w": [
+   "be filled with=~로 가득 차다",
+   "assemble=조립하다"
+  ]
+ },
+ {
+  "id": "p1-07",
+  "t": "photo",
+  "q": "",
+  "c": [
+   "He is taking a photograph of the scenery.",
+   "He is diving into the water.",
+   "He is taking off his backpack.",
+   "He is crossing a bridge."
+  ],
+  "cko": [
+   "그는 풍경 사진을 찍고 있다.",
+   "그는 물속으로 뛰어들고 있다.",
+   "그는 배낭을 벗고 있다.",
+   "그는 다리를 건너고 있다."
+  ],
+  "why": "카메라를 눈높이로 들고 물가를 향하고 있습니다.",
+  "x": [
+   "물 옆 바위에 앉아 있을 뿐입니다.",
+   "배낭은 멘 상태이며 벗는 동작이 아닙니다.",
+   "다리는 보이지 않습니다."
+  ],
+  "img": "img/p1/p1-07.webp",
+  "alt": "바위에 앉은 사람이 물가 풍경을 향해 카메라를 들고 있다",
+  "credit": "사진 Andrew Ly nineteen, CC0 1.0 (Wikimedia Commons)",
+  "w": [
+   "scenery=풍경",
+   "take off=벗다"
+  ]
+ },
+ {
+  "id": "p1-08",
+  "t": "photo",
+  "q": "",
+  "c": [
+   "Some chairs are unoccupied.",
+   "Some chairs are being stacked in a corner.",
+   "A server is wiping a table.",
+   "A tablecloth is covering a table."
+  ],
+  "cko": [
+   "의자 몇 개가 비어 있다.",
+   "의자들이 구석에 쌓이고 있다.",
+   "종업원이 탁자를 닦고 있다.",
+   "식탁보가 탁자를 덮고 있다."
+  ],
+  "why": "아무도 앉지 않은 의자는 unoccupied로 자주 표현합니다.",
+  "x": [
+   "의자를 쌓는 사람이 없습니다.",
+   "사람이 보이지 않습니다.",
+   "탁자 위에 식탁보가 없습니다."
+  ],
+  "img": "img/p1/p1-08.webp",
+  "alt": "붉은 벽 앞에 접이식 나무 의자와 탁자가 놓여 있고 아무도 앉아 있지 않다",
+  "credit": "사진 Daniel von Appen daniel_von_appen, CC0 1.0 (Wikimedia Commons)",
+  "w": [
+   "unoccupied=비어 있는",
+   "stack=쌓다"
+  ]
+ },
+ {
+  "id": "p1-09",
+  "t": "photo",
+  "q": "",
+  "c": [
+   "A customer is looking through some merchandise.",
+   "A customer is paying at a register.",
+   "A customer is trying on a jacket.",
+   "A customer is carrying a shopping basket."
+  ],
+  "cko": [
+   "손님이 상품을 살펴보고 있다.",
+   "손님이 계산대에서 돈을 내고 있다.",
+   "손님이 재킷을 입어 보고 있다.",
+   "손님이 장바구니를 들고 있다."
+  ],
+  "why": "음반을 넘겨 보는 동작을 넓은 말 merchandise(상품)로 바꿔 표현했습니다.",
+  "x": [
+   "계산하는 모습이 아닙니다.",
+   "재킷은 이미 입고 있으며 입어 보는 동작이 아닙니다.",
+   "장바구니는 없습니다."
+  ],
+  "img": "img/p1/p1-09.webp",
+  "alt": "음반 가게에서 한 사람이 칸막이 상자 속 음반을 넘기며 하나를 꺼내 보고 있다",
+  "credit": "사진 Mitchel  Lensink lensinkmitchel, CC0 1.0 (Wikimedia Commons)",
+  "w": [
+   "look through=훑어보다",
+   "merchandise=상품"
+  ]
+ },
+ {
+  "id": "p1-10",
+  "t": "photo",
+  "q": "",
+  "c": [
+   "Some flowers are in a box on a bicycle.",
+   "Some flowers are being planted along a path.",
+   "A bicycle is being ridden down a hill.",
+   "A basket has fallen onto the ground."
+  ],
+  "cko": [
+   "꽃이 자전거에 달린 상자 안에 있다.",
+   "길을 따라 꽃이 심어지고 있다.",
+   "누군가 자전거를 타고 언덕을 내려가고 있다.",
+   "바구니가 땅에 떨어져 있다."
+  ],
+  "why": "자전거 뒤 나무 상자에 꽃이 담겨 있습니다.",
+  "x": [
+   "꽃을 심는 사람이 없습니다.",
+   "자전거는 벽 옆에 세워져 있고 타는 사람이 없습니다.",
+   "상자는 자전거에 달려 있습니다."
+  ],
+  "img": "img/p1/p1-10.webp",
+  "alt": "황토색 벽에 흰 자전거가 기대어 있고 뒤에 꽃이 담긴 나무 상자가 달려 있다",
+  "credit": "사진 ORNELLA BINNI ornellabinni, CC0 1.0 (Wikimedia Commons)",
+  "w": [
+   "plant=심다",
+   "path=길"
+  ]
+ },
+ {
+  "id": "p1-11",
+  "t": "photo",
+  "q": "",
+  "c": [
+   "There is an open laptop on the desk.",
+   "The man is closing a notebook.",
+   "A plant is being watered.",
+   "The man is talking on the phone."
+  ],
+  "cko": [
+   "책상 위에 열린 노트북이 있다.",
+   "남자가 공책을 덮고 있다.",
+   "식물에 물을 주고 있다.",
+   "남자가 통화를 하고 있다."
+  ],
+  "why": "There is 구문으로 사진 앞쪽의 열린 노트북을 설명합니다.",
+  "x": [
+   "공책은 펼쳐져 있습니다.",
+   "화분은 보이지만 물을 주는 사람이 없습니다.",
+   "휴대전화는 책상에 놓여 있습니다."
+  ],
+  "img": "img/p1/p1-11.webp",
+  "alt": "흰 책상에서 펜을 든 사람이 공책에 손을 얹고 있고 앞에 노트북이 열려 있다",
+  "credit": "사진 JESHOOTS.COM jeshoots, CC0 1.0 (Wikimedia Commons)",
+  "w": [
+   "laptop=노트북 컴퓨터",
+   "water=물을 주다"
+  ]
+ },
+ {
+  "id": "p1-12",
+  "t": "photo",
+  "q": "",
+  "c": [
+   "A boat is leaning to one side in the water.",
+   "Some swimmers are relaxing on the sand.",
+   "A boat is being pulled onto a trailer.",
+   "A fishing net is being spread on the beach."
+  ],
+  "cko": [
+   "배 한 척이 물에서 한쪽으로 기울어 있다.",
+   "수영하는 사람들이 모래에서 쉬고 있다.",
+   "배가 트레일러 위로 끌어 올려지고 있다.",
+   "해변에 어망이 펼쳐지고 있다."
+  ],
+  "why": "기울어진 배를 lean to one side로 묘사했습니다.",
+  "x": [
+   "모래사장에 사람이 없습니다.",
+   "트레일러가 없습니다.",
+   "어망도, 펼치는 사람도 없습니다."
+  ],
+  "img": "img/p1/p1-12.webp",
+  "alt": "바닷가 앞 얕은 물에 돛단배 한 척이 옆으로 기울어 있고 멀리 배들이 떠 있다",
+  "credit": "사진 Rafael Kellermann Streit rafaelks, CC0 1.0 (Wikimedia Commons)",
+  "w": [
+   "lean=기울다",
+   "spread=펼치다"
+  ]
+ },
+ {
+  "id": "p1-13",
+  "t": "photo",
+  "q": "",
+  "c": [
+   "A man is operating a camera.",
+   "A man is climbing a ladder.",
+   "A man is tying his shoes.",
+   "A man is sweeping some steps."
+  ],
+  "cko": [
+   "남자가 카메라를 조작하고 있다.",
+   "남자가 사다리를 오르고 있다.",
+   "남자가 신발 끈을 묶고 있다.",
+   "남자가 계단을 쓸고 있다."
+  ],
+  "why": "촬영 장비를 다루는 동작은 operate a camera입니다.",
+  "x": [
+   "사다리는 없고 계단이 있습니다.",
+   "운동화는 보이지만 끈을 묶는 사람은 없습니다.",
+   "계단은 보이지만 쓰는 동작이 없습니다."
+  ],
+  "img": "img/p1/p1-13.webp",
+  "alt": "계단 앞에서 한 사람이 큰 촬영 장비를 들고 흰 운동화를 신은 사람을 촬영하고 있다",
+  "credit": "사진 Steven Van stevenvan_, CC0 1.0 (Wikimedia Commons)",
+  "w": [
+   "operate=조작하다",
+   "sweep=쓸다"
+  ]
+ },
+ {
+  "id": "p1-14",
+  "t": "photo",
+  "q": "",
+  "c": [
+   "A bench has been set up in front of a building.",
+   "Some people are waiting to enter a building.",
+   "A window display is being arranged.",
+   "A bench is being painted."
+  ],
+  "cko": [
+   "건물 앞에 벤치가 놓여 있다.",
+   "사람들이 건물에 들어가려고 기다리고 있다.",
+   "진열창이 꾸며지고 있다.",
+   "벤치가 칠해지고 있다."
+  ],
+  "why": "벤치가 건물 앞에 놓인 상태를 have been set up으로 표현했습니다.",
+  "x": [
+   "사람이 보이지 않습니다.",
+   "진열창은 보이지만 꾸미는 사람이 없습니다.",
+   "벤치에 색은 칠해져 있지만 지금 칠하는 사람은 없습니다."
+  ],
+  "img": "img/p1/p1-14.webp",
+  "alt": "석조 건물 벽 앞 보도에 파란색과 노란색 벤치가 놓여 있다",
+  "credit": "사진 Annie Spratt anniespratt, CC0 1.0 (Wikimedia Commons)",
+  "w": [
+   "set up=설치하다",
+   "arrange=배치하다"
+  ]
+ },
+ {
+  "id": "p1-15",
+  "t": "photo",
+  "q": "",
+  "c": [
+   "A hand is resting on a steering wheel.",
+   "A car door is being opened.",
+   "A driver is fastening a seat belt.",
+   "A windshield is being cleaned."
+  ],
+  "cko": [
+   "손이 운전대 위에 놓여 있다.",
+   "차 문이 열리고 있다.",
+   "운전자가 안전벨트를 매고 있다.",
+   "앞 유리가 닦이고 있다."
+  ],
+  "why": "손이 운전대를 짚고 있는 상태를 rest on으로 나타냈습니다.",
+  "x": [
+   "문은 보이지 않습니다.",
+   "안전벨트를 매는 동작이 없습니다.",
+   "앞 유리는 보이지만 닦는 사람이 없습니다."
+  ],
+  "img": "img/p1/p1-15.webp",
+  "alt": "차 안에서 손목시계와 반지를 낀 손이 운전대를 잡고 있다",
+  "credit": "사진 Daniela Cuevas danielacuevas, CC0 1.0 (Wikimedia Commons)",
+  "w": [
+   "steering wheel=운전대",
+   "fasten=매다, 고정하다",
+   "windshield=(차) 앞 유리"
+  ]
+ },
+ {
+  "id": "p1-16",
+  "t": "photo",
+  "q": "",
+  "c": [
+   "Two chairs have been placed on the grass.",
+   "Some trees are being trimmed.",
+   "A stone wall is being built.",
+   "The chairs are facing a swimming pool."
+  ],
+  "cko": [
+   "의자 두 개가 잔디 위에 놓여 있다.",
+   "나무들이 다듬어지고 있다.",
+   "돌담이 지어지고 있다.",
+   "의자들이 수영장을 향해 있다."
+  ],
+  "why": "잔디밭에 놓인 의자 두 개를 현재완료 수동태로 묘사했습니다.",
+  "x": [
+   "나무는 있지만 다듬는 사람이 없습니다.",
+   "돌벽은 이미 완성되어 있습니다.",
+   "수영장은 보이지 않습니다."
+  ],
+  "img": "img/p1/p1-16.webp",
+  "alt": "잔디밭에 흰 나무 의자 두 개가 놓여 있고 뒤에 돌벽 건물과 나무가 있다",
+  "credit": "사진 Kate Tandy katetandy, CC0 1.0 (Wikimedia Commons)",
+  "w": [
+   "grass=잔디",
+   "trim=다듬다"
+  ]
+ },
+ {
+  "id": "p1-17",
+  "t": "photo",
+  "q": "",
+  "c": [
+   "A woman is working on a drawing.",
+   "A woman is hanging a picture on a wall.",
+   "A woman is posing for a photograph.",
+   "A woman is setting up a tent."
+  ],
+  "cko": [
+   "여자가 그림을 그리고 있다.",
+   "여자가 벽에 그림을 걸고 있다.",
+   "여자가 사진을 찍으려고 자세를 취하고 있다.",
+   "여자가 텐트를 치고 있다."
+  ],
+  "why": "이젤 위 종이에 손을 대고 그리는 동작을 work on으로 표현했습니다.",
+  "x": [
+   "그림은 벽이 아니라 이젤에 있습니다.",
+   "카메라 앞에서 자세를 취하는 모습이 아닙니다.",
+   "텐트는 없습니다."
+  ],
+  "img": "img/p1/p1-17.webp",
+  "alt": "야외에서 한 사람이 이젤 앞에 앉아 모자 쓴 인물 그림을 그리고 있다",
+  "credit": "사진 Clem Onojeghuo clemono2, CC0 1.0 (Wikimedia Commons)",
+  "w": [
+   "work on=~을 작업하다",
+   "pose=자세를 취하다"
+  ]
+ },
+ {
+  "id": "p1-18",
+  "t": "photo",
+  "q": "",
+  "c": [
+   "Some leaves have fallen on the floor.",
+   "A window is being replaced.",
+   "A carpet is being rolled up.",
+   "Some plants are being arranged on a shelf."
+  ],
+  "cko": [
+   "잎이 바닥에 떨어져 있다.",
+   "창문이 교체되고 있다.",
+   "카펫이 말리고 있다.",
+   "선반에 식물이 배열되고 있다."
+  ],
+  "why": "화분 주위에 떨어진 잎의 상태를 have fallen으로 나타냈습니다.",
+  "x": [
+   "창문은 보이지만 교체 작업은 없습니다.",
+   "카펫을 마는 사람이 없습니다.",
+   "화분은 선반이 아니라 바닥에 있습니다."
+  ],
+  "img": "img/p1/p1-18.webp",
+  "alt": "햇빛이 드는 빈 방 창가에 화분 하나가 있고 바닥에 마른 잎이 떨어져 있다",
+  "credit": "사진 Sam X samx, CC0 1.0 (Wikimedia Commons)",
+  "w": [
+   "leaf=잎 (복수형 leaves)",
+   "roll up=말아 올리다"
+  ]
+ },
+ {
+  "id": "p1-19",
+  "t": "photo",
+  "q": "",
+  "c": [
+   "A light fixture is hanging from the ceiling.",
+   "A sofa is being moved through a doorway.",
+   "Some people are seated around a table.",
+   "A rug has been rolled against the wall."
+  ],
+  "cko": [
+   "조명 기구가 천장에 매달려 있다.",
+   "소파가 문을 통해 옮겨지고 있다.",
+   "사람들이 탁자에 둘러앉아 있다.",
+   "깔개가 말려서 벽에 기대어 있다."
+  ],
+  "why": "천장에서 내려온 조명은 light fixture로 자주 나옵니다.",
+  "x": [
+   "소파는 제자리에 있고 옮기는 사람이 없습니다.",
+   "의자는 있지만 앉은 사람이 없습니다.",
+   "깔개는 바닥에 펼쳐져 있습니다."
+  ],
+  "img": "img/p1/p1-19.webp",
+  "alt": "소파와 나무 의자, 흰 탁자가 있는 방에 조명이 천장에서 내려와 있다",
+  "credit": "사진 Breather breather, CC0 1.0 (Wikimedia Commons)",
+  "w": [
+   "light fixture=조명 기구",
+   "ceiling=천장"
+  ]
+ },
+ {
+  "id": "p1-20",
+  "t": "photo",
+  "q": "",
+  "c": [
+   "The staircase is crowded with people.",
+   "The staircase has been blocked off.",
+   "Some people are lined up at a ticket counter.",
+   "A railing is being installed."
+  ],
+  "cko": [
+   "계단이 사람들로 붐빈다.",
+   "계단이 통제되어 막혀 있다.",
+   "사람들이 매표소에 줄을 서 있다.",
+   "난간이 설치되고 있다."
+  ],
+  "why": "사람이 많은 장소는 be crowded with로 묘사합니다.",
+  "x": [
+   "많은 사람이 계단을 쓰고 있으므로 막힌 상태가 아닙니다.",
+   "매표소는 보이지 않습니다.",
+   "난간은 이미 설치되어 있습니다."
+  ],
+  "img": "img/p1/p1-20.webp",
+  "alt": "큰 건물 안 넓은 계단을 많은 사람이 오르내리고 있다",
+  "credit": "사진 José Martín Ramírez C martinirc, CC0 1.0 (Wikimedia Commons)",
+  "w": [
+   "be crowded with=~로 붐비다",
+   "railing=난간"
+  ]
+ }
+]
