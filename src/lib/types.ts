@@ -1,6 +1,6 @@
 export type Pair = [string, string];
 export interface Deep { pat?: Pair[]; mix?: string[][]; pp?: string[]; quiz?: Quiz; note?: string }
-export interface Quiz { q: string; c: string[]; a: number; why: string; x?: string[] }
+export interface Quiz { q: string; c: string[]; a: number; why: string; ko?: string; x?: string[] }
 export interface Word { w: string; m: Pair[]; t: string; lv: number; ipa: string; f: string[]; co: Pair[]; ex: string[][]; syn?: string[]; ant?: string[]; fam?: Pair[]; src: string; chk: number; rv?: string; lo?: 1; d?: Deep }
 export interface Q {
   id: string; t: string; lv?: number; g?: string; q: string; c: string[]; a: number; x: string[]; why: string; ko?: string; qko?: string; cko?: string[];

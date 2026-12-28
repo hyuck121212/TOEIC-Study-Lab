@@ -350,7 +350,7 @@ breed|n.품종; v.번식시키다, 낳다|general|a new breed of=새로운 유�
 extraordinary|adj.비범한, 대단한|advanced|extraordinary talent=비범한 재능|The volunteers showed extraordinary dedication throughout the festival.|자원봉사자들은 축제 내내 대단한 헌신을 보여 주었습니다.
 brilliant|adj.훌륭한, 뛰어난, 눈부신|general|brilliant idea=기발한 생각|Holding the sale before the holidays was a brilliant idea.|연휴 전에 할인 행사를 연 것은 훌륭한 생각이었습니다.
 adviser|n.고문, 자문가|finance|financial adviser=재무 상담사;legal adviser=법률 고문|You may wish to consult a financial adviser before investing.|투자하기 전에 재무 상담사와 상의하는 것이 좋습니다.
-stem|n.줄기; v.~에서 비롯되다|advanced|stem from=~에서 비롯되다|Most of the complaints stem from delays in delivery.|불만의 대부분은 배송 지연에서 비롯됩니다.
+stem|v.~에서 비롯되다; n.줄기|advanced|stem from=~에서 비롯되다|Most of the complaints stem from delays in delivery.|불만의 대부분은 배송 지연에서 비롯됩니다.
 reverse|v.뒤집다, 후진하다; adj.반대의|general|in reverse order=역순으로;reverse a decision=결정을 번복하다|The board may reverse its decision if new information appears.|새로운 정보가 나오면 이사회는 결정을 번복할 수도 있습니다.
 mode|n.방식, 모드|tech|silent mode=무음 모드;mode of transportation=교통수단|Switch your phone to silent mode during the performance.|공연 중에는 휴대전화를 무음 모드로 바꿔 주세요.
 mirror|n.거울; v.그대로 반영하다|general|rearview mirror=백미러|The survey results mirror the trends we observed last year.|설문 결과는 작년에 관찰한 추세를 그대로 보여 줍니다.
@@ -393,7 +393,7 @@ smooth|adj.매끄러운, 순조로운|general|run smoothly=순조롭게 진행�
 intervention|n.개입, 조치|advanced|government intervention=정부 개입|The system restarts automatically without any human intervention.|그 시스템은 사람의 개입 없이 자동으로 다시 시작됩니다.
 impress|v.깊은 인상을 주다|general|be impressed with=~에 감명받다|The interviewers were impressed with her knowledge of the industry.|면접관들은 업계에 대한 그녀의 지식에 깊은 인상을 받았습니다.
 exam|n.시험, 검진|education|take an exam=시험을 보다;eye exam=시력 검사|Candidates must pass a written exam to receive the certificate.|지원자는 자격증을 받으려면 필기시험에 합격해야 합니다.
-vice|n.악덕, 결점; (vice-) 부~|office|vice president=부사장|The vice president will present the awards at the banquet.|부사장이 연회에서 상을 수여할 것입니다.
+vice|n.(vice-) 부~; 악덕, 결점|office|vice president=부사장|The vice president will present the awards at the banquet.|부사장이 연회에서 상을 수여할 것입니다.
 radical|adj.급진적인, 근본적인|advanced|radical change=근본적인 변화|The new chief executive proposed radical changes to the company structure.|신임 최고 경영자는 회사 조직의 근본적인 개편을 제안했습니다.
 similarly|adv.비슷하게, 마찬가지로|general||Sales rose in Europe; similarly, orders from Asia increased sharply.|유럽 매출이 늘었고, 마찬가지로 아시아 주문도 급증했습니다.
 behave|v.행동하다, 작동하다|general|behave professionally=전문가답게 행동하다|All staff are expected to behave professionally toward visitors.|모든 직원은 방문객을 대할 때 전문가답게 행동해야 합니다.
@@ -519,7 +519,7 @@ clinical|adj.임상의|general|clinical trial=임상 시험|The new medicine is 
 eastern|adj.동쪽의, 동부의|general|eastern region=동부 지역|Road work will close the eastern entrance for two weeks.|도로 공사로 동쪽 출입구가 2주간 폐쇄됩니다.
 forecast|n.예측, 예보; v.예측하다|finance|sales forecast=매출 전망;weather forecast=일기 예보|The weather forecast calls for heavy rain on Saturday.|일기 예보에 따르면 토요일에 폭우가 내립니다.
 segment|n.부분, 부문, (방송) 코너|marketing|market segment=세분 시장|Young professionals are our fastest-growing market segment.|젊은 직장인은 우리의 가장 빠르게 성장하는 고객층입니다.
-custom|n.관습; adj.맞춤의; (customs) 세관|sales|custom-made=맞춤 제작의;go through customs=세관을 통과하다|We can produce custom furniture to fit any office space.|어떤 사무 공간에도 맞는 맞춤 가구를 제작해 드립니다.
+custom|adj.맞춤의; n.관습; (customs) 세관|sales|custom-made=맞춤 제작의;go through customs=세관을 통과하다|We can produce custom furniture to fit any office space.|어떤 사무 공간에도 맞는 맞춤 가구를 제작해 드립니다.
 adapt|v.적응하다, 개조하다|general|adapt to=~에 적응하다;adapt A for B=A를 B에 맞게 고치다|Small businesses must adapt quickly to changes in the market.|소기업은 시장 변화에 빠르게 적응해야 합니다.
 sand|n.모래; v.사포로 닦다|general|sandpaper=사포|The children played in the sand while their parents had lunch.|부모가 점심을 먹는 동안 아이들은 모래에서 놀았습니다.
 cap|n.모자, 뚜껑, 상한; v.상한을 두다|general|price cap=가격 상한;be capped at=~이 상한이다|Attendance at the workshop is capped at thirty participants.|워크숍 참석 인원은 30명으로 제한됩니다.

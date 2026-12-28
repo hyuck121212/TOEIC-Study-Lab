@@ -346,7 +346,7 @@ can|aux.~할 수 있다; n.깡통|function|can afford to=~할 여유가 있다|M
 which|pron.어느 것, (관계대명사) ~하는|function|of which=그중에서|The new model, which was released in May, has sold well.|5월에 출시된 새 모델은 잘 팔렸습니다.
 there|adv.거기에; (there is) ~이 있다|function|there is/are=~이 있다|There are several parking spaces behind the building.|건물 뒤에 주차 공간이 몇 개 있습니다.
 know|v.알다|general|let A know=A에게 알려 주다|Please let me know if you cannot attend.|참석할 수 없으면 알려 주세요.
-more|det.더 많은; adv.더|function|more than=~ 이상;no more than=겨우, ~까지만|We need more volunteers for the weekend event.|주말 행사에 자원봉사자가 더 필요합니다.
+more|det.더 많은; adv.더|function|more than=~보다 많이, ~ 넘게;no more than=겨우, ~까지만|We need more volunteers for the weekend event.|주말 행사에 자원봉사자가 더 필요합니다.
 get|v.얻다, 받다, ~하게 되다|general|get in touch with=~와 연락하다;get to=~에 도착하다|Did you get the email about the schedule change?|일정 변경에 관한 이메일을 받으셨어요?
 who|pron.누구, (관계대명사) ~하는 사람|function|those who=~하는 사람들|The employee who reported the problem received a gift card.|문제를 신고한 직원은 기프트 카드를 받았습니다.
 like|v.좋아하다; prep.~ 같은, ~처럼|function|would like to=~하고 싶다;feel like -ing=~하고 싶은 기분이다|Services like free delivery attract many new customers.|무료 배송 같은 서비스는 많은 신규 고객을 끌어들입니다.

@@ -10,7 +10,7 @@
 | TSL 1.2, BSL 1.2 (Browne, Culligan) | 표제어, 난이도 3~4 | CC BY-SA 4.0 | 각 목록 페이지에서 확인 |
 | CMU Pronouncing Dictionary | 발음기호 변환 | CMU 자체 허가문(BSD 방식, 저작권 고지 유지) | LICENSE 원문 확인, 전문은 [licenses/CMUDICT.txt](public/licenses/CMUDICT.txt) |
 | Open English WordNet 2024 | 유의어, 반의어, 파생어 | CC BY 4.0 (Princeton WordNet 기반) | 공식 사이트와 LICENSE.md 확인 |
-| Tatoeba 영어-한국어 문장 쌍 | 추가 예문 1,333개 | CC BY 2.0 FR | 내려받기 페이지 확인. 예문마다 문장 번호와 기여자를 표시 |
+| Tatoeba 영어-한국어 문장 쌍 | 추가 예문 1,284개. 이 중 259개는 번역이나 영어 문장을 고쳤음([tatoeba_fix.json](content/tatoeba_fix.json)) | CC BY 2.0 FR | 내려받기 페이지 확인. 예문마다 문장 번호와 기여자를 표시하고, 고친 것은 고쳤다고 적음 |
 | Wiktionary (kaikki.org, Wiktextract) | 한국어 뜻 교차 확인, CMUdict에 없는 단어 8개의 발음기호 | CC BY-SA (Wiktionary 본문 조건) | kaikki.org에는 데이터 라이선스 문구가 없어 원저작물인 Wiktionary 조건을 따름 |
 | Wikimedia Commons 사진 30장 | LC Part 1 | CC0 1.0 | 사진마다 라이선스 필드 확인. 목록은 [photo_credits.json](content/photo_credits.json) |
 | Kokoro-82M 음성 모델 | 단어·LC 음성 합성 | Apache-2.0 | 모델 카드 확인. 모델 파일은 배포하지 않음 |
@@ -24,7 +24,7 @@ NGSL 계열과 Wiktionary 정보를 가공했으므로 단어 데이터(`public/
 
 ## 3. 시험 형식 조사
 
-- ETS TOEIC Listening & Reading Examinee Handbook(2025), 일본 IIBC 시험 형식 안내: LC 100문항 약 45분(6/25/39/30), RC 100문항 75분(30/16/54). 형식을 확인하는 데만 썼고 문항은 쓰지 않았습니다.
+- ETS TOEIC Listening & Reading Examinee Handbook(2025), 일본 IIBC 시험 형식 안내: LC 100문항 약 45분(6/25/39/30), RC 100문항 75분(30/16/54). 형식을 확인하는 데만 썼고 문항은 쓰지 않았습니다. ETS 공개 샘플 시험지는 지문 길이와 낱말 범위를 재는 데만 썼습니다.
 - 한국TOEIC위원회의 2026년 하반기 정기시험 문항 공개(2026-12-21, 유튜브, 언론 보도로 확인): 공개 사실만 확인했습니다. 영상은 보지 않았고, 앱에 그 내용을 담지 않았습니다.
 - toeic.co.kr은 자동 접근에서 빈 화면만 받아 직접 확인하지 못했습니다.
 - 유형별 출제 비율은 공식 통계가 없습니다. 앱의 난이도와 유형 배분은 학습용 기준이며 실제 출제 빈도라고 주장하지 않습니다.

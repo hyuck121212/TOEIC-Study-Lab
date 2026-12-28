@@ -193,13 +193,13 @@ itself|pron.그 자체|function|in itself=그 자체로;by itself=저절로|The 
 teach|v.가르치다|education|teach A to do=A에게 ~하는 법을 가르치다|Ms. Grant will teach a class on public speaking.|그랜트 씨가 대중 연설 수업을 가르칩니다.
 field|n.분야, 들판, 현장|general|field of expertise=전문 분야;field trip=견학|He is an expert in the field of renewable energy.|그는 재생 에너지 분야의 전문가입니다.
 security|n.보안, 안전; (securities) 증권|facility|security guard=경비원;security check=보안 검색|Please show your pass to the security guard.|경비원에게 출입증을 보여 주세요.
-air|n.공기, 항공; v.방송하다|general|air conditioner=에어컨;by air=항공편으로|The commercial will air during the evening news.|그 광고는 저녁 뉴스 시간에 방송됩니다.
+air|n.공기, 항공, 분위기; v.방송하다|general|air conditioner=에어컨;by air=항공편으로|The commercial will air during the evening news.|그 광고는 저녁 뉴스 시간에 방송됩니다.
 benefit|n.혜택, (benefits) 복리후생; v.이익을 얻다|hr|benefits package=복리후생;benefit from=~의 덕을 보다|The position offers excellent benefits.|그 직책은 훌륭한 복리후생을 제공합니다.
 trade|n.무역, 거래, 업종; v.거래하다|general|trade show=무역 박람회;trade in=(헌것을) 보상 판매하다|Our company will attend the trade show in Berlin.|우리 회사는 베를린 무역 박람회에 참가합니다.
 risk|n.위험; v.위태롭게 하다|finance|at risk=위험에 처한;risk -ing=~할 위험을 무릅쓰다|Delaying the order increases the risk of shortages.|주문을 미루면 재고 부족 위험이 커집니다.
 news|n.소식, 뉴스(불가산)|general|good news=좋은 소식|We have some good news about your application.|지원서에 관해 좋은 소식이 있습니다.
 standard|n.기준, 표준; adj.표준의|manufacturing|safety standards=안전 기준;standard shipping=일반 배송|All products meet international safety standards.|모든 제품은 국제 안전 기준을 충족합니다.
-vote|v.투표하다; n.투표, 표|meeting|vote on=~을 표결하다;cast a vote=표를 던지다|The members will vote on the new budget tomorrow.|위원들은 내일 새 예산안을 표결합니다.
+vote|v.투표하다; n.투표, 표|meeting|vote on=~을 표결하다;cast a vote=표를 던지다|The members will vote on the new budget tomorrow.|회원들은 내일 새 예산안을 표결합니다.
 percent|n.퍼센트|finance|ten percent off=10퍼센트 할인|Sales increased by twelve percent last month.|지난달 매출이 12퍼센트 증가했습니다.
 focus|v.집중하다; n.초점|general|focus on=~에 집중하다|This year we will focus on customer retention.|올해는 고객 유지에 집중할 것입니다.
 stage|n.단계, 무대; v.개최하다|general|at this stage=현 단계에서;early stage=초기 단계|The project is still in the planning stage.|그 프로젝트는 아직 계획 단계에 있습니다.
@@ -291,7 +291,7 @@ factor|n.요인|general|key factor=핵심 요인|Price was the most important fa
 pretty|adv.꽤; adj.예쁜|general|pretty much=거의|The conference room was pretty full by nine.|9시가 되자 회의실이 꽤 찼습니다.
 recently|adv.최근에|general||The company recently opened an office in Toronto.|회사는 최근 토론토에 사무소를 열었습니다.
 affect|v.~에 영향을 미치다|general|be affected by=~의 영향을 받다|The road closure will affect our delivery schedule.|도로 폐쇄는 우리 배송 일정에 영향을 줄 것입니다.
-drop|v.떨어뜨리다, 감소하다; n.하락|finance|drop off=맡기다, 내려 주다;a drop in=~의 감소|You can drop off the documents at the reception desk.|서류는 접수처에 맡기시면 됩니다.
+drop|v.떨어뜨리다, 감소하다, (drop in) 들르다, (drop off) 맡기다; n.하락|finance|drop off=맡기다, 내려 주다;a drop in=~의 감소|You can drop off the documents at the reception desk.|서류는 접수처에 맡기시면 됩니다.
 recent|adj.최근의|general|in recent years=최근 몇 년간;recent graduate=최근 졸업자|A recent survey shows that customers prefer online booking.|최근 조사에 따르면 고객은 온라인 예약을 선호합니다.
 relate|v.관련시키다, 관련되다|general|be related to=~와 관련되다;relating to=~에 관하여|Please keep all documents related to the project.|프로젝트와 관련된 모든 서류를 보관해 주세요.
 official|adj.공식적인; n.공무원, 관계자|general|official statement=공식 성명;city official=시 관계자|The official opening date has not been announced yet.|공식 개점일은 아직 발표되지 않았습니다.
@@ -437,7 +437,7 @@ hospital|n.병원|general|local hospital=지역 병원|The charity raises money 
 quickly|adv.빨리, 신속하게|general|respond quickly=신속히 대응하다|Our staff responded quickly to the complaint.|우리 직원은 불만에 신속히 대응했습니다.
 interview|n.면접, 인터뷰; v.면접하다|hr|job interview=입사 면접;conduct an interview=면접을 진행하다|She has a job interview on Tuesday morning.|그녀는 화요일 오전에 입사 면접이 있습니다.
 agreement|n.합의, 계약(서)|contract|reach an agreement=합의에 이르다;rental agreement=임대 계약서|Both sides signed the agreement yesterday.|양측은 어제 계약서에 서명했습니다.
-release|v.출시하다, 발표하다; n.출시, 발표|marketing|press release=보도 자료;release date=출시일|The company will release the software in March.|회사는 3월에 그 소프트웨어를 출시합니다.
+release|v.출시하다, 발표하다, 풀어 주다; n.출시, 발표|marketing|press release=보도 자료;release date=출시일|The company will release the software in March.|회사는 3월에 그 소프트웨어를 출시합니다.
 tax|n.세금; v.과세하다|finance|tax return=소득세 신고서;sales tax=판매세|The price does not include sales tax.|가격에는 판매세가 포함되어 있지 않습니다.
 solution|n.해결책, 용액|general|solution to=~의 해결책|We need a long-term solution to the parking problem.|주차 문제에 대한 장기적인 해결책이 필요합니다.
 capital|n.자본, 수도, 대문자; adj.자본의|finance|capital investment=자본 투자;capital city=수도|The firm needs more capital to expand.|그 회사는 확장하려면 자본이 더 필요합니다.
@@ -456,7 +456,7 @@ husband|n.남편|general||Ms. Lee runs the inn with her husband.|이 씨는 남�
 access|n.접근(권), 이용; v.접속하다|tech|have access to=~을 이용할 수 있다;access a file=파일에 접속하다|Only managers have access to the payroll system.|관리자만 급여 시스템에 접근할 수 있습니다.
 movement|n.움직임, (사회) 운동|general|freedom of movement=이동의 자유|The sensor turns on the lights when it detects movement.|그 센서는 움직임을 감지하면 불을 켭니다.
 treat|v.대하다, 치료하다, 대접하다; n.특별한 선물|general|treat A as B=A를 B로 대하다;treat A to B=A에게 B를 대접하다|Our staff treat every guest with respect.|저희 직원은 모든 손님을 정중히 대합니다.
-identify|v.확인하다, 식별하다|general|identify a problem=문제를 파악하다|The technician quickly identified the cause of the error.|기술자는 오류의 원인을 신속히 파악했습니다.
+identify|v.확인하다, 식별하다, (identify with) 공감하다|general|identify a problem=문제를 파악하다|The technician quickly identified the cause of the error.|기술자는 오류의 원인을 신속히 파악했습니다.
 loss|n.손실, 분실|finance|at a loss=손해를 보고, 어쩔 줄 몰라;weight loss=체중 감량|The company reported a loss for the second quarter.|회사는 2분기에 손실을 발표했습니다.
 shall|aux.(제안) ~할까요, (계약) ~해야 한다|function|Shall we ~?=~할까요|Shall we begin the meeting now?|이제 회의를 시작할까요?
 modern|adj.현대의, 현대적인|general|modern equipment=최신 장비|The clinic moved into a modern building downtown.|그 병원은 시내의 현대식 건물로 이전했습니다.

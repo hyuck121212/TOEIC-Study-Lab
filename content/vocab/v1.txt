@@ -227,7 +227,7 @@ trainer|n.교육 담당자, 트레이너|education|personal trainer=개인 트�
 availability|n.이용 가능성, 가능한 시간|service|check availability=이용 가능 여부를 확인하다;subject to availability=재고나 여석에 따라|Call ahead to check the availability of meeting rooms.|회의실 이용 가능 여부를 미리 전화로 확인하세요.
 bargain|n.싸게 산 물건, 특가; v.흥정하다|sales|bargain price=특가|At half price, these office chairs are a real bargain.|반값이면 이 사무용 의자는 정말 싸게 사는 것입니다.
 complimentary|adj.무료의; 칭찬의|hotel|complimentary breakfast=무료 조식;complimentary ticket=초대권|Hotel guests enjoy a complimentary breakfast in the dining room.|호텔 투숙객은 식당에서 무료 조식을 즐깁니다.
-hike|n.도보 여행; (가격) 인상; v.인상하다|general|price hike=가격 인상|Riders complained about the latest hike in subway fares.|승객들은 최근의 지하철 요금 인상에 불만을 표했습니다.
+hike|n.(가격) 인상; 도보 여행; v.인상하다|general|price hike=가격 인상|Riders complained about the latest hike in subway fares.|승객들은 최근의 지하철 요금 인상에 불만을 표했습니다.
 midnight|n.자정|general|by midnight=자정까지|Online applications must be received by midnight on Sunday.|온라인 지원서는 일요일 자정까지 접수되어야 합니다.
 productivity|n.생산성|manufacturing|increase productivity=생산성을 높이다|Upgrading the assembly line raised productivity by twelve percent.|조립 라인 개선으로 생산성이 12퍼센트 올랐습니다.
 rainy|adj.비가 오는|general|rainy season=장마철|Attendance at the outdoor market drops sharply on rainy days.|비 오는 날에는 야외 시장의 방문객이 급감합니다.
@@ -452,7 +452,7 @@ tray|n.쟁반; (서류) 정리함|food|paper tray=용지함;serving tray=서빙 
 vendor|n.판매업체, 납품업체, 노점상|sales|approved vendor=승인된 공급업체;food vendor=음식 노점상|Every vendor at the fair must display a permit.|박람회의 모든 판매업체는 허가증을 게시해야 합니다.
 withdrawal|n.인출; 철회|bank|cash withdrawal=현금 인출;make a withdrawal=인출하다|A withdrawal of three hundred dollars appears on my statement.|내 거래 내역서에 300달러 인출이 찍혀 있습니다.
 anytime|adv.언제든지|service|anytime between=~ 사이 언제든|You can check your order status anytime through the app.|앱에서 언제든지 주문 상태를 확인할 수 있습니다.
-badge|n.명찰, 출입증|office|ID badge=신분증 배지;name badge=명찰|Swipe your badge to open the laboratory door.|실험실 문을 열려면 출입증을 긁으세요.
+badge|n.명찰, 출입증|office|ID badge=사원증, 신분 확인 배지;name badge=명찰|Swipe your badge to open the laboratory door.|실험실 문을 열려면 출입증을 긁으세요.
 brake|n.브레이크; v.제동하다|transport|emergency brake=비상 브레이크|Have the brakes checked before taking the van on a long trip.|장거리 운행 전에 승합차의 브레이크를 점검받으세요.
 calculation|n.계산, 산출|finance|make a calculation=계산하다|According to my calculation, the project will break even in May.|내 계산에 따르면 그 프로젝트는 5월에 손익분기점에 도달합니다.
 coordinator|n.조정자, 담당 책임자|meeting|event coordinator=행사 담당자;project coordinator=프로젝트 조정자|The event coordinator confirmed the seating arrangement this morning.|행사 담당자가 오늘 아침 좌석 배치를 확정했습니다.
@@ -557,7 +557,7 @@ verbal|adj.말로 하는, 구두의|contract|verbal agreement=구두 합의|A ve
 visa|n.비자, 사증|travel|work visa=취업 비자;apply for a visa=비자를 신청하다|Allow several weeks to obtain a work visa.|취업 비자를 받는 데 몇 주의 여유를 두세요.
 wildlife|n.야생 동물|general|wildlife reserve=야생 동물 보호 구역|The tour guide pointed out wildlife along the riverbank.|관광 안내원은 강둑의 야생 동물을 가리켜 보였습니다.
 workforce|n.노동력, 전 직원|hr|skilled workforce=숙련 인력|The plant expects to expand its workforce by fifty people.|그 공장은 직원을 50명 늘릴 것으로 예상합니다.
-absent|adj.결석한, 부재의|hr|absent from=~에 결근한|Two committee members were absent from this morning's session.|위원 두 명이 오늘 오전 회의에 불참했습니다.
+absent|adj.결근한, 결석한, 부재의|hr|absent from=~에 불참한, 결근한|Two committee members were absent from this morning's session.|위원 두 명이 오늘 오전 회의에 불참했습니다.
 accumulate|v.모으다, 축적되다|finance|accumulate points=포인트를 적립하다|Cardholders accumulate one point for every dollar they spend.|카드 회원은 1달러를 쓸 때마다 1점을 적립합니다.
 appraisal|n.평가, 감정|hr|performance appraisal=인사 고과|Your annual performance appraisal is scheduled for next Wednesday.|연간 인사 평가는 다음 주 수요일로 예정되어 있습니다.
 apprentice|n.수습생, 견습생|hr||The workshop takes on one apprentice each year to learn welding.|그 작업장은 매년 용접을 배울 견습생 한 명을 받습니다.

@@ -112,7 +112,7 @@
 {"st":"[S In-store purchases][V were][C down slightly][M last quarter].","ko":"지난 분기에 매장 구매가 약간 줄었습니다.","note":"동사 were가 주어가 복수임을 알려 줍니다."}],
 "basic":[["Each room has a desk.","각 방에 책상이 하나 있습니다."],["Many shops close at nine.","많은 가게가 9시에 문을 닫습니다."],["One of my friends works here.","내 친구 중 한 명이 여기서 일합니다."]],
 "real":[["Each of the speakers has been given twenty minutes.","각 연사에게 20분이 주어졌습니다."],["Customers who pay in advance receive a free carrying case.","미리 결제하는 고객은 무료 휴대용 케이스를 받습니다."]],
-"cmp":[["each + 단수 명사","each of the + 복수 명사","each chapter / each of the chapters처럼 명사의 수는 다르지만 동사는 둘 다 단수입니다."],["-s로 끝나는 단수 취급","모양이 같은 복수","news, economics는 단수로 취급합니다. personnel은 -s가 없어도 '직원들'이라는 뜻으로 복수 동사를 씁니다."]],
+"cmp":[["each + 단수 명사","each of the + 복수 명사","each chapter / each of the chapters처럼 명사의 수는 다르지만 동사는 둘 다 단수입니다."],["-s로 끝나는 단수 취급","-s 없는 복수 취급","news, economics는 단수로 취급합니다. personnel은 -s가 없어도 '직원들'이라는 뜻으로 복수 동사를 씁니다."]],
 "miss":[["One of the printer is broken.","One of the printers is broken.","one of the 뒤에는 복수 명사가 와야 합니다."],["Customer who order today get a gift.","Customers who order today get a gift.","한정사가 없고 뒤의 동사 order, get이 복수형이므로 복수 명사를 씁니다."],["Every employees has a locker.","Every employee has a locker.","every 뒤에는 단수 명사를 씁니다."]],
 "asked":["숫자나 several 뒤에 복수 명사를 고르는 유형","one of the, each of the 뒤의 명사 수를 묻는 유형","뒤의 동사만으로 주어 명사의 수를 결정하는 유형"],
 "steps":["빈칸 앞의 한정사를 봅니다.","한정사가 없으면 가산 단수를 지웁니다.","빈칸이 주어이면 뒤의 동사(관계사절의 동사 포함)의 수를 확인합니다.","사람 명사와 사물 명사가 남으면 의미로 결정합니다."],

@@ -215,7 +215,7 @@
 "s":[["Is your company moving to a new office?","회사가 새 사무실로 이사하십니까?"],
 ["Swiftline Movers has helped more than 900 businesses relocate [[1]] interrupting their daily work.","스위프트라인 무버스는 900곳이 넘는 기업이 일상 업무를 중단하지 않고 이전하도록 도왔습니다."],
 ["We work evenings and weekends, so your staff can leave the old office on Friday and start in the new one on Monday.","저희는 저녁과 주말에 작업하므로 직원들은 금요일에 기존 사무실을 떠나 월요일에 새 사무실에서 업무를 시작할 수 있습니다."],["¶",""],
-["Before the move, one of our planners will visit your office to [[2]] how much the job will cost.","이사 전에 저희 설계사 한 명이 사무실을 방문해 작업 비용이 얼마나 들지 견적을 냅니다."],
+["Before the move, one of our planners will visit your office to [[2]] how much the job will cost.","이사 전에 저희 이사 플래너 한 명이 사무실을 방문해 작업 비용이 얼마나 들지 견적을 냅니다."],
 ["The visit is free, and you are under no [[3]] to hire us afterward.","방문은 무료이며, 이후에 저희를 고용하셔야 할 의무는 없습니다."],["¶",""],
 ["We also understand that accidents can happen during a move.","저희는 이사 중에 사고가 생길 수 있다는 점도 알고 있습니다."],
 ["[[4]]","그래서 저희가 옮기는 모든 물품은 보험에 완전히 가입되어 있습니다."],
@@ -223,7 +223,7 @@
 ["Call us today at 555-0163 to arrange a visit.","오늘 555-0163으로 전화하셔서 방문 일정을 잡으세요."]],
 "qs":[
 {"t":"grammar","pt":"전치사 without + 동명사","g":"g42","c":["without","unless","nor","due to"],"why":"저녁과 주말에 작업해 업무가 끊기지 않는다는 뒤 문장과 이어지므로 '~하지 않고'라는 뜻의 without이 맞습니다.","x":["unless는 접속사로 '~하지 않는 한'이라는 뜻이며 동명사 앞에서 방식을 나타내지 못합니다.","nor는 앞에 부정 표현이 있어야 쓰는 접속사인데 앞 내용은 긍정입니다.","due to는 '~ 때문에'라는 뜻이라 업무를 중단시킨 것이 이전의 이유라는 이상한 말이 됩니다."],"ev":[1,2],"tip":"빈칸 뒤가 동명사구이면 전치사 가운데 뜻이 맞는 것을 고릅니다."},
-{"t":"vocab","pt":"동사 어휘 estimate","c":["estimate","persuade","reimburse","donate"],"why":"설계사가 이사 전에 방문해 비용이 얼마나 들지 미리 계산한다는 내용이므로 estimate가 맞습니다.","x":["persuade는 '설득하다'라는 뜻으로 사람을 목적어로 하며 how much절을 바로 목적어로 가질 수 없습니다.","reimburse는 '비용을 돌려주다'라는 뜻으로 사람이나 비용을 목적어로 하며 이사 전에 할 일도 아닙니다.","donate는 '기부하다'라는 뜻이라 비용이 얼마인지를 목적어로 가질 수 없습니다."],"ev":[4],"tip":"how much ~ will cost를 목적어로 가질 수 있는 동사인지 확인합니다."},
+{"t":"vocab","pt":"동사 어휘 estimate","c":["estimate","persuade","reimburse","donate"],"why":"이사 플래너가 이사 전에 방문해 비용이 얼마나 들지 미리 계산한다는 내용이므로 estimate가 맞습니다.","x":["persuade는 '설득하다'라는 뜻으로 사람을 목적어로 하며 how much절을 바로 목적어로 가질 수 없습니다.","reimburse는 '비용을 돌려주다'라는 뜻으로 사람이나 비용을 목적어로 하며 이사 전에 할 일도 아닙니다.","donate는 '기부하다'라는 뜻이라 비용이 얼마인지를 목적어로 가질 수 없습니다."],"ev":[4],"tip":"how much ~ will cost를 목적어로 가질 수 있는 동사인지 확인합니다."},
 {"t":"vocab","pt":"관용 표현 under no obligation","c":["obligation","permission","recognition","supervision"],"why":"방문은 무료이고 고용하지 않아도 된다는 내용이므로 be under no obligation to(~할 의무가 없다)가 맞습니다.","x":["permission은 '허락'이라는 뜻으로 with나 without과 쓰며 under no와 결합하지 않습니다.","recognition은 '인정'이라는 뜻으로 뒤의 to hire와 연결되지 않습니다.","supervision은 '감독'이라는 뜻으로 고용 여부를 자유롭게 정한다는 의미를 만들지 못합니다."],"ev":[5],"tip":"be under no obligation to do를 한 덩어리로 외웁니다."},
 {"t":"sentence","pt":"사고 가능성과 보상의 연결","c":["That is why every item we carry is fully insured.","That is why we no longer work on weekends.","Unfortunately, we cannot be responsible for broken items.","Fortunately, your new office is only a short drive away."],"why":"사고가 생길 수 있다는 앞 문장과 손상 시 비용을 부담한다는 뒤 문장을 이어 주는 것은 모든 물품이 보험에 가입되어 있다는 내용입니다.","x":["저녁과 주말에 작업한다는 앞 단락의 내용과 모순됩니다.","손상되면 비용을 내겠다는 뒤 문장과 모순됩니다.","새 사무실까지의 거리는 사고나 손상 보상과 관련이 없습니다."],"ev":[7,9],"tip":"빈칸 앞은 걱정, 뒤는 보상이므로 둘을 잇는 대비책을 찾습니다."}],
 "flow":"업무 중단 없는 이전 → 무료 방문 견적 → 사고에 대비한 보험과 보상 → 연락처로 이어집니다.","w":["relocate=이전하다","interrupt=중단시키다","insured=보험에 든","arrange=(일정을) 잡다"]}

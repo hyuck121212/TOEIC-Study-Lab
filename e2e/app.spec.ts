@@ -7,6 +7,7 @@ test('목표를 저장하고 새로 고쳐도 유지된다', async ({ page }) =>
 test('카드로 외운 단어가 기록에 남는다', async ({ page }) => { await start(page); await go(page, 'vocab/study?new=1'); for (let i = 0; i < 3; i++) { await page.locator('.fcard').click(); await page.locator('.g-good').click(); } await go(page, 'vocab'); await expect(page.getByText('외우기 시작한 단어 3개')).toBeVisible(); await page.reload(); await expect(page.getByText('외우기 시작한 단어 3개')).toBeVisible(); });
 test('Part 5를 틀리면 해설이 나오고 오답노트에 담긴다', async ({ page }) => {
   const q = rd('p5')[3]; await start(page); await go(page, 'set/' + q.id); await expect(page.locator('.explain')).toHaveCount(0); await page.locator('.choices button').nth((q.a + 1) % 4).click(); await expect(page.locator('.explain')).toContainText(q.why.slice(0, 12)); await expect(page.locator('.choices .right')).toContainText(q.c[q.a]);
+  await page.locator('.variant .choices button').nth((q.v.a + 1) % 4).click(); await expect(page.locator('.variant')).toContainText(q.v.ko); await expect(page.locator('.variant .wrongs li')).toHaveCount(3); await expect(page.locator('.variant .mine')).toContainText(q.v.x[(q.v.a + 1) % 4]);
   await go(page, 'wrong'); await page.getByRole('group', { name: '보기' }).getByRole('button', { name: '전체' }).click(); await expect(page.locator('.wrongl li')).toHaveCount(1);
 });
 test('Part 5 모의고사: 제출 전에는 정답을 숨기고, 정확히 채점한다', async ({ page }) => {

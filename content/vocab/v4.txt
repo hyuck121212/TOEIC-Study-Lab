@@ -50,7 +50,7 @@ tranche|n.(분할된 자금의) 일부분, 분할 발행분|finance|first tranch
 numerical|adj.숫자의, 수치의|office|numerical order=번호순|Kindly file the invoices in numerical order by account number.|송장은 계좌 번호의 숫자 순서대로 정리해 주시기 바랍니다.
 policymaker|n.정책 입안자|general||Policymakers are considering new tax credits for energy-efficient buildings.|정책 입안자들은 에너지 효율 건물에 대한 새 세액 공제를 검토하고 있습니다.
 technically|adv.엄밀히 말하면, 기술적으로|general|technically possible=기술적으로 가능한|Technically, the warranty expired yesterday, but we will still repair it.|엄밀히 말하면 보증은 어제 만료되었지만 그래도 수리해 드리겠습니다.
-organ|n.(신체) 장기; 기관|general|organ donation=장기 기증|The hospital foundation is holding an event to promote organ donation.|병원 재단이 장기 기증을 장려하는 행사를 열고 있습니다.
+organ|n.(신체) 장기; 기관; 오르간|general|organ donation=장기 기증|The hospital foundation is holding an event to promote organ donation.|병원 재단이 장기 기증을 장려하는 행사를 열고 있습니다.
 cheat|v.속이다, 부정행위를 하다; n.사기꾼|general|cheat customers=고객을 속이다|A clear price list shows visitors that no one will cheat them.|명확한 가격표는 방문객에게 아무도 속이지 않는다는 점을 보여 줍니다.
 utilization|n.이용, 활용|advanced|capacity utilization=설비 가동률|The plant raised its capacity utilization to ninety percent this year.|그 공장은 올해 설비 가동률을 90퍼센트로 높였습니다.
 tumble|v.폭락하다, 굴러떨어지다; n.급락|finance|prices tumble=가격이 급락하다|Share prices tumbled after the firm lowered its profit forecast.|회사가 이익 전망을 낮추자 주가가 폭락했습니다.

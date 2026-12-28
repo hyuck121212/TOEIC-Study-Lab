@@ -430,7 +430,7 @@ deflation|n.통화 수축, 디플레이션|finance|economic deflation=경제 디
 antitrust|adj.독점 금지의|contract|antitrust law=독점 금지법|The merger is being reviewed under antitrust law.|그 합병은 독점 금지법에 따라 심사받고 있습니다.
 practitioner|n.(전문직) 종사자, 개업의|general|medical practitioner=의료인;legal practitioner=법조인|The course is aimed at practitioners with several years of experience.|그 과정은 몇 년의 경력이 있는 실무자를 대상으로 합니다.
 prosperity|n.번영, 번창|finance|economic prosperity=경제 번영|The new port brought prosperity to the town.|새 항구는 그 마을에 번영을 가져왔습니다.
-riot|n.폭동|general|riot police=전투 경찰|Shops closed early when a riot broke out downtown.|시내에서 폭동이 일어나자 상점들이 일찍 문을 닫았습니다.
+riot|n.폭동|general|riot police=폭동 진압 경찰|Shops closed early when a riot broke out downtown.|시내에서 폭동이 일어나자 상점들이 일찍 문을 닫았습니다.
 align|v.일치시키다, 조정하다; 정렬하다|office|align with=~와 일치하다;align A with B=A를 B에 맞추다|Each team's goals should align with the company strategy.|각 팀의 목표는 회사 전략과 일치해야 합니다.
 reinvest|v.재투자하다|finance|reinvest profits=수익을 재투자하다|The owners reinvest most of their profits in new equipment.|주인들은 수익 대부분을 새 장비에 재투자합니다.
 provincial|adj.지방의, (행정 구역) 주의|general|provincial government=주 정부, 지방 정부|The provincial government is funding the bridge repairs.|지방 정부가 교량 보수 비용을 대고 있습니다.

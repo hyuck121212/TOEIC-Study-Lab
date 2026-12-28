@@ -138,7 +138,7 @@ streamline|v.간소화하다, 효율화하다|office|streamline operations=업�
 substantially|adv.상당히, 크게|advanced|substantially higher=훨씬 높은|Shipping costs have risen substantially since January.|운송비는 1월 이후 상당히 올랐습니다.
 teller|n.(은행) 창구 직원|bank|bank teller=은행 창구 직원|A teller helped me exchange dollars for euros.|창구 직원이 달러를 유로로 환전하는 것을 도와주었습니다.
 tidy|adj.깔끔한, 정돈된; v.정리하다|office|keep tidy=깔끔하게 유지하다;tidy up=정리하다|Staff are asked to tidy their desks before the inspection.|직원들은 점검 전에 책상을 정리해 달라는 요청을 받았습니다.
-toll|n.통행료; 피해, 희생|transport|toll road=유료 도로;take a toll on=~에 타격을 주다|Drivers can pay the bridge toll electronically.|운전자는 다리 통행료를 전자 결제할 수 있습니다.
+toll|n.통행료, (장거리) 통화료; 피해, 희생|transport|toll road=유료 도로;take a toll on=~에 타격을 주다|Drivers can pay the bridge toll electronically.|운전자는 다리 통행료를 전자 결제할 수 있습니다.
 toner|n.토너|office|toner cartridge=토너 카트리지|We are almost out of toner for the third-floor printer.|3층 프린터의 토너가 거의 다 떨어졌습니다.
 urgently|adv.긴급히|office|urgently needed=긴급히 필요한|The warehouse urgently needs two more forklift operators.|창고에는 지게차 기사 두 명이 긴급히 더 필요합니다.
 walkway|n.보도, 통로|facility|covered walkway=지붕 있는 통로;moving walkway=무빙워크|A covered walkway connects the parking garage to the lobby.|지붕 있는 통로가 주차장과 로비를 연결합니다.
@@ -453,7 +453,7 @@ broom|n.빗자루|facility|broom closet=청소 도구함|Use a broom to sweep up
 cheeseburger|n.치즈버거|food||The lunch combo includes a cheeseburger, fries, and a drink.|점심 세트에는 치즈버거, 감자튀김, 음료가 포함됩니다.
 chilly|adj.쌀쌀한|general|chilly weather=쌀쌀한 날씨|Bring a jacket because the auditorium can feel chilly.|강당이 쌀쌀할 수 있으니 겉옷을 가져오세요.
 circus|n.서커스|general||A traveling circus will set up in the fairground next month.|순회 서커스단이 다음 달 박람회장에 자리를 잡습니다.
-compliment|n.칭찬; v.칭찬하다|service|pay a compliment=칭찬하다|We received a nice compliment about your work from a client.|고객에게서 당신의 업무에 대한 좋은 칭찬을 받았습니다.
+compliment|n.칭찬; v.칭찬하다|service|pay a compliment=칭찬하다|We received a nice compliment about your work from a client.|고객에게서 당신의 업무에 대한 기분 좋은 칭찬을 받았습니다.
 consignment|n.위탁 판매; 탁송물|sales|on consignment=위탁 판매로|The shop sells handmade jewelry on consignment.|그 가게는 수제 장신구를 위탁 판매합니다.
 continental|adj.대륙의; (조식이) 유럽식의|hotel|continental breakfast=간단한 유럽식 조식|A continental breakfast is served in the lobby until ten.|간단한 유럽식 조식은 10시까지 로비에서 제공됩니다.
 copyright|n.저작권; v.저작권을 얻다|contract|copyright law=저작권법;hold the copyright=저작권을 보유하다|The photographer holds the copyright to these images.|이 사진들의 저작권은 사진작가에게 있습니다.

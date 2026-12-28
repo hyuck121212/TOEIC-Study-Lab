@@ -42,7 +42,9 @@ def p5(q, v=True, gram=False):
     if v:
         x = q.get("v") or {}
         if x.get("q", "").count("____") != 1: E(i, "변형 빈칸 오류")
-        choices(i + "/v", x.get("c")); ko(i, x.get("why"), "v.why")
+        choices(i + "/v", x.get("c")); ko(i, x.get("why"), "v.why"); ko(i, x.get("ko"), "v.ko")
+        if len(x.get("x") or []) != 3: E(i, "변형 오답 이유 3개 아님")
+        for r in x.get("x") or []: ko(i, r, "v.x")
     if not q.get("w"): E(i, "w 없음")
 def passage_qs(i, s, qs, docs=None):
     for n, q in enumerate(qs):

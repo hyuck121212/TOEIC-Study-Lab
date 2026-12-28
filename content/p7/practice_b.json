@@ -173,7 +173,7 @@
 "c":["Sample some of the food","Tour the company's kitchen","Speak with a former client","Receive a lower price"],
 "cko":["음식 일부를 맛본다","회사의 주방을 둘러본다","이전 고객과 이야기한다","더 낮은 가격을 받는다"],
 "why":"결정하기 전에 몇 가지 요리를 맛보고 싶다고 했습니다.",
-"x":["주방은 테라스에 없는 시설로 언급될 뿐입니다.","다른 고객에 대한 언급은 없습니다.","예산은 적었지만 가격을 낮춰 달라고 하지는 않았습니다."],
+"x":["주방은 테라스에 없는 시설로 언급될 뿐입니다.","다른 고객에 대한 언급은 없습니다.","예산을 적어 내기는 했지만 가격을 낮춰 달라고 하지는 않았습니다."],
 "ev":[[0,8]],"pp":["taste a few dishes","sample some of the food"]}
 ],
 "w":["appreciation=감사","fund drive=모금 행사","rooftop=옥상","narrow=좁은","suit=~에게 편리하다","take care of=~을 맡아 처리하다"]},
@@ -327,14 +327,14 @@
 ["I know, but the desks for Greyson's aren't due until tomorrow. Leave those here at the depot.","알아요. 하지만 그레이슨에 갈 책상은 내일까지만 도착하면 돼요. 그건 여기 물류 센터에 두고 가요.","Helena Vance (10:41 A.M.)"],
 ["That'll free up half the van. OK. Mateus, where can I get your parcels?","그러면 차의 절반이 비겠네요. 좋아요. 마테우스, 당신 소포는 어디서 받으면 될까요?","Dmitri Falk (10:42 A.M.)"],
 ["I'll leave them at our Elmford office. It's two minutes from here.","우리 엘름퍼드 사무소에 맡겨 둘게요. 여기서 2분 거리예요.","Mateus Rocha (10:43 A.M.)"],
-["Good. Mateus, once the hospital has signed for the samples, take the van straight to the garage. I'll let them know you'll be early.","좋아요. 마테우스, 병원에서 시료 수령 서명을 받으면 차를 곧장 정비소로 가져가요. 일찍 도착할 거라고 병원에 알려 둘게요.","Helena Vance (10:46 A.M.)"]
+["Good. Mateus, once the hospital has signed for the samples, take the van straight to the garage. I'll let them know you'll be early.","좋아요. 마테우스, 병원에서 시료 수령 서명을 받으면 차를 곧장 정비소로 가져가요. 일찍 도착할 거라고 정비소에 알려 둘게요.","Helena Vance (10:46 A.M.)"]
 ]}],
 "qs":[
 {"t":"detail","q":"What did Mr. Rocha do after he noticed a problem?","qko":"로샤 씨는 문제를 알아차린 뒤 무엇을 했는가?",
 "c":["He put some items in other containers.","He returned to the depot.","He asked the hospital for more time.","He repaired a cooling unit."],
 "cko":["일부 물품을 다른 용기에 옮겨 담았다.","물류 센터로 돌아갔다.","병원에 시간을 더 달라고 요청했다.","냉각 장치를 수리했다."],
 "why":"온도 경고가 켜지자 시료를 보랭 상자 두 개에 옮겨 담았다고 했습니다.",
-"x":["로샤 씨는 엘름퍼드 외곽에 있으며, 물류 센터에 있는 사람은 밴스 씨입니다.","병원에는 밴스 씨가 알리겠다고 했습니다.","차는 배송을 마친 뒤 정비소로 가져갈 예정이며 아직 수리되지 않았습니다."],
+"x":["로샤 씨는 엘름퍼드 외곽에 있으며, 물류 센터에 있는 사람은 밴스 씨입니다.","병원에 시간을 더 달라고 요청했다는 말은 없습니다.","차는 배송을 마친 뒤 정비소로 가져갈 예정이며 아직 수리되지 않았습니다."],
 "ev":[[0,2]],"pp":["moved the samples into the two cold boxes","put some items in other containers"]},
 {"t":"intent","q":"At 10:39 A.M., what does Mr. Falk most likely mean when he writes, \"I've got a full load myself\"?","qko":"오전 10시 39분에 포크 씨가 \"I've got a full load myself\"라고 쓴 의도는 무엇이겠는가?",
 "c":["He has no room for more parcels.","He has finished loading his van.","He needs help lifting some desks.","He can leave right away."],

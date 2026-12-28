@@ -129,6 +129,7 @@ def build_vocab():
     tat = {}
     for t in tatoeba():
         for tok in set(re.findall(r"[a-z']+", t[0].lower())): tat.setdefault(tok, []).append(t)
+    tfix = json.load(open(f"{ROOT}/content/tatoeba_fix.json", encoding="utf-8"))
     rev = {}
     for w, fs in forms.items():
         for x in fs: rev.setdefault(x.lower(), w)
@@ -148,7 +149,10 @@ def build_vocab():
         exs = [[ex, exko]]
         fs = list(dict.fromkeys(f for f in forms.get(w, []) if f.lower() != w.lower()))
         for t in sorted(tat.get(w.lower(), []), key=lambda t: abs(len(t[0].split()) - 9))[:6]:
-            if t[2] not in used and li.get("NGSL", 9999) > 300: exs.append([t[0], t[1], f"Tatoeba #{t[2]} ({t[3]}, {t[4]})"]); used.add(t[2]); st["tatoeba"] += 1; break
+            if t[2] not in used and li.get("NGSL", 9999) > 300:
+                used.add(t[2]); k = str(t[2]); fx = tfix.get(k, t)  # 통독해서 고친 문장은 바꿔 넣고, 학습에 맞지 않는 문장(null)은 뺀다
+                if fx: exs.append([fx[0], fx[1], f"Tatoeba #{t[2]} ({t[3]}, {t[4]})" + (", 문장이나 번역을 고침" if k in tfix else "")]); st["tatoeba"] += 1
+                break
         lv = (1 if li["NGSL"] <= 1000 else 2) if "NGSL" in li else 3 if "TSL" in li else 4
         e = dict(w=w, m=ms, t=topic, lv=lv, ipa=ipa, f=fs, co=[c.split("=") for c in co.split(";") if c.count("=") == 1], ex=exs, src="·".join(li), chk=chk)
         for k, v in (("syn", syn), ("ant", ant), ("fam", fam)):
@@ -175,7 +179,7 @@ def main():
         if held(q["id"]): continue
         q = shuf(q, q["id"]); v = q.get("v")
         if v and held(q["id"] + "/v"): q.pop("v"); v = None
-        if v: o = list(range(4)); seed(q["id"] + "v").shuffle(o); q["v"] = dict(q=v["q"], c=[v["c"][i] for i in o], a=o.index(0), why=v["why"])
+        if v: o = list(range(4)); seed(q["id"] + "v").shuffle(o); q["v"] = dict(q=v["q"], c=[v["c"][i] for i in o], a=o.index(0), why=v["why"], **({"ko": v["ko"], "x": [([""] + v["x"])[i] for i in o]} if v.get("ko") else {}))
         p5.append(q)
     p6 = sets(load("p6")); p7 = sets(load("p7")); lc = []
     for x in load("lc"):
